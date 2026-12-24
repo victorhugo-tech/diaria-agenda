@@ -1,0 +1,17 @@
+{
+  "sympla": false,
+  "eventbrite": false,
+  "ticket360": false,
+  "serpapi": ["São Paulo"],
+  "cidades": [
+    "sao-paulo-sp",
+    "rio-de-janeiro-rj",
+    "belo-horizonte-mg",
+    "curitiba-pr",
+    "porto-alegre-rs",
+    "salvador-ba",
+    "fortaleza-ce",
+    "recife-pe",
+    "brasilia-df"
+  ]
+}
