@@ -1,49 +1,25 @@
 {
- "at": 1798092664734,
+ "at": 1798129783565,
  "status": {
+  "Google Eventos": "28 eventos",
   "Tokio Marine Hall": "14 eventos",
   "Blue Note": "21 eventos",
   "Distrito Anhembi": "falhou (403); mantidos 10 da última vez",
   "JazzB": "7 eventos",
-  "Mapa Cultural do Ceará": "falhou (500); mantidos 71 da última vez",
+  "Suhai Music Hall": "falhou (página mudou); mantidos 0 da última vez",
   "Espaço Unimed": "24 eventos",
-  "Google Eventos": "42 eventos",
   "Sala São Paulo": "40 eventos",
-  "Nubank Parque": "5 eventos",
   "Expo Center Norte": "38 eventos",
+  "Mapa Cultural do Ceará": "83 eventos",
   "São Paulo Expo": "0 eventos",
-  "Suhai Music Hall": "11 eventos",
+  "Nubank Parque": "5 eventos",
   "Terra SP": "4 eventos",
-  "Audio": "5 eventos",
-  "Futebol": "59 eventos",
   "Casa Natura Musical": "14 eventos",
-  "Uhuu": "426 eventos"
+  "Futebol": "59 eventos",
+  "Audio": "5 eventos",
+  "Uhuu": "424 eventos"
  },
  "events": [
-  {
-   "id": "mcmapacultural.secult.ce.gov.br205642026-12-23",
-   "name": "Troféu Casamento dos Casamentos",
-   "venue": "Teatro São José",
-   "lat": -3.723638,
-   "lng": -38.5208,
-   "start": 1798052400000,
-   "end": 1798074000000,
-   "size": 500,
-   "source": "Mapa Cultural do Ceará",
-   "link": "https://mapacultural.secult.ce.gov.br/evento/11813/"
-  },
-  {
-   "id": "mcmapacultural.secult.ce.gov.br204902026-12-24",
-   "name": "Teletronika - Christmas Edit",
-   "venue": "Brisa Bar",
-   "lat": -3.7438331,
-   "lng": -38.5167496,
-   "start": 1798081200000,
-   "end": 1798086540000,
-   "size": 500,
-   "source": "Mapa Cultural do Ceará",
-   "link": "https://mapacultural.secult.ce.gov.br/evento/22788/"
-  },
   {
    "id": "srMultilingo_NightBaixo_Pinheiros_Bar1798151400000",
    "name": "Multilingo Night",
@@ -757,6 +733,17 @@
    "source": "Futebol"
   },
   {
+   "id": "f401935845",
+   "name": "Betim FC x Uberlândia",
+   "venue": "Arena Urbsan",
+   "lat": -19.9486,
+   "lng": -44.2367,
+   "start": 1799274600000,
+   "end": 1799281800000,
+   "size": 15000,
+   "source": "Futebol"
+  },
+  {
    "id": "f401941899",
    "name": "Castanhal U20 x SÃO JOSÉ AP",
    "venue": "Estádio Modelão",
@@ -828,17 +815,6 @@
    "venue": "Estádio Salvador Venâncio da Costa",
    "lat": -20.3163,
    "lng": -40.3083,
-   "start": 1799274600000,
-   "end": 1799281800000,
-   "size": 15000,
-   "source": "Futebol"
-  },
-  {
-   "id": "f401935845",
-   "name": "Betim FC x Uberlândia",
-   "venue": "Arena Urbsan",
-   "lat": -19.9486,
-   "lng": -44.2367,
    "start": 1799274600000,
    "end": 1799281800000,
    "size": 15000,
@@ -1497,18 +1473,6 @@
    "link": "https://uhuu.com/evento/sp/sao-paulo/o-neguinho-da-beija-flor-musical-17161"
   },
   {
-   "id": "uh_evento_sc_sao-jose_estacionamento-arena-opus-2027-164951799539200000",
-   "name": "Estacionamento Arena Opus 2027",
-   "venue": "Arena Opus",
-   "lat": -27.5962181,
-   "lng": -48.6775627,
-   "start": 1799539200000,
-   "end": 1799548200000,
-   "size": 1500,
-   "source": "Uhuu",
-   "link": "https://uhuu.com/evento/sc/sao-jose/estacionamento-arena-opus-2027-16495"
-  },
-  {
    "id": "bn_shows_the-alchemysts-dire-straits-brasil_1799544600000",
    "name": "THE ALCHEMYSTS DIRE STRAITS BRASIL",
    "venue": "Blue Note São Paulo",
@@ -1581,18 +1545,6 @@
    "link": "https://uhuu.com/evento/sp/sao-paulo/red-signal-live-experience-17101"
   },
   {
-   "id": "mcmapacultural.secult.ce.gov.br208722027-01-10",
-   "name": "Feira Mais Vinil",
-   "venue": "Arena Dragão do Mar",
-   "lat": -3.72281585137137,
-   "lng": -38.520040512085,
-   "start": 1799607600000,
-   "end": 1799622000000,
-   "size": 500,
-   "source": "Mapa Cultural do Ceará",
-   "link": "https://mapacultural.secult.ce.gov.br/evento/23264/"
-  },
-  {
    "id": "mcmapacultural.secult.ce.gov.br208712027-01-10",
    "name": "Feira Fuxico no Dragão",
    "venue": "Arena Dragão do Mar",
@@ -1603,6 +1555,18 @@
    "size": 500,
    "source": "Mapa Cultural do Ceará",
    "link": "https://mapacultural.secult.ce.gov.br/evento/23263/"
+  },
+  {
+   "id": "mcmapacultural.secult.ce.gov.br208722027-01-10",
+   "name": "Feira Mais Vinil",
+   "venue": "Arena Dragão do Mar",
+   "lat": -3.72281585137137,
+   "lng": -38.520040512085,
+   "start": 1799607600000,
+   "end": 1799622000000,
+   "size": 500,
+   "source": "Mapa Cultural do Ceará",
+   "link": "https://mapacultural.secult.ce.gov.br/evento/23264/"
   },
   {
    "id": "mcmapacultural.secult.ce.gov.br208752027-01-10",
@@ -1867,28 +1831,6 @@
    "link": "https://bluenotesp.com/shows/bia-goes-canta-leny-rosa-e-joyce/"
   },
   {
-   "id": "f401937554",
-   "name": "Flamengo x Boavista",
-   "venue": "Estádio Estadual Jornalista Edgar Augusto Proença",
-   "lat": -1.3812,
-   "lng": -48.4439,
-   "start": 1799870400000,
-   "end": 1799877600000,
-   "size": 15000,
-   "source": "Futebol"
-  },
-  {
-   "id": "f401937549",
-   "name": "Vasco da Gama x Madureira",
-   "venue": "Estádio Vasco da Gama",
-   "lat": -22.8908,
-   "lng": -43.2283,
-   "start": 1799870400000,
-   "end": 1799877600000,
-   "size": 15000,
-   "source": "Futebol"
-  },
-  {
    "id": "f401940506",
    "name": "Brasil de Pelotas x Caxias do Sul",
    "venue": "Estádio Bento Freitas",
@@ -1927,6 +1869,28 @@
    "venue": "Estádio 19 de Outubro",
    "lat": -28.393,
    "lng": -53.9189,
+   "start": 1799870400000,
+   "end": 1799877600000,
+   "size": 15000,
+   "source": "Futebol"
+  },
+  {
+   "id": "f401937554",
+   "name": "Flamengo x Boavista",
+   "venue": "Estádio Estadual Jornalista Edgar Augusto Proença",
+   "lat": -1.3812,
+   "lng": -48.4439,
+   "start": 1799870400000,
+   "end": 1799877600000,
+   "size": 15000,
+   "source": "Futebol"
+  },
+  {
+   "id": "f401937549",
+   "name": "Vasco da Gama x Madureira",
+   "venue": "Estádio Vasco da Gama",
+   "lat": -22.8908,
+   "lng": -43.2283,
    "start": 1799870400000,
    "end": 1799877600000,
    "size": 15000,
@@ -1990,18 +1954,6 @@
    "link": "https://uhuu.com/evento/rj/rio-de-janeiro/suzy-brasil-em-massagem-tantrica-17192"
   },
   {
-   "id": "uh_evento_sp_sao-paulo_uma-celebracao-a-freddie-mercury-com-andre-abreu-170641799881200000",
-   "name": "Uma Celebração a Freddie Mercury com André Abreu",
-   "venue": "Teatro Claro MAIS SP",
-   "lat": -23.5955638,
-   "lng": -46.6868701,
-   "start": 1799881200000,
-   "end": 1799890200000,
-   "size": 1500,
-   "source": "Uhuu",
-   "link": "https://uhuu.com/evento/sp/sao-paulo/uma-celebracao-a-freddie-mercury-com-andre-abreu-17064"
-  },
-  {
    "id": "uh_evento_sp_sao-paulo_corrida-das-blogueiras-8-final-ao-vivo-171291799881200000",
    "name": "Corrida das Blogueiras 8 - Final ao Vivo",
    "venue": "Zurich Hall",
@@ -2012,6 +1964,18 @@
    "size": 7000,
    "source": "Uhuu",
    "link": "https://uhuu.com/evento/sp/sao-paulo/corrida-das-blogueiras-8-final-ao-vivo-17129"
+  },
+  {
+   "id": "uh_evento_sp_sao-paulo_uma-celebracao-a-freddie-mercury-com-andre-abreu-170641799881200000",
+   "name": "Uma Celebração a Freddie Mercury com André Abreu",
+   "venue": "Teatro Claro MAIS SP",
+   "lat": -23.5955638,
+   "lng": -46.6868701,
+   "start": 1799881200000,
+   "end": 1799890200000,
+   "size": 1500,
+   "source": "Uhuu",
+   "link": "https://uhuu.com/evento/sp/sao-paulo/uma-celebracao-a-freddie-mercury-com-andre-abreu-17064"
   },
   {
    "id": "bn_shows_thunder-blues-in-a-tarantino-experience_1799881200000",
@@ -3434,6 +3398,42 @@
    "link": "https://casanaturamusical.com.br/eventos/forro-sapatao/"
   },
   {
+   "id": "mcmapacultural.secult.ce.gov.br209322027-01-22",
+   "name": "(Convocatória) - Espetáculo As Anjas",
+   "venue": "Teatro",
+   "lat": -3.7269001,
+   "lng": -38.5296251,
+   "start": 1800639000000,
+   "end": 1800644400000,
+   "size": 500,
+   "source": "Mapa Cultural do Ceará",
+   "link": "https://mapacultural.secult.ce.gov.br/evento/23324/"
+  },
+  {
+   "id": "mcmapacultural.secult.ce.gov.br208222027-01-22",
+   "name": "Espetáculo imersivo \"A Criança Mais Velha do Mundo\"",
+   "venue": "Sala imersiva (andar -2 do Anexo)",
+   "lat": -3.727434,
+   "lng": -38.5046083,
+   "start": 1800651600000,
+   "end": 1800655200000,
+   "size": 500,
+   "source": "Mapa Cultural do Ceará",
+   "link": "https://mapacultural.secult.ce.gov.br/evento/23197/"
+  },
+  {
+   "id": "mcmapacultural.secult.ce.gov.br209332027-01-22",
+   "name": "(Convocatória) - Espetáculo As Anjas",
+   "venue": "Teatro",
+   "lat": -3.7269001,
+   "lng": -38.5296251,
+   "start": 1800653400000,
+   "end": 1800658800000,
+   "size": 500,
+   "source": "Mapa Cultural do Ceará",
+   "link": "https://mapacultural.secult.ce.gov.br/evento/23325/"
+  },
+  {
    "id": "uh_evento_sp_sao-paulo_forever-young-168831800655200000",
    "name": "Forever Young",
    "venue": "Teatro Sabesp Frei Caneca",
@@ -3444,6 +3444,30 @@
    "size": 1500,
    "source": "Uhuu",
    "link": "https://uhuu.com/evento/sp/sao-paulo/forever-young-16883"
+  },
+  {
+   "id": "mcmapacultural.secult.ce.gov.br208932027-01-22",
+   "name": "Férias no Dragão - Banda Bokerman + Orquestra Cearense de Rabecas",
+   "venue": "Espaço Rogaciano Leite Filho",
+   "lat": -3.72281585137137,
+   "lng": -38.520040512085,
+   "start": 1800657000000,
+   "end": 1800664200000,
+   "size": 500,
+   "source": "Mapa Cultural do Ceará",
+   "link": "https://mapacultural.secult.ce.gov.br/evento/23285/"
+  },
+  {
+   "id": "mcmapacultural.secult.ce.gov.br208942027-01-22",
+   "name": "Dança - Espetáculo \"O Advento do Ser\"",
+   "venue": "Teatro",
+   "lat": -3.7214824,
+   "lng": -38.5201971,
+   "start": 1800658800000,
+   "end": 1800661200000,
+   "size": 500,
+   "source": "Mapa Cultural do Ceará",
+   "link": "https://mapacultural.secult.ce.gov.br/evento/23286/"
   },
   {
    "id": "uh_evento_rj_rio-de-janeiro_baixa-sociedade-a-comedia-de-juca-de-oliveira-172351800658800000",
@@ -3518,18 +3542,6 @@
    "link": "https://uhuu.com/evento/sp/sao-paulo/iron-maiden-symphonic-16862"
   },
   {
-   "id": "uh_evento_rj_rio-de-janeiro_orochi-dj-xande-e-bernini-172971800666000000",
-   "name": "Orochi, Dj Xande e Bernini",
-   "venue": "Espaço Hall",
-   "lat": -22.9608957,
-   "lng": -43.3565433,
-   "start": 1800666000000,
-   "end": 1800675000000,
-   "size": 1500,
-   "source": "Uhuu",
-   "link": "https://uhuu.com/evento/rj/rio-de-janeiro/orochi-dj-xande-e-bernini-17297"
-  },
-  {
    "id": "uh_evento_rj_sao-joao-de-meriti_yan-e-ta-na-mente-172981800666000000",
    "name": "Yan e Tá na Mente",
    "venue": "Via Music Hall",
@@ -3540,6 +3552,18 @@
    "size": 1500,
    "source": "Uhuu",
    "link": "https://uhuu.com/evento/rj/sao-joao-de-meriti/yan-e-ta-na-mente-17298"
+  },
+  {
+   "id": "uh_evento_rj_rio-de-janeiro_orochi-dj-xande-e-bernini-172971800666000000",
+   "name": "Orochi, Dj Xande e Bernini",
+   "venue": "Espaço Hall",
+   "lat": -22.9608957,
+   "lng": -43.3565433,
+   "start": 1800666000000,
+   "end": 1800675000000,
+   "size": 1500,
+   "source": "Uhuu",
+   "link": "https://uhuu.com/evento/rj/rio-de-janeiro/orochi-dj-xande-e-bernini-17297"
   },
   {
    "id": "sp_eventos_explode-coracao-2_2027-01-23",
@@ -3564,6 +3588,30 @@
    "end": 1800680400000,
    "source": "Espaço Unimed",
    "link": "https://www.espacounimed.com.br/show/baco-exu-do-blues-4/"
+  },
+  {
+   "id": "mcmapacultural.secult.ce.gov.br208962027-01-23",
+   "name": "Vivência \"Sábado no Museu: entre serras, portos e mares\"",
+   "venue": "Museu de Arte Contemporânea - MAC",
+   "lat": -3.72281585137137,
+   "lng": -38.520040512085,
+   "start": 1800723600000,
+   "end": 1800734400000,
+   "size": 500,
+   "source": "Mapa Cultural do Ceará",
+   "link": "https://mapacultural.secult.ce.gov.br/evento/23288/"
+  },
+  {
+   "id": "mcmapacultural.secult.ce.gov.br208952027-01-23",
+   "name": "Momento da Arqueoastronomia",
+   "venue": "Planetário Rubens de Azevedo",
+   "lat": -3.72095297120734,
+   "lng": -38.5200619697571,
+   "start": 1800727200000,
+   "end": 1800730800000,
+   "size": 500,
+   "source": "Mapa Cultural do Ceará",
+   "link": "https://mapacultural.secult.ce.gov.br/evento/23287/"
   },
   {
    "id": "uh_evento_sp_sao-paulo_grupo-triii-show-dia-de-festa-168431800729000000",
@@ -3611,6 +3659,18 @@
    "source": "Futebol"
   },
   {
+   "id": "mcmapacultural.secult.ce.gov.br208972027-01-23",
+   "name": "Planeta Hip Hop (Cypher + Batalha de Break)",
+   "venue": "Arena Dragão do Mar",
+   "lat": -3.72281585137137,
+   "lng": -38.520040512085,
+   "start": 1800730800000,
+   "end": 1800748800000,
+   "size": 500,
+   "source": "Mapa Cultural do Ceará",
+   "link": "https://mapacultural.secult.ce.gov.br/evento/23289/"
+  },
+  {
    "id": "uh_evento_sp_sao-paulo_circo-spacial-spark-165111800730800000",
    "name": "Circo Spacial - SPARK",
    "venue": "Circo Spacial",
@@ -3633,28 +3693,6 @@
    "size": 1500,
    "source": "Uhuu",
    "link": "https://uhuu.com/evento/rj/rio-de-janeiro/trilhas-epicas-de-game-of-thrones-e-senhor-dos-aneis-16792"
-  },
-  {
-   "id": "f401937543",
-   "name": "Fluminense x Vasco da Gama",
-   "venue": "Estádio Jornalista Mário Filho",
-   "lat": -22.9122,
-   "lng": -43.2302,
-   "start": 1800734400000,
-   "end": 1800741600000,
-   "size": 78838,
-   "source": "Futebol"
-  },
-  {
-   "id": "f401937542",
-   "name": "Volta Redonda x Americano Campos",
-   "venue": "Estádio Municipal General Sylvio Raulino de Oliveira",
-   "lat": -22.5083,
-   "lng": -44.097,
-   "start": 1800734400000,
-   "end": 1800741600000,
-   "size": 15000,
-   "source": "Futebol"
   },
   {
    "id": "f401940511",
@@ -3688,6 +3726,64 @@
    "end": 1800741600000,
    "size": 15000,
    "source": "Futebol"
+  },
+  {
+   "id": "f401937543",
+   "name": "Fluminense x Vasco da Gama",
+   "venue": "Estádio Jornalista Mário Filho",
+   "lat": -22.9122,
+   "lng": -43.2302,
+   "start": 1800734400000,
+   "end": 1800741600000,
+   "size": 78838,
+   "source": "Futebol"
+  },
+  {
+   "id": "f401937542",
+   "name": "Volta Redonda x Americano Campos",
+   "venue": "Estádio Municipal General Sylvio Raulino de Oliveira",
+   "lat": -22.5083,
+   "lng": -44.097,
+   "start": 1800734400000,
+   "end": 1800741600000,
+   "size": 15000,
+   "source": "Futebol"
+  },
+  {
+   "id": "mcmapacultural.secult.ce.gov.br208322027-01-23",
+   "name": "(Convocatória) - Espetáculo Ora Bolas! A saga mirabolante dos besouros rola-bosta",
+   "venue": "Teatro",
+   "lat": -3.7269001,
+   "lng": -38.5296251,
+   "start": 1800734400000,
+   "end": 1800737700000,
+   "size": 500,
+   "source": "Mapa Cultural do Ceará",
+   "link": "https://mapacultural.secult.ce.gov.br/evento/23206/"
+  },
+  {
+   "id": "mcmapacultural.secult.ce.gov.br208982027-01-23",
+   "name": "Espetáculo \"Mistérios de Fim-Fim\"",
+   "venue": "Teatro",
+   "lat": -3.7214824,
+   "lng": -38.5201971,
+   "start": 1800734400000,
+   "end": 1800736500000,
+   "size": 500,
+   "source": "Mapa Cultural do Ceará",
+   "link": "https://mapacultural.secult.ce.gov.br/evento/23290/"
+  },
+  {
+   "id": "mcmapacultural.secult.ce.gov.br208232027-01-23",
+   "name": "Roda de Samba com Gabi Nunes",
+   "venue": "Praça do MIS",
+   "lat": -3.727434,
+   "lng": -38.5046083,
+   "start": 1800736200000,
+   "end": 1800743400000,
+   "size": 500,
+   "source": "Mapa Cultural do Ceará",
+   "link": "https://mapacultural.secult.ce.gov.br/evento/23198/"
   },
   {
    "id": "uh_evento_sp_sao-paulo_o-neguinho-da-beija-flor-musical-171611800736200000",
@@ -3760,6 +3856,30 @@
    "size": 600,
    "source": "Google Eventos",
    "link": "https://www.instagram.com/p/DV3lpg0DR_W/"
+  },
+  {
+   "id": "mcmapacultural.secult.ce.gov.br208992027-01-23",
+   "name": "Férias no Dragão - Dona Zefinha + Alesandra Leão convida Kiko Dinucci",
+   "venue": "Novo Anfiteatro do Centro Dragão do Mar de Arte e Cultura",
+   "lat": -3.72281585137137,
+   "lng": -38.520040512085,
+   "start": 1800743400000,
+   "end": 1800754200000,
+   "size": 500,
+   "source": "Mapa Cultural do Ceará",
+   "link": "https://mapacultural.secult.ce.gov.br/evento/23291/"
+  },
+  {
+   "id": "mcmapacultural.secult.ce.gov.br209002027-01-23",
+   "name": "Dança - Espetáculo \"O Advento do Ser\"",
+   "venue": "Teatro",
+   "lat": -3.7214824,
+   "lng": -38.5201971,
+   "start": 1800745200000,
+   "end": 1800747600000,
+   "size": 500,
+   "source": "Mapa Cultural do Ceará",
+   "link": "https://mapacultural.secult.ce.gov.br/evento/23292/"
   },
   {
    "id": "uh_evento_rj_rio-de-janeiro_baixa-sociedade-a-comedia-de-juca-de-oliveira-172351800745200000",
@@ -3844,6 +3964,18 @@
    "size": 1500,
    "source": "Uhuu",
    "link": "https://uhuu.com/evento/rj/rio-de-janeiro/oswaldo-montenegro-em-sua-turne-a-danca-dos-signos-17088"
+  },
+  {
+   "id": "uh_evento_sp_sao-paulo_circo-spacial-spark-165111800799200000",
+   "name": "Circo Spacial - SPARK",
+   "venue": "Circo Spacial",
+   "lat": -23.6899985,
+   "lng": -46.7156159,
+   "start": 1800799200000,
+   "end": 1800808200000,
+   "size": 1500,
+   "source": "Uhuu",
+   "link": "https://uhuu.com/evento/sp/sao-paulo/circo-spacial-spark-16511"
   }
  ]
 }
