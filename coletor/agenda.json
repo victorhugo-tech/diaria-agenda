@@ -1,22 +1,22 @@
 {
- "at": 1798091304880,
+ "at": 1798092664734,
  "status": {
+  "Tokio Marine Hall": "14 eventos",
+  "Blue Note": "21 eventos",
+  "Distrito Anhembi": "falhou (403); mantidos 10 da última vez",
+  "JazzB": "7 eventos",
   "Mapa Cultural do Ceará": "falhou (500); mantidos 71 da última vez",
   "Espaço Unimed": "24 eventos",
+  "Google Eventos": "42 eventos",
   "Sala São Paulo": "40 eventos",
-  "Blue Note": "21 eventos",
-  "Tokio Marine Hall": "14 eventos",
-  "JazzB": "7 eventos",
+  "Nubank Parque": "5 eventos",
   "Expo Center Norte": "38 eventos",
   "São Paulo Expo": "0 eventos",
-  "Nubank Parque": "5 eventos",
-  "Audio": "5 eventos",
-  "Terra SP": "4 eventos",
-  "Google Eventos": "42 eventos",
   "Suhai Music Hall": "11 eventos",
+  "Terra SP": "4 eventos",
+  "Audio": "5 eventos",
+  "Futebol": "59 eventos",
   "Casa Natura Musical": "14 eventos",
-  "Distrito Anhembi": "11 eventos",
-  "Futebol": "63 eventos",
   "Uhuu": "426 eventos"
  },
  "events": [
@@ -213,7 +213,7 @@
    "link": "https://uhuu.com/evento/sp/sao-paulo/gongada-de-natal-17082"
   },
   {
-   "id": "sp_eventos_26-12-terraneja-festadobranco-ultimadoano_2026-12-26",
+   "id": "sp_eventos_26-12-terraneja-festadobranco-ultimadoano_2026-12-27",
    "name": "Terraneja – Festa do Branco | A ÚLTIMA DO ANO",
    "venue": "Terra SP",
    "lat": -23.6719,
@@ -451,7 +451,7 @@
    "link": "https://mapacultural.secult.ce.gov.br/evento/22028/"
   },
   {
-   "id": "sp_eventos_30-12-sorriso-maroto-e-na-hora_h_2026-12-30",
+   "id": "sp_eventos_30-12-sorriso-maroto-e-na-hora_h_2026-12-31",
    "name": "Sorriso Maroto & Na Hora H",
    "venue": "Terra SP",
    "lat": -23.6719,
@@ -511,7 +511,7 @@
    "link": "https://www.roleagora.com.br/event/jackie-carlini-bourbon-street-music-club-jazz-moema-sao-paulo-sp-dez-2026"
   },
   {
-   "id": "sp_1475-reveillon-agrada-gregos2026-12-31",
+   "id": "sp_1475-reveillon-agrada-gregos2027-01-01",
    "name": "Réveillon Agrada Gregos",
    "venue": "Audio",
    "lat": -23.5284,
@@ -699,17 +699,6 @@
    "link": "https://bluenotesp.com/shows/dominic-miller/"
   },
   {
-   "id": "f401941895",
-   "name": "Capivariano x BATAGUASSU",
-   "venue": "Arena Capivari",
-   "lat": -22.9939,
-   "lng": -47.5144,
-   "start": 1799195400000,
-   "end": 1799202600000,
-   "size": 15000,
-   "source": "Futebol"
-  },
-  {
    "id": "bn_shows_dominic-miller_1799199000000",
    "name": "DOMINIC MILLER",
    "venue": "Blue Note São Paulo",
@@ -892,17 +881,6 @@
    "link": "https://bluenotesp.com/shows/divas-do-jazz-por-indiana-nomma/"
   },
   {
-   "id": "f401935844",
-   "name": "Villa Nova-MG x Cruzeiro",
-   "venue": "Estádio Municipal Castor Cifuentes",
-   "lat": -19.9876,
-   "lng": -43.8448,
-   "start": 1799281800000,
-   "end": 1799289000000,
-   "size": 15000,
-   "source": "Futebol"
-  },
-  {
    "id": "bn_shows_rush-ontem-hoje-e-amanha_1799285400000",
    "name": "RUSH ONTEM HOJE E AMANHÃ",
    "venue": "Blue Note São Paulo",
@@ -1010,18 +988,7 @@
    "link": "https://uhuu.com/evento/sp/sao-paulo/o-neguinho-da-beija-flor-musical-17161"
   },
   {
-   "id": "f401941902",
-   "name": "Luverdense x Gurupi",
-   "venue": "Estádio Municipal Passo das Emas",
-   "lat": -13.0745,
-   "lng": -55.9242,
-   "start": 1799368200000,
-   "end": 1799375400000,
-   "size": 15000,
-   "source": "Futebol"
-  },
-  {
-   "id": "sp_1490-pagode-do-pericao2027-01-07",
+   "id": "sp_1490-pagode-do-pericao2027-01-08",
    "name": "Pagode do Pericão",
    "venue": "Audio",
    "lat": -23.5284,
@@ -1201,7 +1168,7 @@
    "link": "https://uhuu.com/evento/rj/sao-joao-de-meriti/vitinho-e-nego-damoe-17323"
   },
   {
-   "id": "sp_1498-mariroots2027-01-08",
+   "id": "sp_1498-mariroots2027-01-09",
    "name": "Mariroots",
    "venue": "Audio",
    "lat": -23.5284,
@@ -2059,17 +2026,6 @@
    "link": "https://bluenotesp.com/shows/thunder-blues-in-a-tarantino-experience/"
   },
   {
-   "id": "f401935832",
-   "name": "Atlético-MG x URT",
-   "venue": "Arena MRV",
-   "lat": -19.93,
-   "lng": -44.0139,
-   "start": 1799886600000,
-   "end": 1799893800000,
-   "size": 15000,
-   "source": "Futebol"
-  },
-  {
    "id": "bn_shows_grag-queen_1799890200000",
    "name": "GRAG QUEEN",
    "venue": "Blue Note São Paulo",
@@ -2154,7 +2110,7 @@
    "link": "https://uhuu.com/evento/sp/sao-paulo/o-neguinho-da-beija-flor-musical-17161"
   },
   {
-   "id": "sp_1491-pagode-do-pericao2027-01-14",
+   "id": "sp_1491-pagode-do-pericao2027-01-15",
    "name": "Pagode do Pericão",
    "venue": "Audio",
    "lat": -23.5284,
@@ -2526,28 +2482,6 @@
    "source": "Futebol"
   },
   {
-   "id": "f401937529",
-   "name": "Americano Campos x Sampaio Correa RJ",
-   "venue": "Estádio Cláudio Moacyr de Azevedo",
-   "lat": -22.3567,
-   "lng": -41.7717,
-   "start": 1800129600000,
-   "end": 1800136800000,
-   "size": 15000,
-   "source": "Futebol"
-  },
-  {
-   "id": "f401937528",
-   "name": "Madureira x Volta Redonda",
-   "venue": "Estádio Aniceto Moscoso",
-   "lat": -22.8697,
-   "lng": -43.3372,
-   "start": 1800129600000,
-   "end": 1800136800000,
-   "size": 15000,
-   "source": "Futebol"
-  },
-  {
    "id": "f401940504",
    "name": "Brasil de Pelotas x São José-RS",
    "venue": "Estádio Bento Freitas",
@@ -2586,6 +2520,28 @@
    "venue": "Estádio 19 de Outubro",
    "lat": -28.393,
    "lng": -53.9189,
+   "start": 1800129600000,
+   "end": 1800136800000,
+   "size": 15000,
+   "source": "Futebol"
+  },
+  {
+   "id": "f401937529",
+   "name": "Americano Campos x Sampaio Correa RJ",
+   "venue": "Estádio Cláudio Moacyr de Azevedo",
+   "lat": -22.3567,
+   "lng": -41.7717,
+   "start": 1800129600000,
+   "end": 1800136800000,
+   "size": 15000,
+   "source": "Futebol"
+  },
+  {
+   "id": "f401937528",
+   "name": "Madureira x Volta Redonda",
+   "venue": "Estádio Aniceto Moscoso",
+   "lat": -22.8697,
+   "lng": -43.3372,
    "start": 1800129600000,
    "end": 1800136800000,
    "size": 15000,
@@ -2759,7 +2715,7 @@
    "link": "https://uhuu.com/evento/sp/sao-paulo/o-neguinho-da-beija-flor-musical-17161"
   },
   {
-   "id": "sp_fugees_2027-01-16",
+   "id": "sp_fugees_2027-01-17",
    "name": "FUGEES",
    "venue": "Nubank Parque (Allianz Parque)",
    "lat": -23.5275,
@@ -2771,7 +2727,7 @@
    "link": "https://nubankparque.com/fugees/"
   },
   {
-   "id": "sp_eventos_gaby-amarantos_2027-01-16",
+   "id": "sp_eventos_gaby-amarantos_2027-01-17",
    "name": "Gaby Amarantos",
    "venue": "Casa Natura Musical",
    "lat": -23.568,
@@ -2807,7 +2763,7 @@
    "link": "https://uhuu.com/evento/rj/sao-joao-de-meriti/cabelinho-ramon-ramos-e-djs-17290"
   },
   {
-   "id": "sp_eventos_16-01-fresno-carta-de-adeus_2027-01-16",
+   "id": "sp_eventos_16-01-fresno-carta-de-adeus_2027-01-17",
    "name": "FRESNO – CARTA DE ADEUS",
    "venue": "Terra SP",
    "lat": -23.6719,
@@ -2819,7 +2775,7 @@
    "link": "https://terrasp.com/eventos/16-01-fresno-carta-de-adeus/"
   },
   {
-   "id": "sp_1505-esquenta-do-bloco-agrada-gregos---meu-santo-e-pop2027-01-16",
+   "id": "sp_1505-esquenta-do-bloco-agrada-gregos---meu-santo-e-pop2027-01-17",
    "name": "Esquenta do Bloco Agrada Gregos + Meu Santo é Pop",
    "venue": "Audio",
    "lat": -23.5284,
@@ -3201,6 +3157,39 @@
    "link": "https://uhuu.com/evento/rj/rio-de-janeiro/yan-fabinho-e-nego-damoe-17313"
   },
   {
+   "id": "f401940739",
+   "name": "Grêmio x Internacional",
+   "venue": "Arena do Grêmio",
+   "lat": -29.974,
+   "lng": -51.195,
+   "start": 1800475200000,
+   "end": 1800482400000,
+   "size": 15000,
+   "source": "Futebol"
+  },
+  {
+   "id": "f401940746",
+   "name": "Monsoon x Novo Hamburgo",
+   "venue": "Montanha dos Vinhedos",
+   "lat": -29.1537,
+   "lng": -51.5366,
+   "start": 1800475200000,
+   "end": 1800482400000,
+   "size": 15000,
+   "source": "Futebol"
+  },
+  {
+   "id": "f401940501",
+   "name": "Passo Fundo x Ypiranga",
+   "venue": "Vermelhão da Serra",
+   "lat": -28.2825,
+   "lng": -52.3764,
+   "start": 1800475200000,
+   "end": 1800482400000,
+   "size": 15000,
+   "source": "Futebol"
+  },
+  {
    "id": "f401937526",
    "name": "Americano Campos x Flamengo",
    "venue": "Estádio Estadual Kleber José de Andrade",
@@ -3239,39 +3228,6 @@
    "venue": "Estádio Municipal General Sylvio Raulino de Oliveira",
    "lat": -22.5083,
    "lng": -44.097,
-   "start": 1800475200000,
-   "end": 1800482400000,
-   "size": 15000,
-   "source": "Futebol"
-  },
-  {
-   "id": "f401940739",
-   "name": "Grêmio x Internacional",
-   "venue": "Arena do Grêmio",
-   "lat": -29.974,
-   "lng": -51.195,
-   "start": 1800475200000,
-   "end": 1800482400000,
-   "size": 15000,
-   "source": "Futebol"
-  },
-  {
-   "id": "f401940746",
-   "name": "Monsoon x Novo Hamburgo",
-   "venue": "Montanha dos Vinhedos",
-   "lat": -29.1537,
-   "lng": -51.5366,
-   "start": 1800475200000,
-   "end": 1800482400000,
-   "size": 15000,
-   "source": "Futebol"
-  },
-  {
-   "id": "f401940501",
-   "name": "Passo Fundo x Ypiranga",
-   "venue": "Vermelhão da Serra",
-   "lat": -28.2825,
-   "lng": -52.3764,
    "start": 1800475200000,
    "end": 1800482400000,
    "size": 15000,
@@ -3466,7 +3422,7 @@
    "link": "https://uhuu.com/evento/rs/porto-alegre/toc-uma-comedia-obsessiva-compulsiva-17131"
   },
   {
-   "id": "sp_eventos_forro-sapatao_2027-01-21",
+   "id": "sp_eventos_forro-sapatao_2027-01-22",
    "name": "Forró sapatão",
    "venue": "Casa Natura Musical",
    "lat": -23.568,
@@ -3586,7 +3542,7 @@
    "link": "https://uhuu.com/evento/rj/sao-joao-de-meriti/yan-e-ta-na-mente-17298"
   },
   {
-   "id": "sp_eventos_explode-coracao-2_2027-01-22",
+   "id": "sp_eventos_explode-coracao-2_2027-01-23",
    "name": "Explode Coração",
    "venue": "Casa Natura Musical",
    "lat": -23.568,
@@ -3679,6 +3635,28 @@
    "link": "https://uhuu.com/evento/rj/rio-de-janeiro/trilhas-epicas-de-game-of-thrones-e-senhor-dos-aneis-16792"
   },
   {
+   "id": "f401937543",
+   "name": "Fluminense x Vasco da Gama",
+   "venue": "Estádio Jornalista Mário Filho",
+   "lat": -22.9122,
+   "lng": -43.2302,
+   "start": 1800734400000,
+   "end": 1800741600000,
+   "size": 78838,
+   "source": "Futebol"
+  },
+  {
+   "id": "f401937542",
+   "name": "Volta Redonda x Americano Campos",
+   "venue": "Estádio Municipal General Sylvio Raulino de Oliveira",
+   "lat": -22.5083,
+   "lng": -44.097,
+   "start": 1800734400000,
+   "end": 1800741600000,
+   "size": 15000,
+   "source": "Futebol"
+  },
+  {
    "id": "f401940511",
    "name": "Grêmio x Brasil de Pelotas",
    "venue": "Arena do Grêmio",
@@ -3706,28 +3684,6 @@
    "venue": "Vermelhão da Serra",
    "lat": -28.2825,
    "lng": -52.3764,
-   "start": 1800734400000,
-   "end": 1800741600000,
-   "size": 15000,
-   "source": "Futebol"
-  },
-  {
-   "id": "f401937543",
-   "name": "Fluminense x Vasco da Gama",
-   "venue": "Estádio Jornalista Mário Filho",
-   "lat": -22.9122,
-   "lng": -43.2302,
-   "start": 1800734400000,
-   "end": 1800741600000,
-   "size": 78838,
-   "source": "Futebol"
-  },
-  {
-   "id": "f401937542",
-   "name": "Volta Redonda x Americano Campos",
-   "venue": "Estádio Municipal General Sylvio Raulino de Oliveira",
-   "lat": -22.5083,
-   "lng": -44.097,
    "start": 1800734400000,
    "end": 1800741600000,
    "size": 15000,
@@ -3854,7 +3810,7 @@
    "link": "https://uhuu.com/evento/sp/sao-paulo/o-neguinho-da-beija-flor-musical-17161"
   },
   {
-   "id": "sp_eventos_23-01-veigh-mc-hariel_2027-01-23",
+   "id": "sp_eventos_23-01-veigh-mc-hariel_2027-01-24",
    "name": "Veigh & MC Hariel",
    "venue": "Terra SP",
    "lat": -23.6719,
@@ -3866,7 +3822,7 @@
    "link": "https://terrasp.com/eventos/23-01-veigh-mc-hariel/"
   },
   {
-   "id": "sp_eventos_confraria-do-pasmado-2_2027-01-23",
+   "id": "sp_eventos_confraria-do-pasmado-2_2027-01-24",
    "name": "Confraria do Pasmado",
    "venue": "Casa Natura Musical",
    "lat": -23.568,
