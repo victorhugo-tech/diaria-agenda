@@ -1,64 +1,28 @@
 {
- "at": 1798161582741,
+ "at": 1798216476091,
  "status": {
-  "Google Eventos": "28 eventos",
   "Tokio Marine Hall": "14 eventos",
-  "Blue Note": "21 eventos",
   "Distrito Anhembi": "falhou (403); mantidos 10 da última vez",
   "JazzB": "8 eventos",
   "Espaço Unimed": "24 eventos",
+  "Mapa Cultural do Ceará": "87 eventos",
   "Sala São Paulo": "40 eventos",
   "Expo Center Norte": "38 eventos",
-  "Mapa Cultural do Ceará": "87 eventos",
   "Nubank Parque": "5 eventos",
+  "Blue Note": "21 eventos",
   "São Paulo Expo": "0 eventos",
   "Suhai Music Hall": "11 eventos",
   "Terra SP": "4 eventos",
+  "Futebol": "82 eventos",
   "Audio": "5 eventos",
-  "Futebol": "59 eventos",
+  "Google Eventos": "43 eventos",
   "Casa Natura Musical": "14 eventos",
   "Uhuu": "424 eventos"
  },
  "events": [
   {
-   "id": "srMultilingo_NightBaixo_Pinheiros_Bar1798151400000",
-   "name": "Multilingo Night",
-   "venue": "Baixo Pinheiros Bar",
-   "lat": -23.565996,
-   "lng": -46.6961361,
-   "start": 1798151400000,
-   "end": 1798160400000,
-   "size": 600,
-   "source": "Google Eventos",
-   "link": "https://www.instagram.com/p/DUN1nmXjjHy/"
-  },
-  {
-   "id": "srClub_A_Especial_de_NatalClub_A1798160400000",
-   "name": "Club A Especial de Natal",
-   "venue": "Club A",
-   "lat": -23.615608599999998,
-   "lng": -46.6648034,
-   "start": 1798160400000,
-   "end": 1798182000000,
-   "size": 600,
-   "source": "Google Eventos",
-   "link": "https://www.sympla.com.br/evento/club-a-especial-de-natal/3662443"
-  },
-  {
-   "id": "srSamba_Noel_-_Aqui_o_Natal_vira_festaCasa_Areal1798171200000",
-   "name": "Samba Noel - Aqui o Natal vira festa",
-   "venue": "Casa Areal",
-   "lat": -23.6557076,
-   "lng": -46.5355108,
-   "start": 1798171200000,
-   "end": 1798192800000,
-   "size": 600,
-   "source": "Google Eventos",
-   "link": "https://www.instagram.com/reel/DhENOYNNfz8/"
-  },
-  {
-   "id": "srBaile_do_GatoKat_Klub1798246800000",
-   "name": "Baile do Gato",
+   "id": "srBaile_Do_Gato_Vs_Fica_Vai_Ter_Pop_Kat_Klub1798246800000",
+   "name": "Baile Do Gato Vs. Fica, Vai Ter Pop!",
    "venue": "Kat Klub",
    "lat": -23.552017,
    "lng": -46.6516989,
@@ -78,7 +42,7 @@
    "end": 1798306200000,
    "size": 600,
    "source": "Google Eventos",
-   "link": "https://ticketmetal.com/eventos/nu-metal-hangover-2026-12-26"
+   "link": "https://www.instagram.com/p/DhOgDEhy1H5/"
   },
   {
    "id": "srSummer_HitsMartinelli_Building1798304400000",
@@ -328,7 +292,7 @@
    "end": 1798421400000,
    "size": 600,
    "source": "Google Eventos",
-   "link": "https://www.stubhub.com/E-162638046?pcid=PSUSAEVECONALLEF426C5CF9E&ps_p=8&ps_placement=eventfeed&ps=vn-22469%7Cev-162638046%7Ccy-6331&ps_ev=162638046&efp=79.23&efl=15299894844&eft=1798085664"
+   "link": "https://www.stubhub.com/E-162638046?pcid=PSUSAEVECONALLEF426C5CF9E&ps_p=8&ps_placement=eventfeed&ps=vn-22469%7Cev-162638046%7Ccy-6331&ps_ev=162638046&efp=78.06&efl=15299894844&eft=1798208129"
   },
   {
    "id": "srCandlelight_Tributo_a_ColdplayTheatro_S_o_Pedro1798416000000",
@@ -415,6 +379,18 @@
    "link": "https://terrasp.com/eventos/30-12-sorriso-maroto-e-na-hora_h/"
   },
   {
+   "id": "srMultilingo_NightBaixo_Pinheiros_Bar1798756200000",
+   "name": "Multilingo Night",
+   "venue": "Baixo Pinheiros Bar",
+   "lat": -23.565996,
+   "lng": -46.6961361,
+   "start": 1798756200000,
+   "end": 1798765200000,
+   "size": 600,
+   "source": "Google Eventos",
+   "link": "https://www.instagram.com/p/DUN1nmXjjHy/"
+  },
+  {
    "id": "bn_shows_reveillon-2027_1798758000000",
    "name": "RÉVEILLON 2027",
    "venue": "Blue Note São Paulo",
@@ -427,18 +403,6 @@
    "link": "https://bluenotesp.com/shows/reveillon-2027/"
   },
   {
-   "id": "srR_veillon_da_TokyoTokyo_1798758000000",
-   "name": "Réveillon da Tokyo",
-   "venue": "Tokyo 東京",
-   "lat": -23.5453951,
-   "lng": -46.6451176,
-   "start": 1798758000000,
-   "end": 1798786800000,
-   "size": 600,
-   "source": "Google Eventos",
-   "link": "https://ma.to/event/reveillon-da-tokyo-2026-12-31"
-  },
-  {
    "id": "srR_veillonMartinelli_Building1798758000000",
    "name": "Réveillon",
    "venue": "Martinelli Building",
@@ -449,6 +413,18 @@
    "size": 600,
    "source": "Google Eventos",
    "link": "https://www.sympla.com.br/evento/reveillon-no-edificio-martinelli-12-horas-de-festa-com-kasino-31-12/3537493"
+  },
+  {
+   "id": "srCeia_de_R_veillon_2026_Canopy_By_Hilton_S_o_Paulo_JardinsCanopy_by_Hilton_Sao_Paulo_Jardins1798758000000",
+   "name": "Ceia de Réveillon 2026 | Canopy By Hilton São Paulo Jardins",
+   "venue": "Canopy by Hilton Sao Paulo Jardins",
+   "lat": -23.571244999999998,
+   "lng": -46.6535661,
+   "start": 1798758000000,
+   "end": 1798786800000,
+   "size": 600,
+   "source": "Google Eventos",
+   "link": "https://www.sympla.com.br/evento/ceia-de-reveillon-2026-canopy-by-hilton-sao-paulo-jardins/3613193"
   },
   {
    "id": "srBanda_Junkie_Box_-_Pop_RockBourbon_Street_Music_Club1798758000000",
@@ -473,6 +449,18 @@
    "end": 1798786800000,
    "source": "Audio",
    "link": "https://audiosp.com.br/1475-reveillon-agrada-gregos"
+  },
+  {
+   "id": "srR_veillon_Pantai_IIICrema_Club1798765200000",
+   "name": "Réveillon Pantai III",
+   "venue": "Crema Club",
+   "lat": -23.564350899999997,
+   "lng": -46.6941634,
+   "start": 1798765200000,
+   "end": 1798786800000,
+   "size": 600,
+   "source": "Google Eventos",
+   "link": "https://www.instagram.com/reel/Dg2oRA8x_pO/"
   },
   {
    "id": "mcmapacultural.secult.ce.gov.br208532027-01-02",
@@ -941,7 +929,7 @@
   },
   {
    "id": "jb1799366400000",
-   "name": "West Coast Jazz – Tributo a Gerry Mulligan e Jim Hall",
+   "name": "JAZZ INSTRUMENTAL West Coast Jazz – Tributo a Gerry Mulligan e Jim Hall",
    "venue": "JazzB",
    "lat": -23.5448,
    "lng": -46.6448,
@@ -1168,13 +1156,13 @@
    "link": "https://feverup.com/m/712109?utm_source=google&utm_medium=live_events-&utm_campaign=712109_gru&channel_id=FVR_MKT&session_id=610359612&date=2027-01-09&bf=itemised"
   },
   {
-   "id": "srCandlelight_Babies_Sons_cl_ssicosGrand_Mercure_S_o_Paulo_Ibirapuera1799501400000",
+   "id": "srCandlelight_Babies_Sons_cl_ssicosGrand_Mercure_S_o_Paulo_Ibirapuera1799507700000",
    "name": "Candlelight Babies: Sons clássicos",
    "venue": "Grand Mercure São Paulo Ibirapuera",
    "lat": -23.592680599999998,
    "lng": -46.6492917,
-   "start": 1799501400000,
-   "end": 1799510400000,
+   "start": 1799507700000,
+   "end": 1799516700000,
    "size": 600,
    "source": "Google Eventos"
   },
@@ -1215,6 +1203,17 @@
    "link": "https://saopaulosecreto.com/candlelight-vivaldi/"
   },
   {
+   "id": "f401936667",
+   "name": "Corinthians x Novorizontino",
+   "venue": "Neo Química Arena",
+   "lat": -23.5453,
+   "lng": -46.4743,
+   "start": 1799521200000,
+   "end": 1799528400000,
+   "size": 61606,
+   "source": "Futebol"
+  },
+  {
    "id": "uh_evento_sp_sao-paulo_reder-circus-abracadabra-com-dede-santana-diego-hypolito-172941799521200000",
    "name": "REDER CIRCUS - Abracadabra com Dedé Santana & Diego Hypolito - 07 a 17 de Janeiro",
    "venue": "Radial Leste",
@@ -1234,6 +1233,17 @@
    "lng": -48.233,
    "start": 1799523000000,
    "end": 1799530200000,
+   "size": 15000,
+   "source": "Futebol"
+  },
+  {
+   "id": "f401936678",
+   "name": "Ferroviária x Portuguesa",
+   "venue": "Estádio Municipal Olivério Bazzani Filho",
+   "lat": -21.7744,
+   "lng": -48.1699,
+   "start": 1799524800000,
+   "end": 1799532000000,
    "size": 15000,
    "source": "Futebol"
   },
@@ -1343,6 +1353,17 @@
    "link": "https://uhuu.com/evento/pe/recife/bluey-ao-vivo-diversao-em-familia-17103"
   },
   {
+   "id": "f401936680",
+   "name": "Red Bull Bragantino x EC Noroeste",
+   "venue": "Estádio Cícero de Souza Marques",
+   "lat": -22.9511,
+   "lng": -46.5304,
+   "start": 1799531100000,
+   "end": 1799538300000,
+   "size": 10000,
+   "source": "Futebol"
+  },
+  {
    "id": "f401935842",
    "name": "América Mineiro x North EC",
    "venue": "Estádio Raimundo Sampaio (Arena Independência)",
@@ -1449,6 +1470,17 @@
    "link": "https://bluenotesp.com/shows/banda-mantiqueira/"
   },
   {
+   "id": "f401936689",
+   "name": "Capivariano x Palmeiras",
+   "venue": "Arena Capivari",
+   "lat": -22.9939,
+   "lng": -47.5144,
+   "start": 1799537400000,
+   "end": 1799544600000,
+   "size": 15000,
+   "source": "Futebol"
+  },
+  {
    "id": "uh_evento_sp_sao-paulo_o-neguinho-da-beija-flor-musical-171611799537400000",
    "name": "O Neguinho da Beija-Flor Musical - 07 a 31 de Janeiro",
    "venue": "Teatro Claro MAIS SP",
@@ -1462,7 +1494,7 @@
   },
   {
    "id": "jb1799539200000",
-   "name": "Marcos Hasselmann e Joseval Paes Band",
+   "name": "SOUL JAZZ Marcos Hasselmann e Joseval Paes Band",
    "venue": "JazzB",
    "lat": -23.5448,
    "lng": -46.6448,
@@ -1495,6 +1527,17 @@
    "size": 1500,
    "source": "Uhuu",
    "link": "https://uhuu.com/evento/pe/recife/bluey-ao-vivo-diversao-em-familia-17103"
+  },
+  {
+   "id": "f401936677",
+   "name": "CA Juventus x São Bernardo",
+   "venue": "Estádio Conde Rodolfo Crespi",
+   "lat": -23.5534,
+   "lng": -46.6048,
+   "start": 1799604000000,
+   "end": 1799611200000,
+   "size": 4000,
+   "source": "Futebol"
   },
   {
    "id": "uh_evento_sp_sao-paulo_reder-circus-abracadabra-com-dede-santana-diego-hypolito-172941799604000000",
@@ -1567,6 +1610,17 @@
    "size": 500,
    "source": "Mapa Cultural do Ceará",
    "link": "https://mapacultural.secult.ce.gov.br/evento/23263/"
+  },
+  {
+   "id": "f401936716",
+   "name": "Primavera SP x Botafogo-SP",
+   "venue": "Estádio Ítalo Mário Limongi",
+   "lat": -23.0889,
+   "lng": -47.2046,
+   "start": 1799611200000,
+   "end": 1799618400000,
+   "size": 15000,
+   "source": "Futebol"
   },
   {
    "id": "mcmapacultural.secult.ce.gov.br208752027-01-10",
@@ -1795,6 +1849,17 @@
    "link": "https://mapacultural.secult.ce.gov.br/evento/22977/"
   },
   {
+   "id": "f401936696",
+   "name": "Novorizontino x Capivariano",
+   "venue": "Estádio Doutor Jorge Ismael de Biasi",
+   "lat": -21.4668,
+   "lng": -49.232,
+   "start": 1799791200000,
+   "end": 1799798400000,
+   "size": 15000,
+   "source": "Futebol"
+  },
+  {
    "id": "mcmapacultural.secult.ce.gov.br208772027-01-12",
    "name": "Teatro da Terça - Espetáculo \"JARARACA[S]\"",
    "venue": "Teatro",
@@ -1829,28 +1894,6 @@
    "end": 1799800200000,
    "source": "Blue Note",
    "link": "https://bluenotesp.com/shows/bia-goes-canta-leny-rosa-e-joyce/"
-  },
-  {
-   "id": "f401937554",
-   "name": "Flamengo x Boavista",
-   "venue": "Estádio Estadual Jornalista Edgar Augusto Proença",
-   "lat": -1.3812,
-   "lng": -48.4439,
-   "start": 1799870400000,
-   "end": 1799877600000,
-   "size": 15000,
-   "source": "Futebol"
-  },
-  {
-   "id": "f401937549",
-   "name": "Vasco da Gama x Madureira",
-   "venue": "Estádio Vasco da Gama",
-   "lat": -22.8908,
-   "lng": -43.2283,
-   "start": 1799870400000,
-   "end": 1799877600000,
-   "size": 15000,
-   "source": "Futebol"
   },
   {
    "id": "f401940506",
@@ -1897,6 +1940,17 @@
    "source": "Futebol"
   },
   {
+   "id": "f401936679",
+   "name": "Guarani x Red Bull Bragantino",
+   "venue": "Estádio Brinco de Ouro da Princesa",
+   "lat": -22.9096,
+   "lng": -47.0434,
+   "start": 1799877600000,
+   "end": 1799884800000,
+   "size": 29130,
+   "source": "Futebol"
+  },
+  {
    "id": "f401935834",
    "name": "Betim FC x América Mineiro",
    "venue": "Arena Urbsan",
@@ -1930,6 +1984,17 @@
    "source": "Futebol"
   },
   {
+   "id": "f401936693",
+   "name": "Palmeiras x Santos",
+   "venue": "Nubank Parque (Allianz Parque)",
+   "lat": -23.5275,
+   "lng": -46.6785,
+   "start": 1799879400000,
+   "end": 1799886600000,
+   "size": 43000,
+   "source": "Futebol"
+  },
+  {
    "id": "mcmapacultural.secult.ce.gov.br208782027-01-13",
    "name": "Quarta do Circo - Espetáculo \"Estrela Negra\"",
    "venue": "Teatro",
@@ -1940,6 +2005,17 @@
    "size": 500,
    "source": "Mapa Cultural do Ceará",
    "link": "https://mapacultural.secult.ce.gov.br/evento/23270/"
+  },
+  {
+   "id": "f401936662",
+   "name": "Botafogo-SP x CA Juventus",
+   "venue": "Estádio Santa Cruz",
+   "lat": -21.2024,
+   "lng": -47.7901,
+   "start": 1799881200000,
+   "end": 1799888400000,
+   "size": 29000,
+   "source": "Futebol"
   },
   {
    "id": "uh_evento_rj_rio-de-janeiro_suzy-brasil-em-massagem-tantrica-171921799881200000",
@@ -2002,6 +2078,17 @@
    "link": "https://bluenotesp.com/shows/grag-queen/"
   },
   {
+   "id": "f401936682",
+   "name": "Mirassol x Ferroviária",
+   "venue": "Maião",
+   "lat": -20.8221,
+   "lng": -49.5065,
+   "start": 1799964000000,
+   "end": 1799971200000,
+   "size": 15000,
+   "source": "Futebol"
+  },
+  {
    "id": "mcmapacultural.secult.ce.gov.br208792027-01-14",
    "name": "Noite das Estrelas",
    "venue": "Planetário Rubens de Azevedo",
@@ -2024,6 +2111,17 @@
    "size": 1500,
    "source": "Uhuu",
    "link": "https://uhuu.com/evento/sp/sao-paulo/reder-circus-abracadabra-com-dede-santana-diego-hypolito-17294"
+  },
+  {
+   "id": "f401936666",
+   "name": "EC Noroeste x Corinthians",
+   "venue": "Estádio Alfredo de Castilho",
+   "lat": -22.3244,
+   "lng": -49.0978,
+   "start": 1799965800000,
+   "end": 1799973000000,
+   "size": 15000,
+   "source": "Futebol"
   },
   {
    "id": "mcmapacultural.secult.ce.gov.br208802027-01-14",
@@ -2446,28 +2544,6 @@
    "source": "Futebol"
   },
   {
-   "id": "f401937529",
-   "name": "Americano Campos x Sampaio Correa RJ",
-   "venue": "Estádio Cláudio Moacyr de Azevedo",
-   "lat": -22.3567,
-   "lng": -41.7717,
-   "start": 1800129600000,
-   "end": 1800136800000,
-   "size": 15000,
-   "source": "Futebol"
-  },
-  {
-   "id": "f401937528",
-   "name": "Madureira x Volta Redonda",
-   "venue": "Estádio Aniceto Moscoso",
-   "lat": -22.8697,
-   "lng": -43.3372,
-   "start": 1800129600000,
-   "end": 1800136800000,
-   "size": 15000,
-   "source": "Futebol"
-  },
-  {
    "id": "f401940504",
    "name": "Brasil de Pelotas x São José-RS",
    "venue": "Estádio Bento Freitas",
@@ -2506,6 +2582,17 @@
    "venue": "Estádio 19 de Outubro",
    "lat": -28.393,
    "lng": -53.9189,
+   "start": 1800129600000,
+   "end": 1800136800000,
+   "size": 15000,
+   "source": "Futebol"
+  },
+  {
+   "id": "f401936676",
+   "name": "Novorizontino x Red Bull Bragantino",
+   "venue": "Estádio Doutor Jorge Ismael de Biasi",
+   "lat": -21.4668,
+   "lng": -49.232,
    "start": 1800129600000,
    "end": 1800136800000,
    "size": 15000,
@@ -2595,6 +2682,39 @@
    "link": "https://uhuu.com/evento/sp/sao-paulo/reder-circus-abracadabra-com-dede-santana-diego-hypolito-17294"
   },
   {
+   "id": "f401937529",
+   "name": "Americano Campos x Sampaio Correa RJ",
+   "venue": "Estádio Cláudio Moacyr de Azevedo",
+   "lat": -22.3567,
+   "lng": -41.7717,
+   "start": 1800135000000,
+   "end": 1800142200000,
+   "size": 15000,
+   "source": "Futebol"
+  },
+  {
+   "id": "f401937528",
+   "name": "Madureira x Volta Redonda",
+   "venue": "Estádio Aniceto Moscoso",
+   "lat": -22.8697,
+   "lng": -43.3372,
+   "start": 1800135000000,
+   "end": 1800142200000,
+   "size": 15000,
+   "source": "Futebol"
+  },
+  {
+   "id": "f401936697",
+   "name": "Capivariano x São Bernardo",
+   "venue": "Arena Capivari",
+   "lat": -22.9939,
+   "lng": -47.5144,
+   "start": 1800135000000,
+   "end": 1800142200000,
+   "size": 15000,
+   "source": "Futebol"
+  },
+  {
    "id": "mcmapacultural.secult.ce.gov.br208822027-01-16",
    "name": "Performance \"Guerrilha\"",
    "venue": "Arena Dragão do Mar",
@@ -2643,6 +2763,18 @@
    "link": "https://uhuu.com/evento/sp/sao-paulo/recem-nascido-com-pedro-cardoso-16680"
   },
   {
+   "id": "srSalsa_NightsAzucar_Club_Cubano1800136800000",
+   "name": "Salsa Nights",
+   "venue": "Azucar Club Cubano",
+   "lat": -23.557126,
+   "lng": -46.6890351,
+   "start": 1800136800000,
+   "end": 1800145800000,
+   "size": 600,
+   "source": "Google Eventos",
+   "link": "https://www.baressp.com.br/eventos/azucar-clube-cubano-reabre-suas-portas-com-salsa-e-bachata-nesta-quinta-feira"
+  },
+  {
    "id": "mcmapacultural.secult.ce.gov.br208832027-01-16",
    "name": "Férias no Dragão - Camaleoa: Lançamento do álbum BARRA STAR",
    "venue": "Novo Anfiteatro do Centro Dragão do Mar de Arte e Cultura",
@@ -2665,6 +2797,17 @@
    "size": 1500,
    "source": "Uhuu",
    "link": "https://uhuu.com/evento/rj/rio-de-janeiro/baixa-sociedade-a-comedia-de-juca-de-oliveira-17235"
+  },
+  {
+   "id": "f401936687",
+   "name": "Primavera SP x Palmeiras",
+   "venue": "Estádio Ítalo Mário Limongi",
+   "lat": -23.0889,
+   "lng": -47.2046,
+   "start": 1800142200000,
+   "end": 1800149400000,
+   "size": 15000,
+   "source": "Futebol"
   },
   {
    "id": "uh_evento_sp_sao-paulo_o-neguinho-da-beija-flor-musical-171611800142200000",
@@ -2883,14 +3026,14 @@
    "link": "https://mapacultural.secult.ce.gov.br/evento/23196/"
   },
   {
-   "id": "f401937547",
-   "name": "Portuguesa-RJ x Flamengo",
-   "venue": "Arena da Amazônia - Vivaldo Lima",
-   "lat": -3.0833,
-   "lng": -60.028,
+   "id": "f401936664",
+   "name": "Ferroviária x EC Noroeste",
+   "venue": "Estádio Municipal Olivério Bazzani Filho",
+   "lat": -21.7744,
+   "lng": -48.1699,
    "start": 1800216000000,
    "end": 1800223200000,
-   "size": 40549,
+   "size": 15000,
    "source": "Futebol"
   },
   {
@@ -2941,6 +3084,17 @@
    "source": "Futebol"
   },
   {
+   "id": "f401937547",
+   "name": "Portuguesa-RJ x Flamengo",
+   "venue": "Arena da Amazônia - Vivaldo Lima",
+   "lat": -3.0833,
+   "lng": -60.028,
+   "start": 1800219600000,
+   "end": 1800226800000,
+   "size": 40549,
+   "source": "Futebol"
+  },
+  {
    "id": "mcmapacultural.secult.ce.gov.br198002027-01-17",
    "name": "MALEMOLE",
    "venue": "Teatro B. de Paiva",
@@ -2975,6 +3129,17 @@
    "size": 1500,
    "source": "Uhuu",
    "link": "https://uhuu.com/evento/sp/sao-paulo/forever-young-16883"
+  },
+  {
+   "id": "f401936663",
+   "name": "Botafogo-SP x Guarani",
+   "venue": "Estádio Santa Cruz",
+   "lat": -21.2024,
+   "lng": -47.7901,
+   "start": 1800221400000,
+   "end": 1800228600000,
+   "size": 29000,
+   "source": "Futebol"
   },
   {
    "id": "un_show_bloco-do-silva_",
@@ -3073,6 +3238,17 @@
    "link": "https://uhuu.com/evento/sp/sao-paulo/nany-encanta-17109"
   },
   {
+   "id": "f401937544",
+   "name": "Volta Redonda x Boavista",
+   "venue": "Estádio Municipal General Sylvio Raulino de Oliveira",
+   "lat": -22.5083,
+   "lng": -44.097,
+   "start": 1800396000000,
+   "end": 1800403200000,
+   "size": 15000,
+   "source": "Futebol"
+  },
+  {
    "id": "uh_evento_sp_sao-paulo_palestra-show-em-ritmo-quente-diego-borges-173321800396000000",
    "name": "Palestra Show em Ritmo Quente - Diego Borges - 19 a 26 de Janeiro",
    "venue": "Teatro Sabesp Frei Caneca",
@@ -3121,6 +3297,17 @@
    "link": "https://uhuu.com/evento/rj/rio-de-janeiro/yan-fabinho-e-nego-damoe-17313"
   },
   {
+   "id": "f401937523",
+   "name": "Portuguesa-RJ x Nova Iguaçu",
+   "venue": "Estádio Luso-Brasileiro",
+   "lat": -22.8017,
+   "lng": -43.2082,
+   "start": 1800475200000,
+   "end": 1800482400000,
+   "size": 3718,
+   "source": "Futebol"
+  },
+  {
    "id": "f401940739",
    "name": "Grêmio x Internacional",
    "venue": "Arena do Grêmio",
@@ -3154,55 +3341,11 @@
    "source": "Futebol"
   },
   {
-   "id": "f401937526",
-   "name": "Americano Campos x Flamengo",
-   "venue": "Estádio Estadual Kleber José de Andrade",
-   "lat": -20.333,
-   "lng": -40.3852,
-   "start": 1800475200000,
-   "end": 1800482400000,
-   "size": 15000,
-   "source": "Futebol"
-  },
-  {
-   "id": "f401937523",
-   "name": "Portuguesa-RJ x Nova Iguaçu",
-   "venue": "Estádio Luso-Brasileiro",
-   "lat": -22.8017,
-   "lng": -43.2082,
-   "start": 1800475200000,
-   "end": 1800482400000,
-   "size": 3718,
-   "source": "Futebol"
-  },
-  {
-   "id": "f401937545",
-   "name": "Vasco da Gama x Botafogo",
-   "venue": "Estádio Vasco da Gama",
-   "lat": -22.8908,
-   "lng": -43.2283,
-   "start": 1800475200000,
-   "end": 1800482400000,
-   "size": 15000,
-   "source": "Futebol"
-  },
-  {
-   "id": "f401937544",
-   "name": "Volta Redonda x Boavista",
-   "venue": "Estádio Municipal General Sylvio Raulino de Oliveira",
-   "lat": -22.5083,
-   "lng": -44.097,
-   "start": 1800475200000,
-   "end": 1800482400000,
-   "size": 15000,
-   "source": "Futebol"
-  },
-  {
-   "id": "f401935824",
-   "name": "Pouso Alegre x Uberlândia",
-   "venue": "Estádio Municipal Irmão Gino Maria Rossi",
-   "lat": -22.2514,
-   "lng": -45.9215,
+   "id": "f401936703",
+   "name": "São Bernardo x Novorizontino",
+   "venue": "Estádio 1º de Maio",
+   "lat": -23.6999,
+   "lng": -46.5565,
    "start": 1800482400000,
    "end": 1800489600000,
    "size": 15000,
@@ -3244,6 +3387,17 @@
    "source": "Futebol"
   },
   {
+   "id": "f401935824",
+   "name": "Pouso Alegre x Uberlândia",
+   "venue": "Estádio Municipal Irmão Gino Maria Rossi",
+   "lat": -22.2514,
+   "lng": -45.9215,
+   "start": 1800484200000,
+   "end": 1800491400000,
+   "size": 15000,
+   "source": "Futebol"
+  },
+  {
    "id": "f401935821",
    "name": "Villa Nova-MG x URT",
    "venue": "Estádio Municipal Castor Cifuentes",
@@ -3265,6 +3419,17 @@
    "size": 500,
    "source": "Mapa Cultural do Ceará",
    "link": "https://mapacultural.secult.ce.gov.br/evento/23281/"
+  },
+  {
+   "id": "f401936683",
+   "name": "EC Noroeste x Primavera SP",
+   "venue": "Estádio Alfredo de Castilho",
+   "lat": -22.3244,
+   "lng": -49.0978,
+   "start": 1800486000000,
+   "end": 1800493200000,
+   "size": 15000,
+   "source": "Futebol"
   },
   {
    "id": "f401935820",
@@ -3302,6 +3467,17 @@
    "link": "https://uhuu.com/evento/rs/porto-alegre/bianca-del-rio-it-gets-bitter-world-comedy-tour-16573"
   },
   {
+   "id": "f401936699",
+   "name": "Red Bull Bragantino x Portuguesa",
+   "venue": "Estádio Cícero de Souza Marques",
+   "lat": -22.9511,
+   "lng": -46.5304,
+   "start": 1800568800000,
+   "end": 1800576000000,
+   "size": 10000,
+   "source": "Futebol"
+  },
+  {
    "id": "mcmapacultural.secult.ce.gov.br208902027-01-21",
    "name": "Dragão das Encantarias",
    "venue": "Espaço Rogaciano Leite Filho",
@@ -3312,6 +3488,17 @@
    "size": 500,
    "source": "Mapa Cultural do Ceará",
    "link": "https://mapacultural.secult.ce.gov.br/evento/23282/"
+  },
+  {
+   "id": "f401936686",
+   "name": "Guarani x Palmeiras",
+   "venue": "Estádio Brinco de Ouro da Princesa",
+   "lat": -22.9096,
+   "lng": -47.0434,
+   "start": 1800570600000,
+   "end": 1800577800000,
+   "size": 29130,
+   "source": "Futebol"
   },
   {
    "id": "mcmapacultural.secult.ce.gov.br208912027-01-21",
@@ -3338,6 +3525,17 @@
    "link": "https://mapacultural.secult.ce.gov.br/evento/23284/"
   },
   {
+   "id": "f401936669",
+   "name": "CA Juventus x Ferroviária",
+   "venue": "Estádio Conde Rodolfo Crespi",
+   "lat": -23.5534,
+   "lng": -46.6048,
+   "start": 1800574200000,
+   "end": 1800581400000,
+   "size": 4000,
+   "source": "Futebol"
+  },
+  {
    "id": "uh_evento_sp_sao-paulo_o-neguinho-da-beija-flor-musical-171611800574200000",
    "name": "O Neguinho da Beija-Flor Musical - 07 a 31 de Janeiro",
    "venue": "Teatro Claro MAIS SP",
@@ -3362,18 +3560,6 @@
    "link": "https://uhuu.com/evento/sp/sao-paulo/coppelia-16957"
   },
   {
-   "id": "uh_evento_sp_sao-paulo_bianca-del-rio-it-gets-bitter-world-comedy-tour-165761800576000000",
-   "name": "Bianca Del Rio - It Gets Bitter - World Comedy Tour",
-   "venue": "Teatro Bradesco",
-   "lat": -23.52628,
-   "lng": -46.681084,
-   "start": 1800576000000,
-   "end": 1800585000000,
-   "size": 1500,
-   "source": "Uhuu",
-   "link": "https://uhuu.com/evento/sp/sao-paulo/bianca-del-rio-it-gets-bitter-world-comedy-tour-16576"
-  },
-  {
    "id": "uh_evento_rs_porto-alegre_toc-uma-comedia-obsessiva-compulsiva-171311800576000000",
    "name": "Toc uma Comédia Obsessiva Compulsiva - 21 a 22 de Janeiro",
    "venue": "Teatro do Bourbon Country",
@@ -3384,6 +3570,18 @@
    "size": 1500,
    "source": "Uhuu",
    "link": "https://uhuu.com/evento/rs/porto-alegre/toc-uma-comedia-obsessiva-compulsiva-17131"
+  },
+  {
+   "id": "uh_evento_sp_sao-paulo_bianca-del-rio-it-gets-bitter-world-comedy-tour-165761800576000000",
+   "name": "Bianca Del Rio - It Gets Bitter - World Comedy Tour",
+   "venue": "Teatro Bradesco",
+   "lat": -23.52628,
+   "lng": -46.681084,
+   "start": 1800576000000,
+   "end": 1800585000000,
+   "size": 1500,
+   "source": "Uhuu",
+   "link": "https://uhuu.com/evento/sp/sao-paulo/bianca-del-rio-it-gets-bitter-world-comedy-tour-16576"
   },
   {
    "id": "sp_eventos_forro-sapatao_2027-01-22",
@@ -3695,6 +3893,17 @@
    "link": "https://uhuu.com/evento/rj/rio-de-janeiro/trilhas-epicas-de-game-of-thrones-e-senhor-dos-aneis-16792"
   },
   {
+   "id": "f401937543",
+   "name": "Fluminense x Vasco da Gama",
+   "venue": "Estádio Jornalista Mário Filho",
+   "lat": -22.9122,
+   "lng": -43.2302,
+   "start": 1800732600000,
+   "end": 1800739800000,
+   "size": 78838,
+   "source": "Futebol"
+  },
+  {
    "id": "f401940511",
    "name": "Grêmio x Brasil de Pelotas",
    "venue": "Arena do Grêmio",
@@ -3722,28 +3931,6 @@
    "venue": "Vermelhão da Serra",
    "lat": -28.2825,
    "lng": -52.3764,
-   "start": 1800734400000,
-   "end": 1800741600000,
-   "size": 15000,
-   "source": "Futebol"
-  },
-  {
-   "id": "f401937543",
-   "name": "Fluminense x Vasco da Gama",
-   "venue": "Estádio Jornalista Mário Filho",
-   "lat": -22.9122,
-   "lng": -43.2302,
-   "start": 1800734400000,
-   "end": 1800741600000,
-   "size": 78838,
-   "source": "Futebol"
-  },
-  {
-   "id": "f401937542",
-   "name": "Volta Redonda x Americano Campos",
-   "venue": "Estádio Municipal General Sylvio Raulino de Oliveira",
-   "lat": -22.5083,
-   "lng": -44.097,
    "start": 1800734400000,
    "end": 1800741600000,
    "size": 15000,
@@ -3822,6 +4009,17 @@
    "link": "https://uhuu.com/evento/sp/sao-paulo/circo-spacial-spark-16511"
   },
   {
+   "id": "f401936709",
+   "name": "Botafogo-SP x Novorizontino",
+   "venue": "Estádio Santa Cruz",
+   "lat": -21.2024,
+   "lng": -47.7901,
+   "start": 1800739800000,
+   "end": 1800747000000,
+   "size": 29000,
+   "source": "Futebol"
+  },
+  {
    "id": "uh_evento_sp_sao-paulo_forever-young-168831800741600000",
    "name": "Forever Young",
    "venue": "Teatro Sabesp Frei Caneca",
@@ -3844,18 +4042,6 @@
    "size": 1500,
    "source": "Uhuu",
    "link": "https://uhuu.com/evento/sp/sao-paulo/recem-nascido-com-pedro-cardoso-16680"
-  },
-  {
-   "id": "srSalsa_NightsAzucar_Club_Cubano1800741600000",
-   "name": "Salsa Nights",
-   "venue": "Azucar Club Cubano",
-   "lat": -23.557126,
-   "lng": -46.6890351,
-   "start": 1800741600000,
-   "end": 1800750600000,
-   "size": 600,
-   "source": "Google Eventos",
-   "link": "https://www.instagram.com/p/DV3lpg0DR_W/"
   },
   {
    "id": "mcmapacultural.secult.ce.gov.br208992027-01-23",
@@ -3916,6 +4102,17 @@
    "size": 1500,
    "source": "Uhuu",
    "link": "https://uhuu.com/evento/ce/fortaleza/renan-da-resenha-cabare-que-eu-nao-mando-eu-fecho-17226"
+  },
+  {
+   "id": "f401936718",
+   "name": "São Bernardo x São Paulo",
+   "venue": "Estádio 1º de Maio",
+   "lat": -23.6999,
+   "lng": -46.5565,
+   "start": 1800747000000,
+   "end": 1800754200000,
+   "size": 15000,
+   "source": "Futebol"
   },
   {
    "id": "uh_evento_sp_sao-paulo_o-neguinho-da-beija-flor-musical-171611800747000000",
@@ -4014,6 +4211,17 @@
    "link": "https://uhuu.com/evento/sp/sao-paulo/grupo-triii-show-dia-de-festa-16843"
   },
   {
+   "id": "f401936690",
+   "name": "Mirassol x Primavera SP",
+   "venue": "Maião",
+   "lat": -20.8221,
+   "lng": -49.5065,
+   "start": 1800817200000,
+   "end": 1800824400000,
+   "size": 15000,
+   "source": "Futebol"
+  },
+  {
    "id": "mcmapacultural.secult.ce.gov.br208282027-01-24",
    "name": "Vem Vadiar No Museu",
    "venue": "Praça do MIS",
@@ -4060,6 +4268,17 @@
    "size": 1500,
    "source": "Uhuu",
    "link": "https://uhuu.com/evento/sp/sao-paulo/circo-spacial-spark-16511"
+  },
+  {
+   "id": "f401936708",
+   "name": "Guarani x EC Noroeste",
+   "venue": "Estádio Brinco de Ouro da Princesa",
+   "lat": -22.9096,
+   "lng": -47.0434,
+   "start": 1800820800000,
+   "end": 1800828000000,
+   "size": 29130,
+   "source": "Futebol"
   },
   {
    "id": "mcmapacultural.secult.ce.gov.br209062027-01-24",
@@ -4122,6 +4341,17 @@
    "link": "https://uhuu.com/evento/sp/sao-paulo/circo-spacial-spark-16511"
   },
   {
+   "id": "f401936694",
+   "name": "Capivariano x Red Bull Bragantino",
+   "venue": "Arena Capivari",
+   "lat": -22.9939,
+   "lng": -47.5144,
+   "start": 1800826200000,
+   "end": 1800833400000,
+   "size": 15000,
+   "source": "Futebol"
+  },
+  {
    "id": "uh_evento_rj_rio-de-janeiro_baixa-sociedade-a-comedia-de-juca-de-oliveira-172351800828000000",
    "name": "Baixa Sociedade - A Comédia de Juca de Oliveira - 08 a 31 de Janeiro",
    "venue": "Teatro Claro MAIS RJ",
@@ -4180,6 +4410,17 @@
    "size": 1500,
    "source": "Uhuu",
    "link": "https://uhuu.com/evento/ce/fortaleza/geoff-tate-turne-2027-16383"
+  },
+  {
+   "id": "f401936672",
+   "name": "Corinthians x Santos",
+   "venue": "Neo Química Arena",
+   "lat": -23.5453,
+   "lng": -46.4743,
+   "start": 1800833400000,
+   "end": 1800840600000,
+   "size": 61606,
+   "source": "Futebol"
   },
   {
    "id": "sp_eventos_ritaleena-2_2027-01-25",
