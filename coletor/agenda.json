@@ -1,22 +1,22 @@
 {
- "at": 1798216476091,
+ "at": 1798247414770,
  "status": {
+  "Google Eventos": "27 eventos",
   "Tokio Marine Hall": "14 eventos",
-  "Distrito Anhembi": "falhou (403); mantidos 10 da última vez",
-  "JazzB": "8 eventos",
-  "Espaço Unimed": "24 eventos",
-  "Mapa Cultural do Ceará": "87 eventos",
-  "Sala São Paulo": "40 eventos",
-  "Expo Center Norte": "38 eventos",
-  "Nubank Parque": "5 eventos",
   "Blue Note": "21 eventos",
-  "São Paulo Expo": "0 eventos",
+  "Distrito Anhembi": "falhou (403); mantidos 10 da última vez",
+  "Mapa Cultural do Ceará": "88 eventos",
+  "Espaço Unimed": "24 eventos",
+  "JazzB": "8 eventos",
+  "Sala São Paulo": "40 eventos",
+  "Nubank Parque": "5 eventos",
+  "Expo Center Norte": "38 eventos",
+  "Futebol": "83 eventos",
   "Suhai Music Hall": "11 eventos",
+  "São Paulo Expo": "4 eventos",
   "Terra SP": "4 eventos",
-  "Futebol": "82 eventos",
-  "Audio": "5 eventos",
-  "Google Eventos": "43 eventos",
   "Casa Natura Musical": "14 eventos",
+  "Audio": "5 eventos",
   "Uhuu": "424 eventos"
  },
  "events": [
@@ -200,18 +200,6 @@
    "source": "Google Eventos"
   },
   {
-   "id": "mcmapacultural.secult.ce.gov.br204622026-12-27",
-   "name": "Rolezinho em Alto Mar - Tardezinha + Forró",
-   "venue": "Catamarã Maria Bonita",
-   "lat": -3.7194913,
-   "lng": -38.5139324,
-   "start": 1798390800000,
-   "end": 1798396200000,
-   "size": 500,
-   "source": "Mapa Cultural do Ceará",
-   "link": "https://mapacultural.secult.ce.gov.br/evento/22760/"
-  },
-  {
    "id": "mcmapacultural.secult.ce.gov.br204412026-12-27",
    "name": "Rolezinho em Alto Mar - Tardezinha + Forró",
    "venue": "Catamarã Maria Bonita",
@@ -222,6 +210,18 @@
    "size": 500,
    "source": "Mapa Cultural do Ceará",
    "link": "https://mapacultural.secult.ce.gov.br/evento/22739/"
+  },
+  {
+   "id": "mcmapacultural.secult.ce.gov.br204622026-12-27",
+   "name": "Rolezinho em Alto Mar - Tardezinha + Forró",
+   "venue": "Catamarã Maria Bonita",
+   "lat": -3.7194913,
+   "lng": -38.5139324,
+   "start": 1798390800000,
+   "end": 1798396200000,
+   "size": 500,
+   "source": "Mapa Cultural do Ceará",
+   "link": "https://mapacultural.secult.ce.gov.br/evento/22760/"
   },
   {
    "id": "jb1798390800000",
@@ -475,18 +475,6 @@
    "link": "https://mapacultural.secult.ce.gov.br/evento/23245/"
   },
   {
-   "id": "mcmapacultural.secult.ce.gov.br208142027-01-02",
-   "name": "Cena Ocupa [Cena Infância] O Encantar do Mateus e o Boi Bordado",
-   "venue": "Teatro",
-   "lat": -3.7214824,
-   "lng": -38.5201971,
-   "start": 1798920000000,
-   "end": 1798923000000,
-   "size": 500,
-   "source": "Mapa Cultural do Ceará",
-   "link": "https://mapacultural.secult.ce.gov.br/evento/23188/"
-  },
-  {
    "id": "mcmapacultural.secult.ce.gov.br208542027-01-02",
    "name": "Sessão \"Viagem no Foguete de Papelão\"",
    "venue": "Planetário Rubens de Azevedo",
@@ -497,6 +485,18 @@
    "size": 500,
    "source": "Mapa Cultural do Ceará",
    "link": "https://mapacultural.secult.ce.gov.br/evento/23246/"
+  },
+  {
+   "id": "mcmapacultural.secult.ce.gov.br208142027-01-02",
+   "name": "Cena Ocupa [Cena Infância] O Encantar do Mateus e o Boi Bordado",
+   "venue": "Teatro",
+   "lat": -3.7214824,
+   "lng": -38.5201971,
+   "start": 1798920000000,
+   "end": 1798923000000,
+   "size": 500,
+   "source": "Mapa Cultural do Ceará",
+   "link": "https://mapacultural.secult.ce.gov.br/evento/23188/"
   },
   {
    "id": "mcmapacultural.secult.ce.gov.br208552027-01-02",
@@ -697,6 +697,17 @@
    "source": "Futebol"
   },
   {
+   "id": "f401935845",
+   "name": "Betim FC x Uberlândia",
+   "venue": "Arena Urbsan",
+   "lat": -19.9486,
+   "lng": -44.2367,
+   "start": 1799274600000,
+   "end": 1799281800000,
+   "size": 15000,
+   "source": "Futebol"
+  },
+  {
    "id": "f401941899",
    "name": "Castanhal U20 x SÃO JOSÉ AP",
    "venue": "Estádio Modelão",
@@ -768,17 +779,6 @@
    "venue": "Estádio Salvador Venâncio da Costa",
    "lat": -20.3163,
    "lng": -40.3083,
-   "start": 1799274600000,
-   "end": 1799281800000,
-   "size": 15000,
-   "source": "Futebol"
-  },
-  {
-   "id": "f401935845",
-   "name": "Betim FC x Uberlândia",
-   "venue": "Arena Urbsan",
-   "lat": -19.9486,
-   "lng": -44.2367,
    "start": 1799274600000,
    "end": 1799281800000,
    "size": 15000,
@@ -1237,17 +1237,6 @@
    "source": "Futebol"
   },
   {
-   "id": "f401936678",
-   "name": "Ferroviária x Portuguesa",
-   "venue": "Estádio Municipal Olivério Bazzani Filho",
-   "lat": -21.7744,
-   "lng": -48.1699,
-   "start": 1799524800000,
-   "end": 1799532000000,
-   "size": 15000,
-   "source": "Futebol"
-  },
-  {
    "id": "f401940781",
    "name": "Grêmio x Ypiranga",
    "venue": "Arena do Grêmio",
@@ -1281,16 +1270,15 @@
    "source": "Futebol"
   },
   {
-   "id": "mcmapacultural.secult.ce.gov.br208672027-01-09",
-   "name": "Espetáculo \"O Encantar do Mateus e o Boi Bordado\"",
-   "venue": "Teatro",
-   "lat": -3.7214824,
-   "lng": -38.5201971,
+   "id": "f401936678",
+   "name": "Ferroviária x Portuguesa",
+   "venue": "Estádio Municipal Olivério Bazzani Filho",
+   "lat": -21.7744,
+   "lng": -48.1699,
    "start": 1799524800000,
-   "end": 1799527800000,
-   "size": 500,
-   "source": "Mapa Cultural do Ceará",
-   "link": "https://mapacultural.secult.ce.gov.br/evento/23259/"
+   "end": 1799532000000,
+   "size": 15000,
+   "source": "Futebol"
   },
   {
    "id": "mcmapacultural.secult.ce.gov.br208302027-01-09",
@@ -1303,6 +1291,18 @@
    "size": 500,
    "source": "Mapa Cultural do Ceará",
    "link": "https://mapacultural.secult.ce.gov.br/evento/23204/"
+  },
+  {
+   "id": "mcmapacultural.secult.ce.gov.br208672027-01-09",
+   "name": "Espetáculo \"O Encantar do Mateus e o Boi Bordado\"",
+   "venue": "Teatro",
+   "lat": -3.7214824,
+   "lng": -38.5201971,
+   "start": 1799524800000,
+   "end": 1799527800000,
+   "size": 500,
+   "source": "Mapa Cultural do Ceará",
+   "link": "https://mapacultural.secult.ce.gov.br/evento/23259/"
   },
   {
    "id": "uh_evento_sp_sao-paulo_o-neguinho-da-beija-flor-musical-171611799526600000",
@@ -1564,18 +1564,6 @@
    "link": "https://uhuu.com/evento/pe/recife/bluey-ao-vivo-diversao-em-familia-17103"
   },
   {
-   "id": "uh_evento_rj_rio-de-janeiro_o-mago-das-megabolhas-172241799604000000",
-   "name": "O Mago das Megabolhas",
-   "venue": "Teatro Bangu Shopping",
-   "lat": -22.8787796,
-   "lng": -43.4658301,
-   "start": 1799604000000,
-   "end": 1799613000000,
-   "size": 1500,
-   "source": "Uhuu",
-   "link": "https://uhuu.com/evento/rj/rio-de-janeiro/o-mago-das-megabolhas-17224"
-  },
-  {
    "id": "uh_evento_sp_sao-paulo_red-signal-live-experience-171011799604000000",
    "name": "Red Signal - Live Experience",
    "venue": "Teatro Sabesp Frei Caneca",
@@ -1586,6 +1574,18 @@
    "size": 1500,
    "source": "Uhuu",
    "link": "https://uhuu.com/evento/sp/sao-paulo/red-signal-live-experience-17101"
+  },
+  {
+   "id": "uh_evento_rj_rio-de-janeiro_o-mago-das-megabolhas-172241799604000000",
+   "name": "O Mago das Megabolhas",
+   "venue": "Teatro Bangu Shopping",
+   "lat": -22.8787796,
+   "lng": -43.4658301,
+   "start": 1799604000000,
+   "end": 1799613000000,
+   "size": 1500,
+   "source": "Uhuu",
+   "link": "https://uhuu.com/evento/rj/rio-de-janeiro/o-mago-das-megabolhas-17224"
   },
   {
    "id": "mcmapacultural.secult.ce.gov.br208722027-01-10",
@@ -2220,18 +2220,6 @@
    "link": "https://mapacultural.secult.ce.gov.br/evento/23323/"
   },
   {
-   "id": "mcmapacultural.secult.ce.gov.br208162027-01-15",
-   "name": "Espetáculo imersivo \"A Criança Mais Velha do Mundo\"",
-   "venue": "Sala imersiva (andar -2 do Anexo)",
-   "lat": -3.727434,
-   "lng": -38.5046083,
-   "start": 1800046800000,
-   "end": 1800050400000,
-   "size": 500,
-   "source": "Mapa Cultural do Ceará",
-   "link": "https://mapacultural.secult.ce.gov.br/evento/23191/"
-  },
-  {
    "id": "mcmapacultural.secult.ce.gov.br208452027-01-15",
    "name": "Discotecagem Papoco",
    "venue": "Gare",
@@ -2242,6 +2230,18 @@
    "size": 500,
    "source": "Mapa Cultural do Ceará",
    "link": "https://mapacultural.secult.ce.gov.br/evento/23217/"
+  },
+  {
+   "id": "mcmapacultural.secult.ce.gov.br208162027-01-15",
+   "name": "Espetáculo imersivo \"A Criança Mais Velha do Mundo\"",
+   "venue": "Sala imersiva (andar -2 do Anexo)",
+   "lat": -3.727434,
+   "lng": -38.5046083,
+   "start": 1800046800000,
+   "end": 1800050400000,
+   "size": 500,
+   "source": "Mapa Cultural do Ceará",
+   "link": "https://mapacultural.secult.ce.gov.br/evento/23191/"
   },
   {
    "id": "mcmapacultural.secult.ce.gov.br197992027-01-15",
@@ -2682,6 +2682,17 @@
    "link": "https://uhuu.com/evento/sp/sao-paulo/reder-circus-abracadabra-com-dede-santana-diego-hypolito-17294"
   },
   {
+   "id": "f401936697",
+   "name": "Capivariano x São Bernardo",
+   "venue": "Arena Capivari",
+   "lat": -22.9939,
+   "lng": -47.5144,
+   "start": 1800135000000,
+   "end": 1800142200000,
+   "size": 15000,
+   "source": "Futebol"
+  },
+  {
    "id": "f401937529",
    "name": "Americano Campos x Sampaio Correa RJ",
    "venue": "Estádio Cláudio Moacyr de Azevedo",
@@ -2698,17 +2709,6 @@
    "venue": "Estádio Aniceto Moscoso",
    "lat": -22.8697,
    "lng": -43.3372,
-   "start": 1800135000000,
-   "end": 1800142200000,
-   "size": 15000,
-   "source": "Futebol"
-  },
-  {
-   "id": "f401936697",
-   "name": "Capivariano x São Bernardo",
-   "venue": "Arena Capivari",
-   "lat": -22.9939,
-   "lng": -47.5144,
    "start": 1800135000000,
    "end": 1800142200000,
    "size": 15000,
@@ -3297,17 +3297,6 @@
    "link": "https://uhuu.com/evento/rj/rio-de-janeiro/yan-fabinho-e-nego-damoe-17313"
   },
   {
-   "id": "f401937523",
-   "name": "Portuguesa-RJ x Nova Iguaçu",
-   "venue": "Estádio Luso-Brasileiro",
-   "lat": -22.8017,
-   "lng": -43.2082,
-   "start": 1800475200000,
-   "end": 1800482400000,
-   "size": 3718,
-   "source": "Futebol"
-  },
-  {
    "id": "f401940739",
    "name": "Grêmio x Internacional",
    "venue": "Arena do Grêmio",
@@ -3338,6 +3327,17 @@
    "start": 1800475200000,
    "end": 1800482400000,
    "size": 15000,
+   "source": "Futebol"
+  },
+  {
+   "id": "f401937523",
+   "name": "Portuguesa-RJ x Nova Iguaçu",
+   "venue": "Estádio Luso-Brasileiro",
+   "lat": -22.8017,
+   "lng": -43.2082,
+   "start": 1800475200000,
+   "end": 1800482400000,
+   "size": 3718,
    "source": "Futebol"
   },
   {
@@ -3421,22 +3421,22 @@
    "link": "https://mapacultural.secult.ce.gov.br/evento/23281/"
   },
   {
-   "id": "f401936683",
-   "name": "EC Noroeste x Primavera SP",
-   "venue": "Estádio Alfredo de Castilho",
-   "lat": -22.3244,
-   "lng": -49.0978,
+   "id": "f401935820",
+   "name": "Atlético-MG x América Mineiro",
+   "venue": "Arena MRV",
+   "lat": -19.93,
+   "lng": -44.0139,
    "start": 1800486000000,
    "end": 1800493200000,
    "size": 15000,
    "source": "Futebol"
   },
   {
-   "id": "f401935820",
-   "name": "Atlético-MG x América Mineiro",
-   "venue": "Arena MRV",
-   "lat": -19.93,
-   "lng": -44.0139,
+   "id": "f401936683",
+   "name": "EC Noroeste x Primavera SP",
+   "venue": "Estádio Alfredo de Castilho",
+   "lat": -22.3244,
+   "lng": -49.0978,
    "start": 1800486000000,
    "end": 1800493200000,
    "size": 15000,
@@ -3560,18 +3560,6 @@
    "link": "https://uhuu.com/evento/sp/sao-paulo/coppelia-16957"
   },
   {
-   "id": "uh_evento_rs_porto-alegre_toc-uma-comedia-obsessiva-compulsiva-171311800576000000",
-   "name": "Toc uma Comédia Obsessiva Compulsiva - 21 a 22 de Janeiro",
-   "venue": "Teatro do Bourbon Country",
-   "lat": -30.0212278,
-   "lng": -51.1630881,
-   "start": 1800576000000,
-   "end": 1800585000000,
-   "size": 1500,
-   "source": "Uhuu",
-   "link": "https://uhuu.com/evento/rs/porto-alegre/toc-uma-comedia-obsessiva-compulsiva-17131"
-  },
-  {
    "id": "uh_evento_sp_sao-paulo_bianca-del-rio-it-gets-bitter-world-comedy-tour-165761800576000000",
    "name": "Bianca Del Rio - It Gets Bitter - World Comedy Tour",
    "venue": "Teatro Bradesco",
@@ -3582,6 +3570,18 @@
    "size": 1500,
    "source": "Uhuu",
    "link": "https://uhuu.com/evento/sp/sao-paulo/bianca-del-rio-it-gets-bitter-world-comedy-tour-16576"
+  },
+  {
+   "id": "uh_evento_rs_porto-alegre_toc-uma-comedia-obsessiva-compulsiva-171311800576000000",
+   "name": "Toc uma Comédia Obsessiva Compulsiva - 21 a 22 de Janeiro",
+   "venue": "Teatro do Bourbon Country",
+   "lat": -30.0212278,
+   "lng": -51.1630881,
+   "start": 1800576000000,
+   "end": 1800585000000,
+   "size": 1500,
+   "source": "Uhuu",
+   "link": "https://uhuu.com/evento/rs/porto-alegre/toc-uma-comedia-obsessiva-compulsiva-17131"
   },
   {
    "id": "sp_eventos_forro-sapatao_2027-01-22",
@@ -4222,18 +4222,6 @@
    "source": "Futebol"
   },
   {
-   "id": "mcmapacultural.secult.ce.gov.br208282027-01-24",
-   "name": "Vem Vadiar No Museu",
-   "venue": "Praça do MIS",
-   "lat": -3.727434,
-   "lng": -38.5046083,
-   "start": 1800817200000,
-   "end": 1800822600000,
-   "size": 500,
-   "source": "Mapa Cultural do Ceará",
-   "link": "https://mapacultural.secult.ce.gov.br/evento/23202/"
-  },
-  {
    "id": "mcmapacultural.secult.ce.gov.br209022027-01-24",
    "name": "Feira Fuxico no Dragão",
    "venue": "Arena Dragão do Mar",
@@ -4256,6 +4244,18 @@
    "size": 500,
    "source": "Mapa Cultural do Ceará",
    "link": "https://mapacultural.secult.ce.gov.br/evento/23295/"
+  },
+  {
+   "id": "mcmapacultural.secult.ce.gov.br208282027-01-24",
+   "name": "Vem Vadiar No Museu",
+   "venue": "Praça do MIS",
+   "lat": -3.727434,
+   "lng": -38.5046083,
+   "start": 1800817200000,
+   "end": 1800822600000,
+   "size": 500,
+   "source": "Mapa Cultural do Ceará",
+   "link": "https://mapacultural.secult.ce.gov.br/evento/23202/"
   },
   {
    "id": "uh_evento_sp_sao-paulo_circo-spacial-spark-165111800817200000",
@@ -4281,18 +4281,6 @@
    "source": "Futebol"
   },
   {
-   "id": "mcmapacultural.secult.ce.gov.br209062027-01-24",
-   "name": "Espetáculo \"Mistérios de Fim-Fim\"",
-   "venue": "Teatro",
-   "lat": -3.7214824,
-   "lng": -38.5201971,
-   "start": 1800820800000,
-   "end": 1800822900000,
-   "size": 500,
-   "source": "Mapa Cultural do Ceará",
-   "link": "https://mapacultural.secult.ce.gov.br/evento/23298/"
-  },
-  {
    "id": "mcmapacultural.secult.ce.gov.br209052027-01-24",
    "name": "Performance \"Tramando Memórias\"",
    "venue": "Arena Dragão do Mar",
@@ -4303,6 +4291,18 @@
    "size": 500,
    "source": "Mapa Cultural do Ceará",
    "link": "https://mapacultural.secult.ce.gov.br/evento/23297/"
+  },
+  {
+   "id": "mcmapacultural.secult.ce.gov.br209062027-01-24",
+   "name": "Espetáculo \"Mistérios de Fim-Fim\"",
+   "venue": "Teatro",
+   "lat": -3.7214824,
+   "lng": -38.5201971,
+   "start": 1800820800000,
+   "end": 1800822900000,
+   "size": 500,
+   "source": "Mapa Cultural do Ceará",
+   "link": "https://mapacultural.secult.ce.gov.br/evento/23298/"
   },
   {
    "id": "uh_evento_sp_sao-paulo_o-neguinho-da-beija-flor-musical-171611800820800000",
@@ -4433,6 +4433,53 @@
    "end": 1800844200000,
    "source": "Casa Natura Musical",
    "link": "https://casanaturamusical.com.br/eventos/ritaleena-2/"
+  },
+  {
+   "id": "f401937542",
+   "name": "Volta Redonda x Americano Campos",
+   "venue": "Estádio Municipal General Sylvio Raulino de Oliveira",
+   "lat": -22.5083,
+   "lng": -44.097,
+   "start": 1800907200000,
+   "end": 1800914400000,
+   "size": 15000,
+   "source": "Futebol"
+  },
+  {
+   "id": "mcmapacultural.secult.ce.gov.br109342027-01-25",
+   "name": "Encontro dos músicos de Fortaleza",
+   "venue": "Quintal prime",
+   "lat": -3.8268646654647034,
+   "lng": -38.55967126546602,
+   "start": 1800914400000,
+   "end": 1800930600000,
+   "size": 500,
+   "source": "Mapa Cultural do Ceará",
+   "link": "https://mapacultural.secult.ce.gov.br/evento/12925/"
+  },
+  {
+   "id": "uh_evento_rj_rio-de-janeiro_desfazendo-ideias-173021800918000000",
+   "name": "Desfazendo Ideias",
+   "venue": "Teatro Claro MAIS RJ",
+   "lat": -22.9663958,
+   "lng": -43.1875042,
+   "start": 1800918000000,
+   "end": 1800927000000,
+   "size": 1500,
+   "source": "Uhuu",
+   "link": "https://uhuu.com/evento/rj/rio-de-janeiro/desfazendo-ideias-17302"
+  },
+  {
+   "id": "uh_evento_sp_sao-paulo_david-phelps-the-speak-of-love-tour-brazil-159011800921600000",
+   "name": "David Phelps - The Speak of Love Tour Brazil",
+   "venue": "Zurich Hall",
+   "lat": -23.6477903,
+   "lng": -46.7238265,
+   "start": 1800921600000,
+   "end": 1800930600000,
+   "size": 7000,
+   "source": "Uhuu",
+   "link": "https://uhuu.com/evento/sp/sao-paulo/david-phelps-the-speak-of-love-tour-brazil-15901"
   }
  ]
 }
