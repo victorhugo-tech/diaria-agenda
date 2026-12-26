@@ -1,37 +1,25 @@
 {
- "at": 1798247414770,
+ "at": 1798299680101,
  "status": {
-  "Google Eventos": "27 eventos",
   "Tokio Marine Hall": "14 eventos",
-  "Blue Note": "21 eventos",
   "Distrito Anhembi": "falhou (403); mantidos 10 da última vez",
-  "Mapa Cultural do Ceará": "88 eventos",
-  "Espaço Unimed": "24 eventos",
+  "Blue Note": "21 eventos",
   "JazzB": "8 eventos",
+  "Espaço Unimed": "24 eventos",
+  "Mapa Cultural do Ceará": "88 eventos",
   "Sala São Paulo": "40 eventos",
-  "Nubank Parque": "5 eventos",
   "Expo Center Norte": "38 eventos",
-  "Futebol": "83 eventos",
+  "Nubank Parque": "5 eventos",
   "Suhai Music Hall": "11 eventos",
+  "Futebol": "83 eventos",
   "São Paulo Expo": "4 eventos",
-  "Terra SP": "4 eventos",
-  "Casa Natura Musical": "14 eventos",
+  "Terra SP": "5 eventos",
   "Audio": "5 eventos",
+  "Google Eventos": "falhou (The operation was aborted due to timeout); mantidos 27 da última vez",
+  "Casa Natura Musical": "14 eventos",
   "Uhuu": "424 eventos"
  },
  "events": [
-  {
-   "id": "srBaile_Do_Gato_Vs_Fica_Vai_Ter_Pop_Kat_Klub1798246800000",
-   "name": "Baile Do Gato Vs. Fica, Vai Ter Pop!",
-   "venue": "Kat Klub",
-   "lat": -23.552017,
-   "lng": -46.6516989,
-   "start": 1798246800000,
-   "end": 1798268400000,
-   "size": 600,
-   "source": "Google Eventos",
-   "link": "https://www.sympla.com.br/evento/baile-do-gato-convida-fica-vai-ter-pop-e-2000-em-uma-noite/3673247"
-  },
   {
    "id": "srNu_Metal_HangoverRooftop_Galeria_do_Rock1798297200000",
    "name": "Nu Metal Hangover",
@@ -1237,6 +1225,17 @@
    "source": "Futebol"
   },
   {
+   "id": "f401936678",
+   "name": "Ferroviária x Portuguesa",
+   "venue": "Estádio Municipal Olivério Bazzani Filho",
+   "lat": -21.7744,
+   "lng": -48.1699,
+   "start": 1799524800000,
+   "end": 1799532000000,
+   "size": 15000,
+   "source": "Futebol"
+  },
+  {
    "id": "f401940781",
    "name": "Grêmio x Ypiranga",
    "venue": "Arena do Grêmio",
@@ -1264,17 +1263,6 @@
    "venue": "Vermelhão da Serra",
    "lat": -28.2825,
    "lng": -52.3764,
-   "start": 1799524800000,
-   "end": 1799532000000,
-   "size": 15000,
-   "source": "Futebol"
-  },
-  {
-   "id": "f401936678",
-   "name": "Ferroviária x Portuguesa",
-   "venue": "Estádio Municipal Olivério Bazzani Filho",
-   "lat": -21.7744,
-   "lng": -48.1699,
    "start": 1799524800000,
    "end": 1799532000000,
    "size": 15000,
@@ -1564,18 +1552,6 @@
    "link": "https://uhuu.com/evento/pe/recife/bluey-ao-vivo-diversao-em-familia-17103"
   },
   {
-   "id": "uh_evento_sp_sao-paulo_red-signal-live-experience-171011799604000000",
-   "name": "Red Signal - Live Experience",
-   "venue": "Teatro Sabesp Frei Caneca",
-   "lat": -23.5541006,
-   "lng": -46.6526293,
-   "start": 1799604000000,
-   "end": 1799613000000,
-   "size": 1500,
-   "source": "Uhuu",
-   "link": "https://uhuu.com/evento/sp/sao-paulo/red-signal-live-experience-17101"
-  },
-  {
    "id": "uh_evento_rj_rio-de-janeiro_o-mago-das-megabolhas-172241799604000000",
    "name": "O Mago das Megabolhas",
    "venue": "Teatro Bangu Shopping",
@@ -1586,6 +1562,18 @@
    "size": 1500,
    "source": "Uhuu",
    "link": "https://uhuu.com/evento/rj/rio-de-janeiro/o-mago-das-megabolhas-17224"
+  },
+  {
+   "id": "uh_evento_sp_sao-paulo_red-signal-live-experience-171011799604000000",
+   "name": "Red Signal - Live Experience",
+   "venue": "Teatro Sabesp Frei Caneca",
+   "lat": -23.5541006,
+   "lng": -46.6526293,
+   "start": 1799604000000,
+   "end": 1799613000000,
+   "size": 1500,
+   "source": "Uhuu",
+   "link": "https://uhuu.com/evento/sp/sao-paulo/red-signal-live-experience-17101"
   },
   {
    "id": "mcmapacultural.secult.ce.gov.br208722027-01-10",
@@ -1951,6 +1939,17 @@
    "source": "Futebol"
   },
   {
+   "id": "f401936693",
+   "name": "Palmeiras x Santos",
+   "venue": "Nubank Parque (Allianz Parque)",
+   "lat": -23.5275,
+   "lng": -46.6785,
+   "start": 1799879400000,
+   "end": 1799886600000,
+   "size": 43000,
+   "source": "Futebol"
+  },
+  {
    "id": "f401935834",
    "name": "Betim FC x América Mineiro",
    "venue": "Arena Urbsan",
@@ -1981,17 +1980,6 @@
    "start": 1799879400000,
    "end": 1799886600000,
    "size": 15000,
-   "source": "Futebol"
-  },
-  {
-   "id": "f401936693",
-   "name": "Palmeiras x Santos",
-   "venue": "Nubank Parque (Allianz Parque)",
-   "lat": -23.5275,
-   "lng": -46.6785,
-   "start": 1799879400000,
-   "end": 1799886600000,
-   "size": 43000,
    "source": "Futebol"
   },
   {
@@ -2544,6 +2532,17 @@
    "source": "Futebol"
   },
   {
+   "id": "f401936676",
+   "name": "Novorizontino x Red Bull Bragantino",
+   "venue": "Estádio Doutor Jorge Ismael de Biasi",
+   "lat": -21.4668,
+   "lng": -49.232,
+   "start": 1800129600000,
+   "end": 1800136800000,
+   "size": 15000,
+   "source": "Futebol"
+  },
+  {
    "id": "f401940504",
    "name": "Brasil de Pelotas x São José-RS",
    "venue": "Estádio Bento Freitas",
@@ -2582,17 +2581,6 @@
    "venue": "Estádio 19 de Outubro",
    "lat": -28.393,
    "lng": -53.9189,
-   "start": 1800129600000,
-   "end": 1800136800000,
-   "size": 15000,
-   "source": "Futebol"
-  },
-  {
-   "id": "f401936676",
-   "name": "Novorizontino x Red Bull Bragantino",
-   "venue": "Estádio Doutor Jorge Ismael de Biasi",
-   "lat": -21.4668,
-   "lng": -49.232,
    "start": 1800129600000,
    "end": 1800136800000,
    "size": 15000,
@@ -3073,17 +3061,6 @@
    "link": "https://distritoanhembi.com.br/events/ensaios-tecnicos-carnaval-2027-3/"
   },
   {
-   "id": "f401935825",
-   "name": "Cruzeiro x Atlético-MG",
-   "venue": "Mineirão",
-   "lat": -19.866,
-   "lng": -43.9711,
-   "start": 1800219600000,
-   "end": 1800226800000,
-   "size": 61000,
-   "source": "Futebol"
-  },
-  {
    "id": "f401937547",
    "name": "Portuguesa-RJ x Flamengo",
    "venue": "Arena da Amazônia - Vivaldo Lima",
@@ -3092,6 +3069,17 @@
    "start": 1800219600000,
    "end": 1800226800000,
    "size": 40549,
+   "source": "Futebol"
+  },
+  {
+   "id": "f401935825",
+   "name": "Cruzeiro x Atlético-MG",
+   "venue": "Mineirão",
+   "lat": -19.866,
+   "lng": -43.9711,
+   "start": 1800219600000,
+   "end": 1800226800000,
+   "size": 61000,
    "source": "Futebol"
   },
   {
@@ -3421,22 +3409,22 @@
    "link": "https://mapacultural.secult.ce.gov.br/evento/23281/"
   },
   {
-   "id": "f401935820",
-   "name": "Atlético-MG x América Mineiro",
-   "venue": "Arena MRV",
-   "lat": -19.93,
-   "lng": -44.0139,
+   "id": "f401936683",
+   "name": "EC Noroeste x Primavera SP",
+   "venue": "Estádio Alfredo de Castilho",
+   "lat": -22.3244,
+   "lng": -49.0978,
    "start": 1800486000000,
    "end": 1800493200000,
    "size": 15000,
    "source": "Futebol"
   },
   {
-   "id": "f401936683",
-   "name": "EC Noroeste x Primavera SP",
-   "venue": "Estádio Alfredo de Castilho",
-   "lat": -22.3244,
-   "lng": -49.0978,
+   "id": "f401935820",
+   "name": "Atlético-MG x América Mineiro",
+   "venue": "Arena MRV",
+   "lat": -19.93,
+   "lng": -44.0139,
    "start": 1800486000000,
    "end": 1800493200000,
    "size": 15000,
@@ -3869,18 +3857,6 @@
    "link": "https://mapacultural.secult.ce.gov.br/evento/23289/"
   },
   {
-   "id": "uh_evento_sp_sao-paulo_circo-spacial-spark-165111800730800000",
-   "name": "Circo Spacial - SPARK",
-   "venue": "Circo Spacial",
-   "lat": -23.6899985,
-   "lng": -46.7156159,
-   "start": 1800730800000,
-   "end": 1800739800000,
-   "size": 1500,
-   "source": "Uhuu",
-   "link": "https://uhuu.com/evento/sp/sao-paulo/circo-spacial-spark-16511"
-  },
-  {
    "id": "uh_evento_rj_rio-de-janeiro_trilhas-epicas-de-game-of-thrones-e-senhor-dos-aneis-167921800730800000",
    "name": "Trilhas Épicas De Game Of Thrones E Senhor Dos Anéis",
    "venue": "Teatro Bangu Shopping",
@@ -3891,6 +3867,18 @@
    "size": 1500,
    "source": "Uhuu",
    "link": "https://uhuu.com/evento/rj/rio-de-janeiro/trilhas-epicas-de-game-of-thrones-e-senhor-dos-aneis-16792"
+  },
+  {
+   "id": "uh_evento_sp_sao-paulo_circo-spacial-spark-165111800730800000",
+   "name": "Circo Spacial - SPARK",
+   "venue": "Circo Spacial",
+   "lat": -23.6899985,
+   "lng": -46.7156159,
+   "start": 1800730800000,
+   "end": 1800739800000,
+   "size": 1500,
+   "source": "Uhuu",
+   "link": "https://uhuu.com/evento/sp/sao-paulo/circo-spacial-spark-16511"
   },
   {
    "id": "f401937543",
@@ -4446,6 +4434,18 @@
    "source": "Futebol"
   },
   {
+   "id": "sp_eventos_25-01-ze-vaqueiro-heitor-santos_2027-01-25",
+   "name": "Besni Apresenta: Zé Vaqueiro & Heitor Santos",
+   "venue": "Terra SP",
+   "lat": -23.6719,
+   "lng": -46.696,
+   "size": 6000,
+   "start": 1800907200000,
+   "end": 1800916200000,
+   "source": "Terra SP",
+   "link": "https://terrasp.com/eventos/25-01-ze-vaqueiro-heitor-santos/"
+  },
+  {
    "id": "mcmapacultural.secult.ce.gov.br109342027-01-25",
    "name": "Encontro dos músicos de Fortaleza",
    "venue": "Quintal prime",
@@ -4480,6 +4480,18 @@
    "size": 7000,
    "source": "Uhuu",
    "link": "https://uhuu.com/evento/sp/sao-paulo/david-phelps-the-speak-of-love-tour-brazil-15901"
+  },
+  {
+   "id": "fe_pt_evento-spe_feira-abimad-2027_2027-01-26",
+   "name": "ABIMAD’43",
+   "venue": "São Paulo Expo",
+   "lat": -23.6449,
+   "lng": -46.6292,
+   "size": 20000,
+   "start": 1800968400000,
+   "end": 1801000800000,
+   "source": "São Paulo Expo",
+   "link": "https://www.saopauloexpo.com.br/pt/evento-spe/feira-abimad-2027/"
   }
  ]
 }
