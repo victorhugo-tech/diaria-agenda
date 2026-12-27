@@ -1,84 +1,25 @@
 {
- "at": 1798332327550,
+ "at": 1798387769383,
  "status": {
+  "Google Eventos": "25 eventos",
   "Tokio Marine Hall": "14 eventos",
-  "Blue Note": "21 eventos",
   "Distrito Anhembi": "falhou (403); mantidos 10 da última vez",
   "JazzB": "8 eventos",
   "Espaço Unimed": "24 eventos",
-  "Mapa Cultural do Ceará": "87 eventos",
+  "Mapa Cultural do Ceará": "91 eventos",
   "Sala São Paulo": "40 eventos",
-  "Expo Center Norte": "38 eventos",
   "Nubank Parque": "5 eventos",
+  "Blue Note": "21 eventos",
+  "Expo Center Norte": "38 eventos",
   "Futebol": "83 eventos",
-  "São Paulo Expo": "4 eventos",
   "Suhai Music Hall": "11 eventos",
+  "São Paulo Expo": "4 eventos",
   "Terra SP": "5 eventos",
-  "Audio": "5 eventos",
-  "Google Eventos": "40 eventos",
   "Casa Natura Musical": "14 eventos",
+  "Audio": "5 eventos",
   "Uhuu": "442 eventos"
  },
  "events": [
-  {
-   "id": "sp_eventos_26-12-terraneja-festadobranco-ultimadoano_2026-12-27",
-   "name": "Terraneja – Festa do Branco | A ÚLTIMA DO ANO",
-   "venue": "Terra SP",
-   "lat": -23.6719,
-   "lng": -46.696,
-   "size": 6000,
-   "start": 1798329600000,
-   "end": 1798347600000,
-   "source": "Terra SP",
-   "link": "https://terrasp.com/eventos/26-12-terraneja-festadobranco-ultimadoano/"
-  },
-  {
-   "id": "srBDB_feat_TREVVO_convida_FUEGO_DANCEHALL-_26_12_-_VIP_STATIONVip_Station1798333200000",
-   "name": "BDB feat TREVVO convida FUEGO DANCEHALL- 26/12 - VIP STATION",
-   "venue": "Vip Station",
-   "lat": -23.6481566,
-   "lng": -46.716161299999996,
-   "start": 1798333200000,
-   "end": 1798354800000,
-   "size": 600,
-   "source": "Google Eventos",
-   "link": "https://www.sympla.com.br/evento/bdb-feat-trevvo-convida-fuego-dancehall-26-12-vip-station/3679407"
-  },
-  {
-   "id": "srDJ_PiuLe_Club_SP1798335000000",
-   "name": "DJ Piu",
-   "venue": "Le Club SP",
-   "lat": -23.5957121,
-   "lng": -46.6790576,
-   "start": 1798335000000,
-   "end": 1798356600000,
-   "size": 600,
-   "source": "Google Eventos",
-   "link": "https://www.sympla.com.br/evento/dj-piu-ultima-do-ano-le-club/3675202"
-  },
-  {
-   "id": "srRessaca_de_Natal_-_Open_Bar_R_59_99Unifesta1798336800000",
-   "name": "Ressaca de Natal - Open Bar R$59,99",
-   "venue": "Unifesta",
-   "lat": -23.555697499999997,
-   "lng": -46.655341899999996,
-   "start": 1798336800000,
-   "end": 1798358400000,
-   "size": 600,
-   "source": "Google Eventos",
-   "link": "https://www.sympla.com.br/evento/uni-festival-feat-alokadao-mega-open-bar/3537602"
-  },
-  {
-   "id": "srLuna_Dance_ClubMartinelli_Building1798336800000",
-   "name": "Luna Dance Club",
-   "venue": "Martinelli Building",
-   "lat": -23.5455906,
-   "lng": -46.6350075,
-   "start": 1798336800000,
-   "end": 1798358400000,
-   "size": 600,
-   "source": "Google Eventos"
-  },
   {
    "id": "mcmapacultural.secult.ce.gov.br204412026-12-27",
    "name": "Rolezinho em Alto Mar - Tardezinha + Forró",
@@ -356,18 +297,6 @@
    "link": "https://mapacultural.secult.ce.gov.br/evento/23245/"
   },
   {
-   "id": "mcmapacultural.secult.ce.gov.br208142027-01-02",
-   "name": "Cena Ocupa [Cena Infância] O Encantar do Mateus e o Boi Bordado",
-   "venue": "Teatro",
-   "lat": -3.7214824,
-   "lng": -38.5201971,
-   "start": 1798920000000,
-   "end": 1798923000000,
-   "size": 500,
-   "source": "Mapa Cultural do Ceará",
-   "link": "https://mapacultural.secult.ce.gov.br/evento/23188/"
-  },
-  {
    "id": "mcmapacultural.secult.ce.gov.br208542027-01-02",
    "name": "Sessão \"Viagem no Foguete de Papelão\"",
    "venue": "Planetário Rubens de Azevedo",
@@ -378,6 +307,18 @@
    "size": 500,
    "source": "Mapa Cultural do Ceará",
    "link": "https://mapacultural.secult.ce.gov.br/evento/23246/"
+  },
+  {
+   "id": "mcmapacultural.secult.ce.gov.br208142027-01-02",
+   "name": "Cena Ocupa [Cena Infância] O Encantar do Mateus e o Boi Bordado",
+   "venue": "Teatro",
+   "lat": -3.7214824,
+   "lng": -38.5201971,
+   "start": 1798920000000,
+   "end": 1798923000000,
+   "size": 500,
+   "source": "Mapa Cultural do Ceará",
+   "link": "https://mapacultural.secult.ce.gov.br/evento/23188/"
   },
   {
    "id": "mcmapacultural.secult.ce.gov.br208552027-01-02",
@@ -1174,18 +1115,6 @@
    "source": "Futebol"
   },
   {
-   "id": "mcmapacultural.secult.ce.gov.br208302027-01-09",
-   "name": "(Convocatória) - Coco Cabral Praiano",
-   "venue": "Pátio",
-   "lat": -3.7269001,
-   "lng": -38.5296251,
-   "start": 1799524800000,
-   "end": 1799527200000,
-   "size": 500,
-   "source": "Mapa Cultural do Ceará",
-   "link": "https://mapacultural.secult.ce.gov.br/evento/23204/"
-  },
-  {
    "id": "mcmapacultural.secult.ce.gov.br208672027-01-09",
    "name": "Espetáculo \"O Encantar do Mateus e o Boi Bordado\"",
    "venue": "Teatro",
@@ -1196,6 +1125,18 @@
    "size": 500,
    "source": "Mapa Cultural do Ceará",
    "link": "https://mapacultural.secult.ce.gov.br/evento/23259/"
+  },
+  {
+   "id": "mcmapacultural.secult.ce.gov.br208302027-01-09",
+   "name": "(Convocatória) - Coco Cabral Praiano",
+   "venue": "Pátio",
+   "lat": -3.7269001,
+   "lng": -38.5296251,
+   "start": 1799524800000,
+   "end": 1799527200000,
+   "size": 500,
+   "source": "Mapa Cultural do Ceará",
+   "link": "https://mapacultural.secult.ce.gov.br/evento/23204/"
   },
   {
    "id": "uh_evento_sp_sao-paulo_o-neguinho-da-beija-flor-musical-171611799526600000",
@@ -1493,18 +1434,6 @@
    "link": "https://uhuu.com/evento/sp/sao-paulo/red-signal-live-experience-17101"
   },
   {
-   "id": "mcmapacultural.secult.ce.gov.br208722027-01-10",
-   "name": "Feira Mais Vinil",
-   "venue": "Arena Dragão do Mar",
-   "lat": -3.72281585137137,
-   "lng": -38.520040512085,
-   "start": 1799607600000,
-   "end": 1799622000000,
-   "size": 500,
-   "source": "Mapa Cultural do Ceará",
-   "link": "https://mapacultural.secult.ce.gov.br/evento/23264/"
-  },
-  {
    "id": "mcmapacultural.secult.ce.gov.br208712027-01-10",
    "name": "Feira Fuxico no Dragão",
    "venue": "Arena Dragão do Mar",
@@ -1515,6 +1444,18 @@
    "size": 500,
    "source": "Mapa Cultural do Ceará",
    "link": "https://mapacultural.secult.ce.gov.br/evento/23263/"
+  },
+  {
+   "id": "mcmapacultural.secult.ce.gov.br208722027-01-10",
+   "name": "Feira Mais Vinil",
+   "venue": "Arena Dragão do Mar",
+   "lat": -3.72281585137137,
+   "lng": -38.520040512085,
+   "start": 1799607600000,
+   "end": 1799622000000,
+   "size": 500,
+   "source": "Mapa Cultural do Ceará",
+   "link": "https://mapacultural.secult.ce.gov.br/evento/23264/"
   },
   {
    "id": "f401936716",
@@ -1765,6 +1706,18 @@
    "link": "https://mapacultural.secult.ce.gov.br/evento/22977/"
   },
   {
+   "id": "mcmapacultural.secult.ce.gov.br209832027-01-12",
+   "name": "Oficina: Visagens - estudos em fantasmologia",
+   "venue": "Sala Multiuso (andar -1 do Anexo)",
+   "lat": -3.727434,
+   "lng": -38.5046083,
+   "start": 1799776800000,
+   "end": 1799787600000,
+   "size": 500,
+   "source": "Mapa Cultural do Ceará",
+   "link": "https://mapacultural.secult.ce.gov.br/evento/23373/"
+  },
+  {
    "id": "f401936696",
    "name": "Novorizontino x Capivariano",
    "venue": "Estádio Doutor Jorge Ismael de Biasi",
@@ -1867,6 +1820,17 @@
    "source": "Futebol"
   },
   {
+   "id": "f401936693",
+   "name": "Palmeiras x Santos",
+   "venue": "Nubank Parque (Allianz Parque)",
+   "lat": -23.5275,
+   "lng": -46.6785,
+   "start": 1799879400000,
+   "end": 1799886600000,
+   "size": 43000,
+   "source": "Futebol"
+  },
+  {
    "id": "f401935834",
    "name": "Betim FC x América Mineiro",
    "venue": "Arena Urbsan",
@@ -1897,17 +1861,6 @@
    "start": 1799879400000,
    "end": 1799886600000,
    "size": 15000,
-   "source": "Futebol"
-  },
-  {
-   "id": "f401936693",
-   "name": "Palmeiras x Santos",
-   "venue": "Nubank Parque (Allianz Parque)",
-   "lat": -23.5275,
-   "lng": -46.6785,
-   "start": 1799879400000,
-   "end": 1799886600000,
-   "size": 43000,
    "source": "Futebol"
   },
   {
@@ -2460,17 +2413,6 @@
    "source": "Futebol"
   },
   {
-   "id": "f401936676",
-   "name": "Novorizontino x Red Bull Bragantino",
-   "venue": "Estádio Doutor Jorge Ismael de Biasi",
-   "lat": -21.4668,
-   "lng": -49.232,
-   "start": 1800129600000,
-   "end": 1800136800000,
-   "size": 15000,
-   "source": "Futebol"
-  },
-  {
    "id": "f401940504",
    "name": "Brasil de Pelotas x São José-RS",
    "venue": "Estádio Bento Freitas",
@@ -2509,6 +2451,17 @@
    "venue": "Estádio 19 de Outubro",
    "lat": -28.393,
    "lng": -53.9189,
+   "start": 1800129600000,
+   "end": 1800136800000,
+   "size": 15000,
+   "source": "Futebol"
+  },
+  {
+   "id": "f401936676",
+   "name": "Novorizontino x Red Bull Bragantino",
+   "venue": "Estádio Doutor Jorge Ismael de Biasi",
+   "lat": -21.4668,
+   "lng": -49.232,
    "start": 1800129600000,
    "end": 1800136800000,
    "size": 15000,
@@ -3201,6 +3154,18 @@
    "link": "https://uhuu.com/evento/rj/rio-de-janeiro/pablo-17118"
   },
   {
+   "id": "mcmapacultural.secult.ce.gov.br209842027-01-20",
+   "name": "Oficina Animação Sem Fim",
+   "venue": "Sala Multiuso (andar -1 do Anexo)",
+   "lat": -3.727434,
+   "lng": -38.5046083,
+   "start": 1800468000000,
+   "end": 1800478800000,
+   "size": 500,
+   "source": "Mapa Cultural do Ceará",
+   "link": "https://mapacultural.secult.ce.gov.br/evento/23374/"
+  },
+  {
    "id": "uh_evento_rj_rio-de-janeiro_yan-fabinho-e-nego-damoe-173131800471600000",
    "name": "Yan, Fabinho e Nego Damoé",
    "venue": "Espaço Hall",
@@ -3211,17 +3176,6 @@
    "size": 1500,
    "source": "Uhuu",
    "link": "https://uhuu.com/evento/rj/rio-de-janeiro/yan-fabinho-e-nego-damoe-17313"
-  },
-  {
-   "id": "f401937523",
-   "name": "Portuguesa-RJ x Nova Iguaçu",
-   "venue": "Estádio Luso-Brasileiro",
-   "lat": -22.8017,
-   "lng": -43.2082,
-   "start": 1800475200000,
-   "end": 1800482400000,
-   "size": 3718,
-   "source": "Futebol"
   },
   {
    "id": "f401940739",
@@ -3254,6 +3208,17 @@
    "start": 1800475200000,
    "end": 1800482400000,
    "size": 15000,
+   "source": "Futebol"
+  },
+  {
+   "id": "f401937523",
+   "name": "Portuguesa-RJ x Nova Iguaçu",
+   "venue": "Estádio Luso-Brasileiro",
+   "lat": -22.8017,
+   "lng": -43.2082,
+   "start": 1800475200000,
+   "end": 1800482400000,
+   "size": 3718,
    "source": "Futebol"
   },
   {
@@ -3476,18 +3441,6 @@
    "link": "https://uhuu.com/evento/sp/sao-paulo/coppelia-16957"
   },
   {
-   "id": "uh_evento_rs_porto-alegre_toc-uma-comedia-obsessiva-compulsiva-171311800576000000",
-   "name": "Toc uma Comédia Obsessiva Compulsiva - 21 a 22 de Janeiro",
-   "venue": "Teatro do Bourbon Country",
-   "lat": -30.0212278,
-   "lng": -51.1630881,
-   "start": 1800576000000,
-   "end": 1800585000000,
-   "size": 1500,
-   "source": "Uhuu",
-   "link": "https://uhuu.com/evento/rs/porto-alegre/toc-uma-comedia-obsessiva-compulsiva-17131"
-  },
-  {
    "id": "uh_evento_sp_sao-paulo_bianca-del-rio-it-gets-bitter-world-comedy-tour-165761800576000000",
    "name": "Bianca Del Rio - It Gets Bitter - World Comedy Tour",
    "venue": "Teatro Bradesco",
@@ -3498,6 +3451,18 @@
    "size": 1500,
    "source": "Uhuu",
    "link": "https://uhuu.com/evento/sp/sao-paulo/bianca-del-rio-it-gets-bitter-world-comedy-tour-16576"
+  },
+  {
+   "id": "uh_evento_rs_porto-alegre_toc-uma-comedia-obsessiva-compulsiva-171311800576000000",
+   "name": "Toc uma Comédia Obsessiva Compulsiva - 21 a 22 de Janeiro",
+   "venue": "Teatro do Bourbon Country",
+   "lat": -30.0212278,
+   "lng": -51.1630881,
+   "start": 1800576000000,
+   "end": 1800585000000,
+   "size": 1500,
+   "source": "Uhuu",
+   "link": "https://uhuu.com/evento/rs/porto-alegre/toc-uma-comedia-obsessiva-compulsiva-17131"
   },
   {
    "id": "sp_eventos_forro-sapatao_2027-01-22",
@@ -3656,18 +3621,6 @@
    "link": "https://uhuu.com/evento/sp/sao-paulo/iron-maiden-symphonic-16862"
   },
   {
-   "id": "uh_evento_rj_rio-de-janeiro_orochi-dj-xande-e-bernini-172971800666000000",
-   "name": "Orochi, Dj Xande e Bernini",
-   "venue": "Espaço Hall",
-   "lat": -22.9608957,
-   "lng": -43.3565433,
-   "start": 1800666000000,
-   "end": 1800675000000,
-   "size": 1500,
-   "source": "Uhuu",
-   "link": "https://uhuu.com/evento/rj/rio-de-janeiro/orochi-dj-xande-e-bernini-17297"
-  },
-  {
    "id": "uh_evento_rj_sao-joao-de-meriti_yan-e-ta-na-mente-172981800666000000",
    "name": "Yan e Tá na Mente",
    "venue": "Via Music Hall",
@@ -3678,6 +3631,18 @@
    "size": 1500,
    "source": "Uhuu",
    "link": "https://uhuu.com/evento/rj/sao-joao-de-meriti/yan-e-ta-na-mente-17298"
+  },
+  {
+   "id": "uh_evento_rj_rio-de-janeiro_orochi-dj-xande-e-bernini-172971800666000000",
+   "name": "Orochi, Dj Xande e Bernini",
+   "venue": "Espaço Hall",
+   "lat": -22.9608957,
+   "lng": -43.3565433,
+   "start": 1800666000000,
+   "end": 1800675000000,
+   "size": 1500,
+   "source": "Uhuu",
+   "link": "https://uhuu.com/evento/rj/rio-de-janeiro/orochi-dj-xande-e-bernini-17297"
   },
   {
    "id": "sp_eventos_explode-coracao-2_2027-01-23",
@@ -3716,6 +3681,18 @@
    "link": "https://mapacultural.secult.ce.gov.br/evento/23288/"
   },
   {
+   "id": "mcmapacultural.secult.ce.gov.br209862027-01-23",
+   "name": "Oficina: Flâmulas Navegantes",
+   "venue": "Sala Multiuso (andar -1 do Anexo)",
+   "lat": -3.727434,
+   "lng": -38.5046083,
+   "start": 1800727200000,
+   "end": 1800738000000,
+   "size": 500,
+   "source": "Mapa Cultural do Ceará",
+   "link": "https://mapacultural.secult.ce.gov.br/evento/23376/"
+  },
+  {
    "id": "mcmapacultural.secult.ce.gov.br208952027-01-23",
    "name": "Momento da Arqueoastronomia",
    "venue": "Planetário Rubens de Azevedo",
@@ -3726,6 +3703,18 @@
    "size": 500,
    "source": "Mapa Cultural do Ceará",
    "link": "https://mapacultural.secult.ce.gov.br/evento/23287/"
+  },
+  {
+   "id": "mcmapacultural.secult.ce.gov.br209852027-01-23",
+   "name": "Oficina Fotografia do Sonho",
+   "venue": "Auditório do MIS (Casarão)",
+   "lat": -3.727434,
+   "lng": -38.5046083,
+   "start": 1800727200000,
+   "end": 1800738000000,
+   "size": 500,
+   "source": "Mapa Cultural do Ceará",
+   "link": "https://mapacultural.secult.ce.gov.br/evento/23375/"
   },
   {
    "id": "uh_evento_sp_sao-paulo_grupo-triii-show-dia-de-festa-168431800729000000",
@@ -3785,18 +3774,6 @@
    "link": "https://mapacultural.secult.ce.gov.br/evento/23289/"
   },
   {
-   "id": "uh_evento_sp_sao-paulo_circo-spacial-spark-165111800730800000",
-   "name": "Circo Spacial - SPARK",
-   "venue": "Circo Spacial",
-   "lat": -23.6899985,
-   "lng": -46.7156159,
-   "start": 1800730800000,
-   "end": 1800739800000,
-   "size": 1500,
-   "source": "Uhuu",
-   "link": "https://uhuu.com/evento/sp/sao-paulo/circo-spacial-spark-16511"
-  },
-  {
    "id": "uh_evento_rj_rio-de-janeiro_trilhas-epicas-de-game-of-thrones-e-senhor-dos-aneis-167921800730800000",
    "name": "Trilhas Épicas De Game Of Thrones E Senhor Dos Anéis",
    "venue": "Teatro Bangu Shopping",
@@ -3807,6 +3784,18 @@
    "size": 1500,
    "source": "Uhuu",
    "link": "https://uhuu.com/evento/rj/rio-de-janeiro/trilhas-epicas-de-game-of-thrones-e-senhor-dos-aneis-16792"
+  },
+  {
+   "id": "uh_evento_sp_sao-paulo_circo-spacial-spark-165111800730800000",
+   "name": "Circo Spacial - SPARK",
+   "venue": "Circo Spacial",
+   "lat": -23.6899985,
+   "lng": -46.7156159,
+   "start": 1800730800000,
+   "end": 1800739800000,
+   "size": 1500,
+   "source": "Uhuu",
+   "link": "https://uhuu.com/evento/sp/sao-paulo/circo-spacial-spark-16511"
   },
   {
    "id": "f401937543",
@@ -4492,6 +4481,31 @@
    "size": 1500,
    "source": "Uhuu",
    "link": "https://uhuu.com/evento/rj/rio-de-janeiro/almoco-de-domingo-17284"
+  },
+  {
+   "id": "fe_pt_evento-spe_feira-abimad-2027_2027-01-27",
+   "name": "ABIMAD’43",
+   "venue": "São Paulo Expo",
+   "lat": -23.6449,
+   "lng": -46.6292,
+   "size": 20000,
+   "start": 1801054800000,
+   "end": 1801087200000,
+   "source": "São Paulo Expo",
+   "link": "https://www.saopauloexpo.com.br/pt/evento-spe/feira-abimad-2027/"
+  },
+  {
+   "id": "fe_eventos_44o-ciosp-congresso-internacional-de-odontologia-de-sao-paulo2027-01-27",
+   "name": "44° CIOSP – CONGRESSO INTERNACIONAL DE ODONTOLOGIA DE SÃO PAULO",
+   "venue": "Expo Center Norte",
+   "lat": -23.5103,
+   "lng": -46.6121,
+   "size": 15000,
+   "start": 1801054800000,
+   "end": 1801087200000,
+   "source": "Expo Center Norte",
+   "link": "https://www.expocenternorte.com.br/eventos/44o-ciosp-congresso-internacional-de-odontologia-de-sao-paulo",
+   "approx": true
   }
  ]
 }
