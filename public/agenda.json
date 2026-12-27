@@ -1,121 +1,25 @@
 {
- "at": 1798299680101,
+ "at": 1798332327550,
  "status": {
   "Tokio Marine Hall": "14 eventos",
-  "Distrito Anhembi": "falhou (403); mantidos 10 da última vez",
   "Blue Note": "21 eventos",
+  "Distrito Anhembi": "falhou (403); mantidos 10 da última vez",
   "JazzB": "8 eventos",
   "Espaço Unimed": "24 eventos",
-  "Mapa Cultural do Ceará": "88 eventos",
+  "Mapa Cultural do Ceará": "87 eventos",
   "Sala São Paulo": "40 eventos",
   "Expo Center Norte": "38 eventos",
   "Nubank Parque": "5 eventos",
-  "Suhai Music Hall": "11 eventos",
   "Futebol": "83 eventos",
   "São Paulo Expo": "4 eventos",
+  "Suhai Music Hall": "11 eventos",
   "Terra SP": "5 eventos",
   "Audio": "5 eventos",
-  "Google Eventos": "falhou (The operation was aborted due to timeout); mantidos 27 da última vez",
+  "Google Eventos": "40 eventos",
   "Casa Natura Musical": "14 eventos",
-  "Uhuu": "424 eventos"
+  "Uhuu": "442 eventos"
  },
  "events": [
-  {
-   "id": "srNu_Metal_HangoverRooftop_Galeria_do_Rock1798297200000",
-   "name": "Nu Metal Hangover",
-   "venue": "Rooftop Galeria do Rock",
-   "lat": -23.543594,
-   "lng": -46.6386584,
-   "start": 1798297200000,
-   "end": 1798306200000,
-   "size": 600,
-   "source": "Google Eventos",
-   "link": "https://www.instagram.com/p/DhOgDEhy1H5/"
-  },
-  {
-   "id": "srSummer_HitsMartinelli_Building1798304400000",
-   "name": "Summer Hits",
-   "venue": "Martinelli Building",
-   "lat": -23.5455906,
-   "lng": -46.6350075,
-   "start": 1798304400000,
-   "end": 1798313400000,
-   "size": 600,
-   "source": "Google Eventos",
-   "link": "https://www.sympla.com.br/evento/summer-hits-no-edificio-martinelli-26-12/3573354"
-  },
-  {
-   "id": "mcmapacultural.secult.ce.gov.br196652026-12-26",
-   "name": "Música nas Estrelas",
-   "venue": "Planetário Rubens de Azevedo",
-   "lat": -3.72095297120734,
-   "lng": -38.5200619697571,
-   "start": 1798308000000,
-   "end": 1798311600000,
-   "size": 500,
-   "source": "Mapa Cultural do Ceará",
-   "link": "https://mapacultural.secult.ce.gov.br/evento/21948/"
-  },
-  {
-   "id": "mcmapacultural.secult.ce.gov.br205312026-12-26",
-   "name": "Tributo a Sandy e JR no Ruazinha Sunset",
-   "venue": "Ruazinha",
-   "lat": -3.732399,
-   "lng": -38.5156985,
-   "start": 1798317000000,
-   "end": 1798322400000,
-   "size": 500,
-   "source": "Mapa Cultural do Ceará",
-   "link": "https://mapacultural.secult.ce.gov.br/evento/22829/"
-  },
-  {
-   "id": "srTalk_Talk_Language_ExchangeGroove_Bar1798322400000",
-   "name": "Talk Talk Language Exchange",
-   "venue": "Groove Bar",
-   "lat": -23.5654847,
-   "lng": -46.6966225,
-   "start": 1798322400000,
-   "end": 1798331400000,
-   "size": 600,
-   "source": "Google Eventos",
-   "link": "https://www.instagram.com/talk.talk_speakingclub/"
-  },
-  {
-   "id": "srHIGH_-_Funk_Rave_RevoadaBlitz_Haus1798322400000",
-   "name": "HIGH - É Funk, É Rave, É Revoada",
-   "venue": "Blitz Haus",
-   "lat": -23.552128699999997,
-   "lng": -46.6521858,
-   "start": 1798322400000,
-   "end": 1798331400000,
-   "size": 600,
-   "source": "Google Eventos",
-   "link": "https://www.sympla.com.br/evento/high-e-funk-e-rave-e-revoada-na-blitz-haus/3673463"
-  },
-  {
-   "id": "srPub_Crawl_Meet_New_Friends_ExploreSaudoso_Bar_da_Vila_Madalena1798324200000",
-   "name": "Pub Crawl | Meet New Friends & Explore",
-   "venue": "Saudoso Bar da Vila Madalena",
-   "lat": -23.5585603,
-   "lng": -46.690712,
-   "start": 1798324200000,
-   "end": 1798333200000,
-   "size": 600,
-   "source": "Google Eventos",
-   "link": "https://www.pico.com.br/lugares/saudoso-bar-da-vila-madalena-vila-madalena"
-  },
-  {
-   "id": "uh_evento_sp_sao-paulo_gongada-de-natal-170821798326000000",
-   "name": "Gongada de Natal",
-   "venue": "Teatro Bradesco",
-   "lat": -23.52628,
-   "lng": -46.681084,
-   "start": 1798326000000,
-   "end": 1798335000000,
-   "size": 1500,
-   "source": "Uhuu",
-   "link": "https://uhuu.com/evento/sp/sao-paulo/gongada-de-natal-17082"
-  },
   {
    "id": "sp_eventos_26-12-terraneja-festadobranco-ultimadoano_2026-12-27",
    "name": "Terraneja – Festa do Branco | A ÚLTIMA DO ANO",
@@ -129,28 +33,16 @@
    "link": "https://terrasp.com/eventos/26-12-terraneja-festadobranco-ultimadoano/"
   },
   {
-   "id": "jb1798329600000",
-   "name": "Rico Baldacci encontra Mattias Nilsson - Nat King Cole, Oscar Peterson",
-   "venue": "JazzB",
-   "lat": -23.5448,
-   "lng": -46.6448,
-   "size": 200,
-   "start": 1798329600000,
-   "end": 1798338600000,
-   "source": "JazzB",
-   "link": "https://www.jazzb.com.br/shows"
-  },
-  {
-   "id": "srMetropolis_convida_Vhoor_e_AdameEphigenia1798333200000",
-   "name": "Metropolis convida Vhoor e Adame",
-   "venue": "Ephigenia",
-   "lat": -23.5431681,
-   "lng": -46.634829499999995,
+   "id": "srBDB_feat_TREVVO_convida_FUEGO_DANCEHALL-_26_12_-_VIP_STATIONVip_Station1798333200000",
+   "name": "BDB feat TREVVO convida FUEGO DANCEHALL- 26/12 - VIP STATION",
+   "venue": "Vip Station",
+   "lat": -23.6481566,
+   "lng": -46.716161299999996,
    "start": 1798333200000,
    "end": 1798354800000,
    "size": 600,
    "source": "Google Eventos",
-   "link": "https://www.sympla.com.br/evento/metropolis-convida-vhoor-e-adame-ephigenia/3666498"
+   "link": "https://www.sympla.com.br/evento/bdb-feat-trevvo-convida-fuego-dancehall-26-12-vip-station/3679407"
   },
   {
    "id": "srDJ_PiuLe_Club_SP1798335000000",
@@ -165,9 +57,9 @@
    "link": "https://www.sympla.com.br/evento/dj-piu-ultima-do-ano-le-club/3675202"
   },
   {
-   "id": "srRessaca_de_Natal_-_Open_Bar_R_59_99Uni_Club1798336800000",
+   "id": "srRessaca_de_Natal_-_Open_Bar_R_59_99Unifesta1798336800000",
    "name": "Ressaca de Natal - Open Bar R$59,99",
-   "venue": "Uni Club",
+   "venue": "Unifesta",
    "lat": -23.555697499999997,
    "lng": -46.655341899999996,
    "start": 1798336800000,
@@ -256,7 +148,8 @@
    "start": 1798398000000,
    "end": 1798407000000,
    "size": 600,
-   "source": "Google Eventos"
+   "source": "Google Eventos",
+   "link": "https://www.sympla.com.br/evento/samba-da-ephigenia-convida-samba-do-pedrinho-entrada-gratuita/3668691"
   },
   {
    "id": "uh_evento_sp_sao-paulo_dino-fonseca-168971798408800000",
@@ -280,19 +173,7 @@
    "end": 1798421400000,
    "size": 600,
    "source": "Google Eventos",
-   "link": "https://www.stubhub.com/E-162638046?pcid=PSUSAEVECONALLEF426C5CF9E&ps_p=8&ps_placement=eventfeed&ps=vn-22469%7Cev-162638046%7Ccy-6331&ps_ev=162638046&efp=78.06&efl=15299894844&eft=1798208129"
-  },
-  {
-   "id": "srCandlelight_Tributo_a_ColdplayTheatro_S_o_Pedro1798416000000",
-   "name": "Candlelight: Tributo a Coldplay",
-   "venue": "Theatro São Pedro",
-   "lat": -23.5323024,
-   "lng": -46.653832099999995,
-   "start": 1798416000000,
-   "end": 1798425000000,
-   "size": 600,
-   "source": "Google Eventos",
-   "link": "https://feverup.com/m/121491?utm_source=google&utm_medium=live_events-&utm_campaign=121491_gru&channel_id=FVR_MKT&session_id=575340138&date=2026-12-27&bf=itemised"
+   "link": "https://www.viagogo.gr/Festival-Tickets/International-Festivals/Domingo-no-Villa-Country-Eisitiria/E-162638046"
   },
   {
    "id": "srArt_LoungeART_LOUNGE1798423200000",
@@ -317,6 +198,18 @@
    "size": 500,
    "source": "Mapa Cultural do Ceará",
    "link": "https://mapacultural.secult.ce.gov.br/evento/12925/"
+  },
+  {
+   "id": "srDegusta_o_de_vinhos_na_Base_SteakhousePullman_S_o_Paulo_Guarulhos_Airport1798581600000",
+   "name": "Degustação de vinhos na Base Steakhouse",
+   "venue": "Pullman São Paulo Guarulhos Airport",
+   "lat": -23.4502147,
+   "lng": -46.4890457,
+   "start": 1798581600000,
+   "end": 1798590600000,
+   "size": 600,
+   "source": "Google Eventos",
+   "link": "https://www.facebook.com/events/hotel-pullman-guarulhos-guarulhos-rod-h%C3%A9lio-smidt-sn-acesso-base-aerea-cumbica-g/degusta%C3%A7%C3%A3o-de-vinhos-na-base-steakhouse-hotel-pullman-guarulhos/1513051944024160/"
   },
   {
    "id": "uh_evento_rs_porto-alegre_corrida-das-blogueiras-170701798583400000",
@@ -403,18 +296,6 @@
    "link": "https://www.sympla.com.br/evento/reveillon-no-edificio-martinelli-12-horas-de-festa-com-kasino-31-12/3537493"
   },
   {
-   "id": "srCeia_de_R_veillon_2026_Canopy_By_Hilton_S_o_Paulo_JardinsCanopy_by_Hilton_Sao_Paulo_Jardins1798758000000",
-   "name": "Ceia de Réveillon 2026 | Canopy By Hilton São Paulo Jardins",
-   "venue": "Canopy by Hilton Sao Paulo Jardins",
-   "lat": -23.571244999999998,
-   "lng": -46.6535661,
-   "start": 1798758000000,
-   "end": 1798786800000,
-   "size": 600,
-   "source": "Google Eventos",
-   "link": "https://www.sympla.com.br/evento/ceia-de-reveillon-2026-canopy-by-hilton-sao-paulo-jardins/3613193"
-  },
-  {
    "id": "srBanda_Junkie_Box_-_Pop_RockBourbon_Street_Music_Club1798758000000",
    "name": "Banda Junkie Box - Pop Rock",
    "venue": "Bourbon Street Music Club",
@@ -439,6 +320,18 @@
    "link": "https://audiosp.com.br/1475-reveillon-agrada-gregos"
   },
   {
+   "id": "srR_veillon_Eu_Tu_ElesEu_tu_eles1798761600000",
+   "name": "Réveillon Eu Tu Eles",
+   "venue": "Eu, tu, eles",
+   "lat": -23.566665999999998,
+   "lng": -46.6517248,
+   "start": 1798761600000,
+   "end": 1798786800000,
+   "size": 600,
+   "source": "Google Eventos",
+   "link": "https://www.sympla.com.br/evento/reveillon-eu-tu-eles-2027-eu-tu-eles-bar-paulista/3601599"
+  },
+  {
    "id": "srR_veillon_Pantai_IIICrema_Club1798765200000",
    "name": "Réveillon Pantai III",
    "venue": "Crema Club",
@@ -448,7 +341,7 @@
    "end": 1798786800000,
    "size": 600,
    "source": "Google Eventos",
-   "link": "https://www.instagram.com/reel/Dg2oRA8x_pO/"
+   "link": "https://www.instagram.com/reel/Dgs2z3CovRp/"
   },
   {
    "id": "mcmapacultural.secult.ce.gov.br208532027-01-02",
@@ -463,18 +356,6 @@
    "link": "https://mapacultural.secult.ce.gov.br/evento/23245/"
   },
   {
-   "id": "mcmapacultural.secult.ce.gov.br208542027-01-02",
-   "name": "Sessão \"Viagem no Foguete de Papelão\"",
-   "venue": "Planetário Rubens de Azevedo",
-   "lat": -3.72095297120734,
-   "lng": -38.5200619697571,
-   "start": 1798920000000,
-   "end": 1798922400000,
-   "size": 500,
-   "source": "Mapa Cultural do Ceará",
-   "link": "https://mapacultural.secult.ce.gov.br/evento/23246/"
-  },
-  {
    "id": "mcmapacultural.secult.ce.gov.br208142027-01-02",
    "name": "Cena Ocupa [Cena Infância] O Encantar do Mateus e o Boi Bordado",
    "venue": "Teatro",
@@ -487,6 +368,18 @@
    "link": "https://mapacultural.secult.ce.gov.br/evento/23188/"
   },
   {
+   "id": "mcmapacultural.secult.ce.gov.br208542027-01-02",
+   "name": "Sessão \"Viagem no Foguete de Papelão\"",
+   "venue": "Planetário Rubens de Azevedo",
+   "lat": -3.72095297120734,
+   "lng": -38.5200619697571,
+   "start": 1798920000000,
+   "end": 1798922400000,
+   "size": 500,
+   "source": "Mapa Cultural do Ceará",
+   "link": "https://mapacultural.secult.ce.gov.br/evento/23246/"
+  },
+  {
    "id": "mcmapacultural.secult.ce.gov.br208552027-01-02",
    "name": "Sessão \"A Constelação de Capricórnio\"",
    "venue": "Planetário Rubens de Azevedo",
@@ -497,6 +390,18 @@
    "size": 500,
    "source": "Mapa Cultural do Ceará",
    "link": "https://mapacultural.secult.ce.gov.br/evento/23247/"
+  },
+  {
+   "id": "srTalk_Talk_Language_ExchangeGroove_Bar1798927200000",
+   "name": "Talk Talk Language Exchange",
+   "venue": "Groove Bar",
+   "lat": -23.5654847,
+   "lng": -46.6966225,
+   "start": 1798927200000,
+   "end": 1798936200000,
+   "size": 600,
+   "source": "Google Eventos",
+   "link": "https://www.instagram.com/talk.talk_speakingclub/"
   },
   {
    "id": "mcmapacultural.secult.ce.gov.br208562027-01-02",
@@ -685,17 +590,6 @@
    "source": "Futebol"
   },
   {
-   "id": "f401935845",
-   "name": "Betim FC x Uberlândia",
-   "venue": "Arena Urbsan",
-   "lat": -19.9486,
-   "lng": -44.2367,
-   "start": 1799274600000,
-   "end": 1799281800000,
-   "size": 15000,
-   "source": "Futebol"
-  },
-  {
    "id": "f401941899",
    "name": "Castanhal U20 x SÃO JOSÉ AP",
    "venue": "Estádio Modelão",
@@ -767,6 +661,17 @@
    "venue": "Estádio Salvador Venâncio da Costa",
    "lat": -20.3163,
    "lng": -40.3083,
+   "start": 1799274600000,
+   "end": 1799281800000,
+   "size": 15000,
+   "source": "Futebol"
+  },
+  {
+   "id": "f401935845",
+   "name": "Betim FC x Uberlândia",
+   "venue": "Arena Urbsan",
+   "lat": -19.9486,
+   "lng": -44.2367,
    "start": 1799274600000,
    "end": 1799281800000,
    "size": 15000,
@@ -1225,17 +1130,6 @@
    "source": "Futebol"
   },
   {
-   "id": "f401936678",
-   "name": "Ferroviária x Portuguesa",
-   "venue": "Estádio Municipal Olivério Bazzani Filho",
-   "lat": -21.7744,
-   "lng": -48.1699,
-   "start": 1799524800000,
-   "end": 1799532000000,
-   "size": 15000,
-   "source": "Futebol"
-  },
-  {
    "id": "f401940781",
    "name": "Grêmio x Ypiranga",
    "venue": "Arena do Grêmio",
@@ -1263,6 +1157,17 @@
    "venue": "Vermelhão da Serra",
    "lat": -28.2825,
    "lng": -52.3764,
+   "start": 1799524800000,
+   "end": 1799532000000,
+   "size": 15000,
+   "source": "Futebol"
+  },
+  {
+   "id": "f401936678",
+   "name": "Ferroviária x Portuguesa",
+   "venue": "Estádio Municipal Olivério Bazzani Filho",
+   "lat": -21.7744,
+   "lng": -48.1699,
    "start": 1799524800000,
    "end": 1799532000000,
    "size": 15000,
@@ -1420,6 +1325,18 @@
    "size": 500,
    "source": "Mapa Cultural do Ceará",
    "link": "https://mapacultural.secult.ce.gov.br/evento/23261/"
+  },
+  {
+   "id": "srPub_Crawl_Meet_New_Friends_ExploreSaudoso_Bar_da_Vila_Madalena1799533800000",
+   "name": "Pub Crawl | Meet New Friends & Explore",
+   "venue": "Saudoso Bar da Vila Madalena",
+   "lat": -23.5585603,
+   "lng": -46.690712,
+   "start": 1799533800000,
+   "end": 1799542800000,
+   "size": 600,
+   "source": "Google Eventos",
+   "link": "https://www.pico.com.br/lugares/saudoso-bar-da-vila-madalena-vila-madalena"
   },
   {
    "id": "mcmapacultural.secult.ce.gov.br208702027-01-09",
@@ -1633,6 +1550,17 @@
    "size": 1500,
    "source": "Uhuu",
    "link": "https://uhuu.com/evento/sp/sao-paulo/o-neguinho-da-beija-flor-musical-17161"
+  },
+  {
+   "id": "srCandlelight_Oasis_TributeGrand_Mercure_S_o_Paulo_Ibirapuera1799611200000",
+   "name": "Candlelight: Oasis Tribute",
+   "venue": "Grand Mercure São Paulo Ibirapuera",
+   "lat": -23.592680599999998,
+   "lng": -46.6492917,
+   "start": 1799611200000,
+   "end": 1799620200000,
+   "size": 600,
+   "source": "Google Eventos"
   },
   {
    "id": "fe_events_ensaios-tecnicos-carnaval-2027_2027-01-10",
@@ -1939,17 +1867,6 @@
    "source": "Futebol"
   },
   {
-   "id": "f401936693",
-   "name": "Palmeiras x Santos",
-   "venue": "Nubank Parque (Allianz Parque)",
-   "lat": -23.5275,
-   "lng": -46.6785,
-   "start": 1799879400000,
-   "end": 1799886600000,
-   "size": 43000,
-   "source": "Futebol"
-  },
-  {
    "id": "f401935834",
    "name": "Betim FC x América Mineiro",
    "venue": "Arena Urbsan",
@@ -1983,6 +1900,17 @@
    "source": "Futebol"
   },
   {
+   "id": "f401936693",
+   "name": "Palmeiras x Santos",
+   "venue": "Nubank Parque (Allianz Parque)",
+   "lat": -23.5275,
+   "lng": -46.6785,
+   "start": 1799879400000,
+   "end": 1799886600000,
+   "size": 43000,
+   "source": "Futebol"
+  },
+  {
    "id": "mcmapacultural.secult.ce.gov.br208782027-01-13",
    "name": "Quarta do Circo - Espetáculo \"Estrela Negra\"",
    "venue": "Teatro",
@@ -2006,18 +1934,6 @@
    "source": "Futebol"
   },
   {
-   "id": "uh_evento_rj_rio-de-janeiro_suzy-brasil-em-massagem-tantrica-171921799881200000",
-   "name": "Suzy Brasil em Massagem Tântrica",
-   "venue": "Teatro Claro MAIS RJ",
-   "lat": -22.9663958,
-   "lng": -43.1875042,
-   "start": 1799881200000,
-   "end": 1799890200000,
-   "size": 1500,
-   "source": "Uhuu",
-   "link": "https://uhuu.com/evento/rj/rio-de-janeiro/suzy-brasil-em-massagem-tantrica-17192"
-  },
-  {
    "id": "uh_evento_sp_sao-paulo_uma-celebracao-a-freddie-mercury-com-andre-abreu-170641799881200000",
    "name": "Uma Celebração a Freddie Mercury com André Abreu",
    "venue": "Teatro Claro MAIS SP",
@@ -2028,6 +1944,18 @@
    "size": 1500,
    "source": "Uhuu",
    "link": "https://uhuu.com/evento/sp/sao-paulo/uma-celebracao-a-freddie-mercury-com-andre-abreu-17064"
+  },
+  {
+   "id": "uh_evento_rj_rio-de-janeiro_suzy-brasil-em-massagem-tantrica-171921799881200000",
+   "name": "Suzy Brasil em Massagem Tântrica",
+   "venue": "Teatro Claro MAIS RJ",
+   "lat": -22.9663958,
+   "lng": -43.1875042,
+   "start": 1799881200000,
+   "end": 1799890200000,
+   "size": 1500,
+   "source": "Uhuu",
+   "link": "https://uhuu.com/evento/rj/rio-de-janeiro/suzy-brasil-em-massagem-tantrica-17192"
   },
   {
    "id": "uh_evento_sp_sao-paulo_corrida-das-blogueiras-8-final-ao-vivo-171291799881200000",
@@ -3061,17 +2989,6 @@
    "link": "https://distritoanhembi.com.br/events/ensaios-tecnicos-carnaval-2027-3/"
   },
   {
-   "id": "f401937547",
-   "name": "Portuguesa-RJ x Flamengo",
-   "venue": "Arena da Amazônia - Vivaldo Lima",
-   "lat": -3.0833,
-   "lng": -60.028,
-   "start": 1800219600000,
-   "end": 1800226800000,
-   "size": 40549,
-   "source": "Futebol"
-  },
-  {
    "id": "f401935825",
    "name": "Cruzeiro x Atlético-MG",
    "venue": "Mineirão",
@@ -3080,6 +2997,17 @@
    "start": 1800219600000,
    "end": 1800226800000,
    "size": 61000,
+   "source": "Futebol"
+  },
+  {
+   "id": "f401937547",
+   "name": "Portuguesa-RJ x Flamengo",
+   "venue": "Arena da Amazônia - Vivaldo Lima",
+   "lat": -3.0833,
+   "lng": -60.028,
+   "start": 1800219600000,
+   "end": 1800226800000,
+   "size": 40549,
    "source": "Futebol"
   },
   {
@@ -3285,6 +3213,17 @@
    "link": "https://uhuu.com/evento/rj/rio-de-janeiro/yan-fabinho-e-nego-damoe-17313"
   },
   {
+   "id": "f401937523",
+   "name": "Portuguesa-RJ x Nova Iguaçu",
+   "venue": "Estádio Luso-Brasileiro",
+   "lat": -22.8017,
+   "lng": -43.2082,
+   "start": 1800475200000,
+   "end": 1800482400000,
+   "size": 3718,
+   "source": "Futebol"
+  },
+  {
    "id": "f401940739",
    "name": "Grêmio x Internacional",
    "venue": "Arena do Grêmio",
@@ -3315,17 +3254,6 @@
    "start": 1800475200000,
    "end": 1800482400000,
    "size": 15000,
-   "source": "Futebol"
-  },
-  {
-   "id": "f401937523",
-   "name": "Portuguesa-RJ x Nova Iguaçu",
-   "venue": "Estádio Luso-Brasileiro",
-   "lat": -22.8017,
-   "lng": -43.2082,
-   "start": 1800475200000,
-   "end": 1800482400000,
-   "size": 3718,
    "source": "Futebol"
   },
   {
@@ -3409,22 +3337,22 @@
    "link": "https://mapacultural.secult.ce.gov.br/evento/23281/"
   },
   {
-   "id": "f401936683",
-   "name": "EC Noroeste x Primavera SP",
-   "venue": "Estádio Alfredo de Castilho",
-   "lat": -22.3244,
-   "lng": -49.0978,
+   "id": "f401935820",
+   "name": "Atlético-MG x América Mineiro",
+   "venue": "Arena MRV",
+   "lat": -19.93,
+   "lng": -44.0139,
    "start": 1800486000000,
    "end": 1800493200000,
    "size": 15000,
    "source": "Futebol"
   },
   {
-   "id": "f401935820",
-   "name": "Atlético-MG x América Mineiro",
-   "venue": "Arena MRV",
-   "lat": -19.93,
-   "lng": -44.0139,
+   "id": "f401936683",
+   "name": "EC Noroeste x Primavera SP",
+   "venue": "Estádio Alfredo de Castilho",
+   "lat": -22.3244,
+   "lng": -49.0978,
    "start": 1800486000000,
    "end": 1800493200000,
    "size": 15000,
@@ -3548,18 +3476,6 @@
    "link": "https://uhuu.com/evento/sp/sao-paulo/coppelia-16957"
   },
   {
-   "id": "uh_evento_sp_sao-paulo_bianca-del-rio-it-gets-bitter-world-comedy-tour-165761800576000000",
-   "name": "Bianca Del Rio - It Gets Bitter - World Comedy Tour",
-   "venue": "Teatro Bradesco",
-   "lat": -23.52628,
-   "lng": -46.681084,
-   "start": 1800576000000,
-   "end": 1800585000000,
-   "size": 1500,
-   "source": "Uhuu",
-   "link": "https://uhuu.com/evento/sp/sao-paulo/bianca-del-rio-it-gets-bitter-world-comedy-tour-16576"
-  },
-  {
    "id": "uh_evento_rs_porto-alegre_toc-uma-comedia-obsessiva-compulsiva-171311800576000000",
    "name": "Toc uma Comédia Obsessiva Compulsiva - 21 a 22 de Janeiro",
    "venue": "Teatro do Bourbon Country",
@@ -3570,6 +3486,18 @@
    "size": 1500,
    "source": "Uhuu",
    "link": "https://uhuu.com/evento/rs/porto-alegre/toc-uma-comedia-obsessiva-compulsiva-17131"
+  },
+  {
+   "id": "uh_evento_sp_sao-paulo_bianca-del-rio-it-gets-bitter-world-comedy-tour-165761800576000000",
+   "name": "Bianca Del Rio - It Gets Bitter - World Comedy Tour",
+   "venue": "Teatro Bradesco",
+   "lat": -23.52628,
+   "lng": -46.681084,
+   "start": 1800576000000,
+   "end": 1800585000000,
+   "size": 1500,
+   "source": "Uhuu",
+   "link": "https://uhuu.com/evento/sp/sao-paulo/bianca-del-rio-it-gets-bitter-world-comedy-tour-16576"
   },
   {
    "id": "sp_eventos_forro-sapatao_2027-01-22",
@@ -3728,18 +3656,6 @@
    "link": "https://uhuu.com/evento/sp/sao-paulo/iron-maiden-symphonic-16862"
   },
   {
-   "id": "uh_evento_rj_sao-joao-de-meriti_yan-e-ta-na-mente-172981800666000000",
-   "name": "Yan e Tá na Mente",
-   "venue": "Via Music Hall",
-   "lat": -22.7984202,
-   "lng": -43.3554484,
-   "start": 1800666000000,
-   "end": 1800675000000,
-   "size": 1500,
-   "source": "Uhuu",
-   "link": "https://uhuu.com/evento/rj/sao-joao-de-meriti/yan-e-ta-na-mente-17298"
-  },
-  {
    "id": "uh_evento_rj_rio-de-janeiro_orochi-dj-xande-e-bernini-172971800666000000",
    "name": "Orochi, Dj Xande e Bernini",
    "venue": "Espaço Hall",
@@ -3750,6 +3666,18 @@
    "size": 1500,
    "source": "Uhuu",
    "link": "https://uhuu.com/evento/rj/rio-de-janeiro/orochi-dj-xande-e-bernini-17297"
+  },
+  {
+   "id": "uh_evento_rj_sao-joao-de-meriti_yan-e-ta-na-mente-172981800666000000",
+   "name": "Yan e Tá na Mente",
+   "venue": "Via Music Hall",
+   "lat": -22.7984202,
+   "lng": -43.3554484,
+   "start": 1800666000000,
+   "end": 1800675000000,
+   "size": 1500,
+   "source": "Uhuu",
+   "link": "https://uhuu.com/evento/rj/sao-joao-de-meriti/yan-e-ta-na-mente-17298"
   },
   {
    "id": "sp_eventos_explode-coracao-2_2027-01-23",
@@ -3857,18 +3785,6 @@
    "link": "https://mapacultural.secult.ce.gov.br/evento/23289/"
   },
   {
-   "id": "uh_evento_rj_rio-de-janeiro_trilhas-epicas-de-game-of-thrones-e-senhor-dos-aneis-167921800730800000",
-   "name": "Trilhas Épicas De Game Of Thrones E Senhor Dos Anéis",
-   "venue": "Teatro Bangu Shopping",
-   "lat": -22.8787796,
-   "lng": -43.4658301,
-   "start": 1800730800000,
-   "end": 1800739800000,
-   "size": 1500,
-   "source": "Uhuu",
-   "link": "https://uhuu.com/evento/rj/rio-de-janeiro/trilhas-epicas-de-game-of-thrones-e-senhor-dos-aneis-16792"
-  },
-  {
    "id": "uh_evento_sp_sao-paulo_circo-spacial-spark-165111800730800000",
    "name": "Circo Spacial - SPARK",
    "venue": "Circo Spacial",
@@ -3879,6 +3795,18 @@
    "size": 1500,
    "source": "Uhuu",
    "link": "https://uhuu.com/evento/sp/sao-paulo/circo-spacial-spark-16511"
+  },
+  {
+   "id": "uh_evento_rj_rio-de-janeiro_trilhas-epicas-de-game-of-thrones-e-senhor-dos-aneis-167921800730800000",
+   "name": "Trilhas Épicas De Game Of Thrones E Senhor Dos Anéis",
+   "venue": "Teatro Bangu Shopping",
+   "lat": -22.8787796,
+   "lng": -43.4658301,
+   "start": 1800730800000,
+   "end": 1800739800000,
+   "size": 1500,
+   "source": "Uhuu",
+   "link": "https://uhuu.com/evento/rj/rio-de-janeiro/trilhas-epicas-de-game-of-thrones-e-senhor-dos-aneis-16792"
   },
   {
    "id": "f401937543",
@@ -4139,6 +4067,18 @@
    "link": "https://casanaturamusical.com.br/eventos/confraria-do-pasmado-2/"
   },
   {
+   "id": "jb1800748800000",
+   "name": "Daniel Oliva Trio",
+   "venue": "JazzB",
+   "lat": -23.5448,
+   "lng": -46.6448,
+   "size": 200,
+   "start": 1800748800000,
+   "end": 1800757800000,
+   "source": "JazzB",
+   "link": "https://www.jazzb.com.br/shows"
+  },
+  {
    "id": "uh_evento_rj_rio-de-janeiro_oswaldo-montenegro-em-sua-turne-a-danca-dos-signos-170881800752400000",
    "name": "Oswaldo Montenegro em sua turnê \"A Dança dos Signos''",
    "venue": "Espaço Hall",
@@ -4222,18 +4162,6 @@
    "link": "https://mapacultural.secult.ce.gov.br/evento/23294/"
   },
   {
-   "id": "mcmapacultural.secult.ce.gov.br209032027-01-24",
-   "name": "Brincando e Pintando no Dragão",
-   "venue": "Arena Dragão do Mar",
-   "lat": -3.72281585137137,
-   "lng": -38.520040512085,
-   "start": 1800817200000,
-   "end": 1800828000000,
-   "size": 500,
-   "source": "Mapa Cultural do Ceará",
-   "link": "https://mapacultural.secult.ce.gov.br/evento/23295/"
-  },
-  {
    "id": "mcmapacultural.secult.ce.gov.br208282027-01-24",
    "name": "Vem Vadiar No Museu",
    "venue": "Praça do MIS",
@@ -4244,6 +4172,18 @@
    "size": 500,
    "source": "Mapa Cultural do Ceará",
    "link": "https://mapacultural.secult.ce.gov.br/evento/23202/"
+  },
+  {
+   "id": "mcmapacultural.secult.ce.gov.br209032027-01-24",
+   "name": "Brincando e Pintando no Dragão",
+   "venue": "Arena Dragão do Mar",
+   "lat": -3.72281585137137,
+   "lng": -38.520040512085,
+   "start": 1800817200000,
+   "end": 1800828000000,
+   "size": 500,
+   "source": "Mapa Cultural do Ceará",
+   "link": "https://mapacultural.secult.ce.gov.br/evento/23295/"
   },
   {
    "id": "uh_evento_sp_sao-paulo_circo-spacial-spark-165111800817200000",
@@ -4269,18 +4209,6 @@
    "source": "Futebol"
   },
   {
-   "id": "mcmapacultural.secult.ce.gov.br209052027-01-24",
-   "name": "Performance \"Tramando Memórias\"",
-   "venue": "Arena Dragão do Mar",
-   "lat": -3.72281585137137,
-   "lng": -38.520040512085,
-   "start": 1800820800000,
-   "end": 1800826200000,
-   "size": 500,
-   "source": "Mapa Cultural do Ceará",
-   "link": "https://mapacultural.secult.ce.gov.br/evento/23297/"
-  },
-  {
    "id": "mcmapacultural.secult.ce.gov.br209062027-01-24",
    "name": "Espetáculo \"Mistérios de Fim-Fim\"",
    "venue": "Teatro",
@@ -4291,6 +4219,18 @@
    "size": 500,
    "source": "Mapa Cultural do Ceará",
    "link": "https://mapacultural.secult.ce.gov.br/evento/23298/"
+  },
+  {
+   "id": "mcmapacultural.secult.ce.gov.br209052027-01-24",
+   "name": "Performance \"Tramando Memórias\"",
+   "venue": "Arena Dragão do Mar",
+   "lat": -3.72281585137137,
+   "lng": -38.520040512085,
+   "start": 1800820800000,
+   "end": 1800826200000,
+   "size": 500,
+   "source": "Mapa Cultural do Ceará",
+   "link": "https://mapacultural.secult.ce.gov.br/evento/23297/"
   },
   {
    "id": "uh_evento_sp_sao-paulo_o-neguinho-da-beija-flor-musical-171611800820800000",
@@ -4423,6 +4363,18 @@
    "link": "https://casanaturamusical.com.br/eventos/ritaleena-2/"
   },
   {
+   "id": "srNoite_Latina_em_S_o_Paulo_MAMBO_PINK_SalsaUni_o_Fraterna1800835200000",
+   "name": "Noite Latina em São Paulo MAMBO PINK – Salsa",
+   "venue": "União Fraterna",
+   "lat": -23.5237,
+   "lng": -46.6862,
+   "start": 1800835200000,
+   "end": 1800844200000,
+   "size": 600,
+   "source": "Google Eventos",
+   "link": "https://www.sympla.com.br/evento/noite-latina-em-sao-paulo-mambo-pink/3605652"
+  },
+  {
    "id": "f401937542",
    "name": "Volta Redonda x Americano Campos",
    "venue": "Estádio Municipal General Sylvio Raulino de Oliveira",
@@ -4492,6 +4444,54 @@
    "end": 1801000800000,
    "source": "São Paulo Expo",
    "link": "https://www.saopauloexpo.com.br/pt/evento-spe/feira-abimad-2027/"
+  },
+  {
+   "id": "uh_evento_sp_sao-paulo_palestra-show-em-ritmo-quente-diego-borges-173321801000800000",
+   "name": "Palestra Show em Ritmo Quente - Diego Borges - 19 a 26 de Janeiro",
+   "venue": "Teatro Sabesp Frei Caneca",
+   "lat": -23.5541006,
+   "lng": -46.6526293,
+   "start": 1801000800000,
+   "end": 1801009800000,
+   "size": 1500,
+   "source": "Uhuu",
+   "link": "https://uhuu.com/evento/sp/sao-paulo/palestra-show-em-ritmo-quente-diego-borges-17332"
+  },
+  {
+   "id": "mcmapacultural.secult.ce.gov.br209082027-01-26",
+   "name": "Teatro da Terça - Espetáculo \"JARARACA[S]\"",
+   "venue": "Teatro",
+   "lat": -3.7214824,
+   "lng": -38.5201971,
+   "start": 1801002600000,
+   "end": 1801007400000,
+   "size": 500,
+   "source": "Mapa Cultural do Ceará",
+   "link": "https://mapacultural.secult.ce.gov.br/evento/23300/"
+  },
+  {
+   "id": "uh_evento_rj_rio-de-janeiro_diogo-almeida-volta-as-aulas-2027-rio-de-janeiro-rj-171841801002600000",
+   "name": "Diogo Almeida | Volta às Aulas 2027 | Rio de Janeiro, RJ",
+   "venue": "Teatro Bangu Shopping",
+   "lat": -22.8787796,
+   "lng": -43.4658301,
+   "start": 1801002600000,
+   "end": 1801011600000,
+   "size": 1500,
+   "source": "Uhuu",
+   "link": "https://uhuu.com/evento/rj/rio-de-janeiro/diogo-almeida-volta-as-aulas-2027-rio-de-janeiro-rj-17184"
+  },
+  {
+   "id": "uh_evento_rj_rio-de-janeiro_almoco-de-domingo-172841801004400000",
+   "name": "Almoço de Domingo",
+   "venue": "Teatro Claro MAIS RJ",
+   "lat": -22.9663958,
+   "lng": -43.1875042,
+   "start": 1801004400000,
+   "end": 1801013400000,
+   "size": 1500,
+   "source": "Uhuu",
+   "link": "https://uhuu.com/evento/rj/rio-de-janeiro/almoco-de-domingo-17284"
   }
  ]
 }
