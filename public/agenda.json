@@ -1,121 +1,25 @@
 {
- "at": 1798387769383,
+ "at": 1798419854350,
  "status": {
-  "Google Eventos": "25 eventos",
   "Tokio Marine Hall": "14 eventos",
+  "Espaço Unimed": "falhou (fetch failed); mantidos 2 da última vez",
+  "Suhai Music Hall": "falhou (página mudou); mantidos 0 da última vez",
+  "Terra SP": "falhou (fetch failed); mantidos 4 da última vez",
   "Distrito Anhembi": "falhou (403); mantidos 10 da última vez",
   "JazzB": "8 eventos",
-  "Espaço Unimed": "24 eventos",
   "Mapa Cultural do Ceará": "91 eventos",
-  "Sala São Paulo": "40 eventos",
-  "Nubank Parque": "5 eventos",
-  "Blue Note": "21 eventos",
   "Expo Center Norte": "38 eventos",
-  "Futebol": "83 eventos",
-  "Suhai Music Hall": "11 eventos",
+  "Sala São Paulo": "40 eventos",
+  "Blue Note": "21 eventos",
+  "Nubank Parque": "5 eventos",
   "São Paulo Expo": "4 eventos",
-  "Terra SP": "5 eventos",
-  "Casa Natura Musical": "14 eventos",
   "Audio": "5 eventos",
-  "Uhuu": "442 eventos"
+  "Google Eventos": "38 eventos",
+  "Futebol": "92 eventos",
+  "Casa Natura Musical": "14 eventos",
+  "Uhuu": "443 eventos"
  },
  "events": [
-  {
-   "id": "mcmapacultural.secult.ce.gov.br204412026-12-27",
-   "name": "Rolezinho em Alto Mar - Tardezinha + Forró",
-   "venue": "Catamarã Maria Bonita",
-   "lat": -3.7194913,
-   "lng": -38.5139324,
-   "start": 1798390800000,
-   "end": 1798396200000,
-   "size": 500,
-   "source": "Mapa Cultural do Ceará",
-   "link": "https://mapacultural.secult.ce.gov.br/evento/22739/"
-  },
-  {
-   "id": "mcmapacultural.secult.ce.gov.br204622026-12-27",
-   "name": "Rolezinho em Alto Mar - Tardezinha + Forró",
-   "venue": "Catamarã Maria Bonita",
-   "lat": -3.7194913,
-   "lng": -38.5139324,
-   "start": 1798390800000,
-   "end": 1798396200000,
-   "size": 500,
-   "source": "Mapa Cultural do Ceará",
-   "link": "https://mapacultural.secult.ce.gov.br/evento/22760/"
-  },
-  {
-   "id": "jb1798390800000",
-   "name": "CARLOS CEIRO Y LOS SEIS DEL SUR - HOMENAGEIAM A MÚSICA DE CUBA",
-   "venue": "JazzB",
-   "lat": -23.5448,
-   "lng": -46.6448,
-   "size": 200,
-   "start": 1798390800000,
-   "end": 1798399800000,
-   "source": "JazzB",
-   "link": "https://www.jazzb.com.br/shows"
-  },
-  {
-   "id": "mcmapacultural.secult.ce.gov.br206122026-12-27",
-   "name": "Feira Fuxico no Dragão",
-   "venue": "Arena Dragão do Mar",
-   "lat": -3.72281585137137,
-   "lng": -38.520040512085,
-   "start": 1798398000000,
-   "end": 1798412400000,
-   "size": 500,
-   "source": "Mapa Cultural do Ceará",
-   "link": "https://mapacultural.secult.ce.gov.br/evento/22912/"
-  },
-  {
-   "id": "uh_evento_rj_rio-de-janeiro_fabinho-thiago-soares-e-renan-oliveira-172681798398000000",
-   "name": "Fabinho, Thiago Soares e Renan Oliveira",
-   "venue": "Espaço Hall",
-   "lat": -22.9608957,
-   "lng": -43.3565433,
-   "start": 1798398000000,
-   "end": 1798407000000,
-   "size": 1500,
-   "source": "Uhuu",
-   "link": "https://uhuu.com/evento/rj/rio-de-janeiro/fabinho-thiago-soares-e-renan-oliveira-17268"
-  },
-  {
-   "id": "srSamba_da_Ephigenia_convida_Samba_do_PedrinhoEphigenia1798398000000",
-   "name": "Samba da Ephigenia convida Samba do Pedrinho",
-   "venue": "Ephigenia",
-   "lat": -23.5431681,
-   "lng": -46.634829499999995,
-   "start": 1798398000000,
-   "end": 1798407000000,
-   "size": 600,
-   "source": "Google Eventos",
-   "link": "https://www.sympla.com.br/evento/samba-da-ephigenia-convida-samba-do-pedrinho-entrada-gratuita/3668691"
-  },
-  {
-   "id": "uh_evento_sp_sao-paulo_dino-fonseca-168971798408800000",
-   "name": "Dino Fonseca",
-   "venue": "Teatro Bradesco",
-   "lat": -23.52628,
-   "lng": -46.681084,
-   "start": 1798408800000,
-   "end": 1798417800000,
-   "size": 1500,
-   "source": "Uhuu",
-   "link": "https://uhuu.com/evento/sp/sao-paulo/dino-fonseca-16897"
-  },
-  {
-   "id": "srDomingoVilla_Country1798412400000",
-   "name": "Domingo",
-   "venue": "Villa Country",
-   "lat": -23.5277176,
-   "lng": -46.6704,
-   "start": 1798412400000,
-   "end": 1798421400000,
-   "size": 600,
-   "source": "Google Eventos",
-   "link": "https://www.viagogo.gr/Festival-Tickets/International-Festivals/Domingo-no-Villa-Country-Eisitiria/E-162638046"
-  },
   {
    "id": "srArt_LoungeART_LOUNGE1798423200000",
    "name": "Art Lounge",
@@ -261,8 +165,8 @@
    "link": "https://audiosp.com.br/1475-reveillon-agrada-gregos"
   },
   {
-   "id": "srR_veillon_Eu_Tu_ElesEu_tu_eles1798761600000",
-   "name": "Réveillon Eu Tu Eles",
+   "id": "srR_veillon_Eu_Tu_Eles_2027_-_Eu_Tu_Eles_Bar_PaulistaEu_tu_eles1798761600000",
+   "name": "Réveillon Eu Tu Eles 2027 - Eu Tu Eles Bar Paulista",
    "venue": "Eu, tu, eles",
    "lat": -23.566665999999998,
    "lng": -46.6517248,
@@ -271,18 +175,6 @@
    "size": 600,
    "source": "Google Eventos",
    "link": "https://www.sympla.com.br/evento/reveillon-eu-tu-eles-2027-eu-tu-eles-bar-paulista/3601599"
-  },
-  {
-   "id": "srR_veillon_Pantai_IIICrema_Club1798765200000",
-   "name": "Réveillon Pantai III",
-   "venue": "Crema Club",
-   "lat": -23.564350899999997,
-   "lng": -46.6941634,
-   "start": 1798765200000,
-   "end": 1798786800000,
-   "size": 600,
-   "source": "Google Eventos",
-   "link": "https://www.instagram.com/reel/Dgs2z3CovRp/"
   },
   {
    "id": "mcmapacultural.secult.ce.gov.br208532027-01-02",
@@ -531,6 +423,17 @@
    "source": "Futebol"
   },
   {
+   "id": "f401935845",
+   "name": "Betim FC x Uberlândia",
+   "venue": "Arena Urbsan",
+   "lat": -19.9486,
+   "lng": -44.2367,
+   "start": 1799274600000,
+   "end": 1799281800000,
+   "size": 15000,
+   "source": "Futebol"
+  },
+  {
    "id": "f401941899",
    "name": "Castanhal U20 x SÃO JOSÉ AP",
    "venue": "Estádio Modelão",
@@ -602,17 +505,6 @@
    "venue": "Estádio Salvador Venâncio da Costa",
    "lat": -20.3163,
    "lng": -40.3083,
-   "start": 1799274600000,
-   "end": 1799281800000,
-   "size": 15000,
-   "source": "Futebol"
-  },
-  {
-   "id": "f401935845",
-   "name": "Betim FC x Uberlândia",
-   "venue": "Arena Urbsan",
-   "lat": -19.9486,
-   "lng": -44.2367,
    "start": 1799274600000,
    "end": 1799281800000,
    "size": 15000,
@@ -978,18 +870,6 @@
    "link": "https://bluenotesp.com/shows/elvis-is-alive/"
   },
   {
-   "id": "srCandlelight_Babies_Sons_cl_ssicos_para_mentes_curiosasGrand_Mercure_S_o_Paulo_Ibirapuera1799501400000",
-   "name": "Candlelight Babies: Sons clássicos para mentes curiosas",
-   "venue": "Grand Mercure São Paulo Ibirapuera",
-   "lat": -23.592680599999998,
-   "lng": -46.6492917,
-   "start": 1799501400000,
-   "end": 1799510400000,
-   "size": 600,
-   "source": "Google Eventos",
-   "link": "https://feverup.com/m/712109?utm_source=google&utm_medium=live_events-&utm_campaign=712109_gru&channel_id=FVR_MKT&session_id=610359612&date=2027-01-09&bf=itemised"
-  },
-  {
    "id": "srCandlelight_Babies_Sons_cl_ssicosGrand_Mercure_S_o_Paulo_Ibirapuera1799507700000",
    "name": "Candlelight Babies: Sons clássicos",
    "venue": "Grand Mercure São Paulo Ibirapuera",
@@ -1071,6 +951,17 @@
    "source": "Futebol"
   },
   {
+   "id": "f401936678",
+   "name": "Ferroviária x Portuguesa",
+   "venue": "Estádio Municipal Olivério Bazzani Filho",
+   "lat": -21.7744,
+   "lng": -48.1699,
+   "start": 1799524800000,
+   "end": 1799532000000,
+   "size": 15000,
+   "source": "Futebol"
+  },
+  {
    "id": "f401940781",
    "name": "Grêmio x Ypiranga",
    "venue": "Arena do Grêmio",
@@ -1104,15 +995,16 @@
    "source": "Futebol"
   },
   {
-   "id": "f401936678",
-   "name": "Ferroviária x Portuguesa",
-   "venue": "Estádio Municipal Olivério Bazzani Filho",
-   "lat": -21.7744,
-   "lng": -48.1699,
+   "id": "mcmapacultural.secult.ce.gov.br208302027-01-09",
+   "name": "(Convocatória) - Coco Cabral Praiano",
+   "venue": "Pátio",
+   "lat": -3.7269001,
+   "lng": -38.5296251,
    "start": 1799524800000,
-   "end": 1799532000000,
-   "size": 15000,
-   "source": "Futebol"
+   "end": 1799527200000,
+   "size": 500,
+   "source": "Mapa Cultural do Ceará",
+   "link": "https://mapacultural.secult.ce.gov.br/evento/23204/"
   },
   {
    "id": "mcmapacultural.secult.ce.gov.br208672027-01-09",
@@ -1125,18 +1017,6 @@
    "size": 500,
    "source": "Mapa Cultural do Ceará",
    "link": "https://mapacultural.secult.ce.gov.br/evento/23259/"
-  },
-  {
-   "id": "mcmapacultural.secult.ce.gov.br208302027-01-09",
-   "name": "(Convocatória) - Coco Cabral Praiano",
-   "venue": "Pátio",
-   "lat": -3.7269001,
-   "lng": -38.5296251,
-   "start": 1799524800000,
-   "end": 1799527200000,
-   "size": 500,
-   "source": "Mapa Cultural do Ceará",
-   "link": "https://mapacultural.secult.ce.gov.br/evento/23204/"
   },
   {
    "id": "uh_evento_sp_sao-paulo_o-neguinho-da-beija-flor-musical-171611799526600000",
@@ -1549,6 +1429,18 @@
    "size": 1500,
    "source": "Uhuu",
    "link": "https://uhuu.com/evento/pe/recife/bluey-ao-vivo-diversao-em-familia-17103"
+  },
+  {
+   "id": "srCandlelight_The_Best_of_MPBUnibes_Cultural1799614800000",
+   "name": "Candlelight: The Best of MPB",
+   "venue": "Unibes Cultural",
+   "lat": -23.551127299999997,
+   "lng": -46.6783153,
+   "start": 1799614800000,
+   "end": 1799623800000,
+   "size": 600,
+   "source": "Google Eventos",
+   "link": "https://feverup.com/m/593834?utm_source=google&utm_medium=live_events-&utm_campaign=593834_gru&channel_id=FVR_MKT&session_id=627204536&date=2027-01-10&bf=itemised"
   },
   {
    "id": "uh_evento_rj_rio-de-janeiro_baixa-sociedade-a-comedia-de-juca-de-oliveira-172351799618400000",
@@ -2551,17 +2443,6 @@
    "link": "https://uhuu.com/evento/sp/sao-paulo/reder-circus-abracadabra-com-dede-santana-diego-hypolito-17294"
   },
   {
-   "id": "f401936697",
-   "name": "Capivariano x São Bernardo",
-   "venue": "Arena Capivari",
-   "lat": -22.9939,
-   "lng": -47.5144,
-   "start": 1800135000000,
-   "end": 1800142200000,
-   "size": 15000,
-   "source": "Futebol"
-  },
-  {
    "id": "f401937529",
    "name": "Americano Campos x Sampaio Correa RJ",
    "venue": "Estádio Cláudio Moacyr de Azevedo",
@@ -2578,6 +2459,17 @@
    "venue": "Estádio Aniceto Moscoso",
    "lat": -22.8697,
    "lng": -43.3372,
+   "start": 1800135000000,
+   "end": 1800142200000,
+   "size": 15000,
+   "source": "Futebol"
+  },
+  {
+   "id": "f401936697",
+   "name": "Capivariano x São Bernardo",
+   "venue": "Arena Capivari",
+   "lat": -22.9939,
+   "lng": -47.5144,
    "start": 1800135000000,
    "end": 1800142200000,
    "size": 15000,
@@ -2942,17 +2834,6 @@
    "link": "https://distritoanhembi.com.br/events/ensaios-tecnicos-carnaval-2027-3/"
   },
   {
-   "id": "f401935825",
-   "name": "Cruzeiro x Atlético-MG",
-   "venue": "Mineirão",
-   "lat": -19.866,
-   "lng": -43.9711,
-   "start": 1800219600000,
-   "end": 1800226800000,
-   "size": 61000,
-   "source": "Futebol"
-  },
-  {
    "id": "f401937547",
    "name": "Portuguesa-RJ x Flamengo",
    "venue": "Arena da Amazônia - Vivaldo Lima",
@@ -2961,6 +2842,17 @@
    "start": 1800219600000,
    "end": 1800226800000,
    "size": 40549,
+   "source": "Futebol"
+  },
+  {
+   "id": "f401935825",
+   "name": "Cruzeiro x Atlético-MG",
+   "venue": "Mineirão",
+   "lat": -19.866,
+   "lng": -43.9711,
+   "start": 1800219600000,
+   "end": 1800226800000,
+   "size": 61000,
    "source": "Futebol"
   },
   {
@@ -3178,6 +3070,17 @@
    "link": "https://uhuu.com/evento/rj/rio-de-janeiro/yan-fabinho-e-nego-damoe-17313"
   },
   {
+   "id": "f401937523",
+   "name": "Portuguesa-RJ x Nova Iguaçu",
+   "venue": "Estádio Luso-Brasileiro",
+   "lat": -22.8017,
+   "lng": -43.2082,
+   "start": 1800475200000,
+   "end": 1800482400000,
+   "size": 3718,
+   "source": "Futebol"
+  },
+  {
    "id": "f401940739",
    "name": "Grêmio x Internacional",
    "venue": "Arena do Grêmio",
@@ -3208,17 +3111,6 @@
    "start": 1800475200000,
    "end": 1800482400000,
    "size": 15000,
-   "source": "Futebol"
-  },
-  {
-   "id": "f401937523",
-   "name": "Portuguesa-RJ x Nova Iguaçu",
-   "venue": "Estádio Luso-Brasileiro",
-   "lat": -22.8017,
-   "lng": -43.2082,
-   "start": 1800475200000,
-   "end": 1800482400000,
-   "size": 3718,
    "source": "Futebol"
   },
   {
@@ -3302,22 +3194,22 @@
    "link": "https://mapacultural.secult.ce.gov.br/evento/23281/"
   },
   {
-   "id": "f401935820",
-   "name": "Atlético-MG x América Mineiro",
-   "venue": "Arena MRV",
-   "lat": -19.93,
-   "lng": -44.0139,
+   "id": "f401936683",
+   "name": "EC Noroeste x Primavera SP",
+   "venue": "Estádio Alfredo de Castilho",
+   "lat": -22.3244,
+   "lng": -49.0978,
    "start": 1800486000000,
    "end": 1800493200000,
    "size": 15000,
    "source": "Futebol"
   },
   {
-   "id": "f401936683",
-   "name": "EC Noroeste x Primavera SP",
-   "venue": "Estádio Alfredo de Castilho",
-   "lat": -22.3244,
-   "lng": -49.0978,
+   "id": "f401935820",
+   "name": "Atlético-MG x América Mineiro",
+   "venue": "Arena MRV",
+   "lat": -19.93,
+   "lng": -44.0139,
    "start": 1800486000000,
    "end": 1800493200000,
    "size": 15000,
@@ -3681,6 +3573,18 @@
    "link": "https://mapacultural.secult.ce.gov.br/evento/23288/"
   },
   {
+   "id": "mcmapacultural.secult.ce.gov.br209852027-01-23",
+   "name": "Oficina Fotografia do Sonho",
+   "venue": "Auditório do MIS (Casarão)",
+   "lat": -3.727434,
+   "lng": -38.5046083,
+   "start": 1800727200000,
+   "end": 1800738000000,
+   "size": 500,
+   "source": "Mapa Cultural do Ceará",
+   "link": "https://mapacultural.secult.ce.gov.br/evento/23375/"
+  },
+  {
    "id": "mcmapacultural.secult.ce.gov.br209862027-01-23",
    "name": "Oficina: Flâmulas Navegantes",
    "venue": "Sala Multiuso (andar -1 do Anexo)",
@@ -3703,18 +3607,6 @@
    "size": 500,
    "source": "Mapa Cultural do Ceará",
    "link": "https://mapacultural.secult.ce.gov.br/evento/23287/"
-  },
-  {
-   "id": "mcmapacultural.secult.ce.gov.br209852027-01-23",
-   "name": "Oficina Fotografia do Sonho",
-   "venue": "Auditório do MIS (Casarão)",
-   "lat": -3.727434,
-   "lng": -38.5046083,
-   "start": 1800727200000,
-   "end": 1800738000000,
-   "size": 500,
-   "source": "Mapa Cultural do Ceará",
-   "link": "https://mapacultural.secult.ce.gov.br/evento/23375/"
   },
   {
    "id": "uh_evento_sp_sao-paulo_grupo-triii-show-dia-de-festa-168431800729000000",
@@ -4104,6 +3996,18 @@
    "link": "https://uhuu.com/evento/sp/sao-paulo/circo-spacial-spark-16511"
   },
   {
+   "id": "jb1800810000000",
+   "name": "MÚSICA BRAISILEIRA PASSARIM - JOBIM100",
+   "venue": "JazzB",
+   "lat": -23.5448,
+   "lng": -46.6448,
+   "size": 200,
+   "start": 1800810000000,
+   "end": 1800819000000,
+   "source": "JazzB",
+   "link": "https://www.jazzb.com.br/shows"
+  },
+  {
    "id": "uh_evento_rj_rio-de-janeiro_bento-e-toto-especial-de-carnaval-172141800813600000",
    "name": "Bento e Totó Especial de Carnaval",
    "venue": "Teatro Bangu Shopping",
@@ -4139,18 +4043,6 @@
    "source": "Futebol"
   },
   {
-   "id": "mcmapacultural.secult.ce.gov.br209022027-01-24",
-   "name": "Feira Fuxico no Dragão",
-   "venue": "Arena Dragão do Mar",
-   "lat": -3.72281585137137,
-   "lng": -38.520040512085,
-   "start": 1800817200000,
-   "end": 1800831600000,
-   "size": 500,
-   "source": "Mapa Cultural do Ceará",
-   "link": "https://mapacultural.secult.ce.gov.br/evento/23294/"
-  },
-  {
    "id": "mcmapacultural.secult.ce.gov.br208282027-01-24",
    "name": "Vem Vadiar No Museu",
    "venue": "Praça do MIS",
@@ -4161,6 +4053,18 @@
    "size": 500,
    "source": "Mapa Cultural do Ceará",
    "link": "https://mapacultural.secult.ce.gov.br/evento/23202/"
+  },
+  {
+   "id": "mcmapacultural.secult.ce.gov.br209022027-01-24",
+   "name": "Feira Fuxico no Dragão",
+   "venue": "Arena Dragão do Mar",
+   "lat": -3.72281585137137,
+   "lng": -38.520040512085,
+   "start": 1800817200000,
+   "end": 1800831600000,
+   "size": 500,
+   "source": "Mapa Cultural do Ceará",
+   "link": "https://mapacultural.secult.ce.gov.br/evento/23294/"
   },
   {
    "id": "mcmapacultural.secult.ce.gov.br209032027-01-24",
@@ -4198,18 +4102,6 @@
    "source": "Futebol"
   },
   {
-   "id": "mcmapacultural.secult.ce.gov.br209062027-01-24",
-   "name": "Espetáculo \"Mistérios de Fim-Fim\"",
-   "venue": "Teatro",
-   "lat": -3.7214824,
-   "lng": -38.5201971,
-   "start": 1800820800000,
-   "end": 1800822900000,
-   "size": 500,
-   "source": "Mapa Cultural do Ceará",
-   "link": "https://mapacultural.secult.ce.gov.br/evento/23298/"
-  },
-  {
    "id": "mcmapacultural.secult.ce.gov.br209052027-01-24",
    "name": "Performance \"Tramando Memórias\"",
    "venue": "Arena Dragão do Mar",
@@ -4220,6 +4112,18 @@
    "size": 500,
    "source": "Mapa Cultural do Ceará",
    "link": "https://mapacultural.secult.ce.gov.br/evento/23297/"
+  },
+  {
+   "id": "mcmapacultural.secult.ce.gov.br209062027-01-24",
+   "name": "Espetáculo \"Mistérios de Fim-Fim\"",
+   "venue": "Teatro",
+   "lat": -3.7214824,
+   "lng": -38.5201971,
+   "start": 1800820800000,
+   "end": 1800822900000,
+   "size": 500,
+   "source": "Mapa Cultural do Ceará",
+   "link": "https://mapacultural.secult.ce.gov.br/evento/23298/"
   },
   {
    "id": "uh_evento_sp_sao-paulo_o-neguinho-da-beija-flor-musical-171611800820800000",
@@ -4483,6 +4387,18 @@
    "link": "https://uhuu.com/evento/rj/rio-de-janeiro/almoco-de-domingo-17284"
   },
   {
+   "id": "mcmapacultural.secult.ce.gov.br209872027-01-27",
+   "name": "Mostra Transmutações",
+   "venue": "Sala imersiva (andar -2 do Anexo)",
+   "lat": -3.727434,
+   "lng": -38.5046083,
+   "start": 1801054800000,
+   "end": 1801090800000,
+   "size": 500,
+   "source": "Mapa Cultural do Ceará",
+   "link": "https://mapacultural.secult.ce.gov.br/evento/23377/"
+  },
+  {
    "id": "fe_pt_evento-spe_feira-abimad-2027_2027-01-27",
    "name": "ABIMAD’43",
    "venue": "São Paulo Expo",
@@ -4506,6 +4422,165 @@
    "source": "Expo Center Norte",
    "link": "https://www.expocenternorte.com.br/eventos/44o-ciosp-congresso-internacional-de-odontologia-de-sao-paulo",
    "approx": true
+  },
+  {
+   "id": "mcmapacultural.secult.ce.gov.br209902027-01-27",
+   "name": "Férias no MIS - Oficina | Caixa das Ilusões: hologramas feitos com papelão",
+   "venue": "Sala Multiuso (andar -1 do Anexo)",
+   "lat": -3.727434,
+   "lng": -38.5046083,
+   "start": 1801072800000,
+   "end": 1801080000000,
+   "size": 500,
+   "source": "Mapa Cultural do Ceará",
+   "link": "https://mapacultural.secult.ce.gov.br/evento/23378/"
+  },
+  {
+   "id": "f401946977",
+   "name": "Athletico-PR x Santos",
+   "venue": "Ligga Arena",
+   "lat": -25.4483,
+   "lng": -49.2769,
+   "start": 1801080000000,
+   "end": 1801087200000,
+   "size": 42000,
+   "source": "Futebol"
+  },
+  {
+   "id": "f401946979",
+   "name": "Atlético-MG x Juventude",
+   "venue": "Arena MRV",
+   "lat": -19.93,
+   "lng": -44.0139,
+   "start": 1801080000000,
+   "end": 1801087200000,
+   "size": 15000,
+   "source": "Futebol"
+  },
+  {
+   "id": "f401946984",
+   "name": "Fluminense x Mirassol",
+   "venue": "Estádio Jornalista Mário Filho",
+   "lat": -22.9122,
+   "lng": -43.2302,
+   "start": 1801080000000,
+   "end": 1801087200000,
+   "size": 78838,
+   "source": "Futebol"
+  },
+  {
+   "id": "f401946978",
+   "name": "Grêmio x Red Bull Bragantino",
+   "venue": "Arena do Grêmio",
+   "lat": -29.974,
+   "lng": -51.195,
+   "start": 1801080000000,
+   "end": 1801087200000,
+   "size": 15000,
+   "source": "Futebol"
+  },
+  {
+   "id": "f401946980",
+   "name": "Novorizontino x Coritiba",
+   "venue": "Estádio Doutor Jorge Ismael de Biasi",
+   "lat": -21.4668,
+   "lng": -49.232,
+   "start": 1801080000000,
+   "end": 1801087200000,
+   "size": 15000,
+   "source": "Futebol"
+  },
+  {
+   "id": "f401946982",
+   "name": "Palmeiras x Fortaleza",
+   "venue": "Nubank Parque (Allianz Parque)",
+   "lat": -23.5275,
+   "lng": -46.6785,
+   "start": 1801080000000,
+   "end": 1801087200000,
+   "size": 43000,
+   "source": "Futebol"
+  },
+  {
+   "id": "f401946983",
+   "name": "Vasco da Gama x Corinthians",
+   "venue": "Estádio Vasco da Gama",
+   "lat": -22.8908,
+   "lng": -43.2283,
+   "start": 1801080000000,
+   "end": 1801087200000,
+   "size": 15000,
+   "source": "Futebol"
+  },
+  {
+   "id": "f401946975",
+   "name": "Vila Nova x Flamengo",
+   "venue": "Estádio Onésio Brasileiro Alvarenga",
+   "lat": -16.6737,
+   "lng": -49.2376,
+   "start": 1801080000000,
+   "end": 1801087200000,
+   "size": 15000,
+   "source": "Futebol"
+  },
+  {
+   "id": "f401946976",
+   "name": "Vitória x Cruzeiro",
+   "venue": "Estádio Manoel Barradas",
+   "lat": -12.9192,
+   "lng": -38.4271,
+   "start": 1801080000000,
+   "end": 1801087200000,
+   "size": 30618,
+   "source": "Futebol"
+  },
+  {
+   "id": "mcmapacultural.secult.ce.gov.br209092027-01-27",
+   "name": "Quarta do Circo - Espetáculo \"Estrela Negra\"",
+   "venue": "Teatro",
+   "lat": -3.7214824,
+   "lng": -38.5201971,
+   "start": 1801089000000,
+   "end": 1801091100000,
+   "size": 500,
+   "source": "Mapa Cultural do Ceará",
+   "link": "https://mapacultural.secult.ce.gov.br/evento/23301/"
+  },
+  {
+   "id": "uh_evento_rj_rio-de-janeiro_carol-delgado-172461801090800000",
+   "name": "Carol Delgado",
+   "venue": "Teatro Claro MAIS RJ",
+   "lat": -22.9663958,
+   "lng": -43.1875042,
+   "start": 1801090800000,
+   "end": 1801099800000,
+   "size": 1500,
+   "source": "Uhuu",
+   "link": "https://uhuu.com/evento/rj/rio-de-janeiro/carol-delgado-17246"
+  },
+  {
+   "id": "uh_evento_sp_sao-paulo_uma-celebracao-a-belchior-171501801090800000",
+   "name": "Uma Celebração A Belchior",
+   "venue": "Teatro Claro MAIS SP",
+   "lat": -23.5955638,
+   "lng": -46.6868701,
+   "start": 1801090800000,
+   "end": 1801099800000,
+   "size": 1500,
+   "source": "Uhuu",
+   "link": "https://uhuu.com/evento/sp/sao-paulo/uma-celebracao-a-belchior-17150"
+  },
+  {
+   "id": "uh_evento_sp_sao-paulo_geoff-tate-turne-2027-163871801094400000",
+   "name": "Geoff Tate Turnê 2027",
+   "venue": "Teatro Bradesco",
+   "lat": -23.52628,
+   "lng": -46.681084,
+   "start": 1801094400000,
+   "end": 1801103400000,
+   "size": 1500,
+   "source": "Uhuu",
+   "link": "https://uhuu.com/evento/sp/sao-paulo/geoff-tate-turne-2027-16387"
   }
  ]
 }
