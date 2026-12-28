@@ -1,37 +1,25 @@
 {
- "at": 1798419854350,
+ "at": 1798488001018,
  "status": {
+  "Google Eventos": "18 eventos",
   "Tokio Marine Hall": "14 eventos",
-  "Espaço Unimed": "falhou (fetch failed); mantidos 2 da última vez",
-  "Suhai Music Hall": "falhou (página mudou); mantidos 0 da última vez",
-  "Terra SP": "falhou (fetch failed); mantidos 4 da última vez",
   "Distrito Anhembi": "falhou (403); mantidos 10 da última vez",
   "JazzB": "8 eventos",
-  "Mapa Cultural do Ceará": "91 eventos",
-  "Expo Center Norte": "38 eventos",
-  "Sala São Paulo": "40 eventos",
   "Blue Note": "21 eventos",
+  "Espaço Unimed": "24 eventos",
+  "Mapa Cultural do Ceará": "91 eventos",
+  "Sala São Paulo": "40 eventos",
   "Nubank Parque": "5 eventos",
+  "Expo Center Norte": "38 eventos",
   "São Paulo Expo": "4 eventos",
-  "Audio": "5 eventos",
-  "Google Eventos": "38 eventos",
   "Futebol": "92 eventos",
+  "Terra SP": "4 eventos",
+  "Audio": "5 eventos",
+  "Suhai Music Hall": "11 eventos",
   "Casa Natura Musical": "14 eventos",
   "Uhuu": "443 eventos"
  },
  "events": [
-  {
-   "id": "srArt_LoungeART_LOUNGE1798423200000",
-   "name": "Art Lounge",
-   "venue": "ART LOUNGE",
-   "lat": -23.5579522,
-   "lng": -46.681332999999995,
-   "start": 1798423200000,
-   "end": 1798444800000,
-   "size": 600,
-   "source": "Google Eventos",
-   "link": "https://www.sympla.com.br/evento/27-12-art-club/3660303"
-  },
   {
    "id": "mcmapacultural.secult.ce.gov.br109342026-12-28",
    "name": "Encontro dos músicos de Fortaleza",
@@ -423,17 +411,6 @@
    "source": "Futebol"
   },
   {
-   "id": "f401935845",
-   "name": "Betim FC x Uberlândia",
-   "venue": "Arena Urbsan",
-   "lat": -19.9486,
-   "lng": -44.2367,
-   "start": 1799274600000,
-   "end": 1799281800000,
-   "size": 15000,
-   "source": "Futebol"
-  },
-  {
    "id": "f401941899",
    "name": "Castanhal U20 x SÃO JOSÉ AP",
    "venue": "Estádio Modelão",
@@ -505,6 +482,17 @@
    "venue": "Estádio Salvador Venâncio da Costa",
    "lat": -20.3163,
    "lng": -40.3083,
+   "start": 1799274600000,
+   "end": 1799281800000,
+   "size": 15000,
+   "source": "Futebol"
+  },
+  {
+   "id": "f401935845",
+   "name": "Betim FC x Uberlândia",
+   "venue": "Arena Urbsan",
+   "lat": -19.9486,
+   "lng": -44.2367,
    "start": 1799274600000,
    "end": 1799281800000,
    "size": 15000,
@@ -951,17 +939,6 @@
    "source": "Futebol"
   },
   {
-   "id": "f401936678",
-   "name": "Ferroviária x Portuguesa",
-   "venue": "Estádio Municipal Olivério Bazzani Filho",
-   "lat": -21.7744,
-   "lng": -48.1699,
-   "start": 1799524800000,
-   "end": 1799532000000,
-   "size": 15000,
-   "source": "Futebol"
-  },
-  {
    "id": "f401940781",
    "name": "Grêmio x Ypiranga",
    "venue": "Arena do Grêmio",
@@ -989,6 +966,17 @@
    "venue": "Vermelhão da Serra",
    "lat": -28.2825,
    "lng": -52.3764,
+   "start": 1799524800000,
+   "end": 1799532000000,
+   "size": 15000,
+   "source": "Futebol"
+  },
+  {
+   "id": "f401936678",
+   "name": "Ferroviária x Portuguesa",
+   "venue": "Estádio Municipal Olivério Bazzani Filho",
+   "lat": -21.7744,
+   "lng": -48.1699,
    "start": 1799524800000,
    "end": 1799532000000,
    "size": 15000,
@@ -1779,18 +1767,6 @@
    "source": "Futebol"
   },
   {
-   "id": "uh_evento_sp_sao-paulo_uma-celebracao-a-freddie-mercury-com-andre-abreu-170641799881200000",
-   "name": "Uma Celebração a Freddie Mercury com André Abreu",
-   "venue": "Teatro Claro MAIS SP",
-   "lat": -23.5955638,
-   "lng": -46.6868701,
-   "start": 1799881200000,
-   "end": 1799890200000,
-   "size": 1500,
-   "source": "Uhuu",
-   "link": "https://uhuu.com/evento/sp/sao-paulo/uma-celebracao-a-freddie-mercury-com-andre-abreu-17064"
-  },
-  {
    "id": "uh_evento_rj_rio-de-janeiro_suzy-brasil-em-massagem-tantrica-171921799881200000",
    "name": "Suzy Brasil em Massagem Tântrica",
    "venue": "Teatro Claro MAIS RJ",
@@ -1801,6 +1777,18 @@
    "size": 1500,
    "source": "Uhuu",
    "link": "https://uhuu.com/evento/rj/rio-de-janeiro/suzy-brasil-em-massagem-tantrica-17192"
+  },
+  {
+   "id": "uh_evento_sp_sao-paulo_uma-celebracao-a-freddie-mercury-com-andre-abreu-170641799881200000",
+   "name": "Uma Celebração a Freddie Mercury com André Abreu",
+   "venue": "Teatro Claro MAIS SP",
+   "lat": -23.5955638,
+   "lng": -46.6868701,
+   "start": 1799881200000,
+   "end": 1799890200000,
+   "size": 1500,
+   "source": "Uhuu",
+   "link": "https://uhuu.com/evento/sp/sao-paulo/uma-celebracao-a-freddie-mercury-com-andre-abreu-17064"
   },
   {
    "id": "uh_evento_sp_sao-paulo_corrida-das-blogueiras-8-final-ao-vivo-171291799881200000",
@@ -2305,6 +2293,17 @@
    "source": "Futebol"
   },
   {
+   "id": "f401936676",
+   "name": "Novorizontino x Red Bull Bragantino",
+   "venue": "Estádio Doutor Jorge Ismael de Biasi",
+   "lat": -21.4668,
+   "lng": -49.232,
+   "start": 1800129600000,
+   "end": 1800136800000,
+   "size": 15000,
+   "source": "Futebol"
+  },
+  {
    "id": "f401940504",
    "name": "Brasil de Pelotas x São José-RS",
    "venue": "Estádio Bento Freitas",
@@ -2343,17 +2342,6 @@
    "venue": "Estádio 19 de Outubro",
    "lat": -28.393,
    "lng": -53.9189,
-   "start": 1800129600000,
-   "end": 1800136800000,
-   "size": 15000,
-   "source": "Futebol"
-  },
-  {
-   "id": "f401936676",
-   "name": "Novorizontino x Red Bull Bragantino",
-   "venue": "Estádio Doutor Jorge Ismael de Biasi",
-   "lat": -21.4668,
-   "lng": -49.232,
    "start": 1800129600000,
    "end": 1800136800000,
    "size": 15000,
@@ -2443,6 +2431,17 @@
    "link": "https://uhuu.com/evento/sp/sao-paulo/reder-circus-abracadabra-com-dede-santana-diego-hypolito-17294"
   },
   {
+   "id": "f401936697",
+   "name": "Capivariano x São Bernardo",
+   "venue": "Arena Capivari",
+   "lat": -22.9939,
+   "lng": -47.5144,
+   "start": 1800135000000,
+   "end": 1800142200000,
+   "size": 15000,
+   "source": "Futebol"
+  },
+  {
    "id": "f401937529",
    "name": "Americano Campos x Sampaio Correa RJ",
    "venue": "Estádio Cláudio Moacyr de Azevedo",
@@ -2459,17 +2458,6 @@
    "venue": "Estádio Aniceto Moscoso",
    "lat": -22.8697,
    "lng": -43.3372,
-   "start": 1800135000000,
-   "end": 1800142200000,
-   "size": 15000,
-   "source": "Futebol"
-  },
-  {
-   "id": "f401936697",
-   "name": "Capivariano x São Bernardo",
-   "venue": "Arena Capivari",
-   "lat": -22.9939,
-   "lng": -47.5144,
    "start": 1800135000000,
    "end": 1800142200000,
    "size": 15000,
@@ -2834,17 +2822,6 @@
    "link": "https://distritoanhembi.com.br/events/ensaios-tecnicos-carnaval-2027-3/"
   },
   {
-   "id": "f401937547",
-   "name": "Portuguesa-RJ x Flamengo",
-   "venue": "Arena da Amazônia - Vivaldo Lima",
-   "lat": -3.0833,
-   "lng": -60.028,
-   "start": 1800219600000,
-   "end": 1800226800000,
-   "size": 40549,
-   "source": "Futebol"
-  },
-  {
    "id": "f401935825",
    "name": "Cruzeiro x Atlético-MG",
    "venue": "Mineirão",
@@ -2853,6 +2830,17 @@
    "start": 1800219600000,
    "end": 1800226800000,
    "size": 61000,
+   "source": "Futebol"
+  },
+  {
+   "id": "f401937547",
+   "name": "Portuguesa-RJ x Flamengo",
+   "venue": "Arena da Amazônia - Vivaldo Lima",
+   "lat": -3.0833,
+   "lng": -60.028,
+   "start": 1800219600000,
+   "end": 1800226800000,
+   "size": 40549,
    "source": "Futebol"
   },
   {
@@ -3070,17 +3058,6 @@
    "link": "https://uhuu.com/evento/rj/rio-de-janeiro/yan-fabinho-e-nego-damoe-17313"
   },
   {
-   "id": "f401937523",
-   "name": "Portuguesa-RJ x Nova Iguaçu",
-   "venue": "Estádio Luso-Brasileiro",
-   "lat": -22.8017,
-   "lng": -43.2082,
-   "start": 1800475200000,
-   "end": 1800482400000,
-   "size": 3718,
-   "source": "Futebol"
-  },
-  {
    "id": "f401940739",
    "name": "Grêmio x Internacional",
    "venue": "Arena do Grêmio",
@@ -3111,6 +3088,17 @@
    "start": 1800475200000,
    "end": 1800482400000,
    "size": 15000,
+   "source": "Futebol"
+  },
+  {
+   "id": "f401937523",
+   "name": "Portuguesa-RJ x Nova Iguaçu",
+   "venue": "Estádio Luso-Brasileiro",
+   "lat": -22.8017,
+   "lng": -43.2082,
+   "start": 1800475200000,
+   "end": 1800482400000,
+   "size": 3718,
    "source": "Futebol"
   },
   {
@@ -3194,22 +3182,22 @@
    "link": "https://mapacultural.secult.ce.gov.br/evento/23281/"
   },
   {
-   "id": "f401936683",
-   "name": "EC Noroeste x Primavera SP",
-   "venue": "Estádio Alfredo de Castilho",
-   "lat": -22.3244,
-   "lng": -49.0978,
+   "id": "f401935820",
+   "name": "Atlético-MG x América Mineiro",
+   "venue": "Arena MRV",
+   "lat": -19.93,
+   "lng": -44.0139,
    "start": 1800486000000,
    "end": 1800493200000,
    "size": 15000,
    "source": "Futebol"
   },
   {
-   "id": "f401935820",
-   "name": "Atlético-MG x América Mineiro",
-   "venue": "Arena MRV",
-   "lat": -19.93,
-   "lng": -44.0139,
+   "id": "f401936683",
+   "name": "EC Noroeste x Primavera SP",
+   "venue": "Estádio Alfredo de Castilho",
+   "lat": -22.3244,
+   "lng": -49.0978,
    "start": 1800486000000,
    "end": 1800493200000,
    "size": 15000,
@@ -3666,18 +3654,6 @@
    "link": "https://mapacultural.secult.ce.gov.br/evento/23289/"
   },
   {
-   "id": "uh_evento_rj_rio-de-janeiro_trilhas-epicas-de-game-of-thrones-e-senhor-dos-aneis-167921800730800000",
-   "name": "Trilhas Épicas De Game Of Thrones E Senhor Dos Anéis",
-   "venue": "Teatro Bangu Shopping",
-   "lat": -22.8787796,
-   "lng": -43.4658301,
-   "start": 1800730800000,
-   "end": 1800739800000,
-   "size": 1500,
-   "source": "Uhuu",
-   "link": "https://uhuu.com/evento/rj/rio-de-janeiro/trilhas-epicas-de-game-of-thrones-e-senhor-dos-aneis-16792"
-  },
-  {
    "id": "uh_evento_sp_sao-paulo_circo-spacial-spark-165111800730800000",
    "name": "Circo Spacial - SPARK",
    "venue": "Circo Spacial",
@@ -3688,6 +3664,18 @@
    "size": 1500,
    "source": "Uhuu",
    "link": "https://uhuu.com/evento/sp/sao-paulo/circo-spacial-spark-16511"
+  },
+  {
+   "id": "uh_evento_rj_rio-de-janeiro_trilhas-epicas-de-game-of-thrones-e-senhor-dos-aneis-167921800730800000",
+   "name": "Trilhas Épicas De Game Of Thrones E Senhor Dos Anéis",
+   "venue": "Teatro Bangu Shopping",
+   "lat": -22.8787796,
+   "lng": -43.4658301,
+   "start": 1800730800000,
+   "end": 1800739800000,
+   "size": 1500,
+   "source": "Uhuu",
+   "link": "https://uhuu.com/evento/rj/rio-de-janeiro/trilhas-epicas-de-game-of-thrones-e-senhor-dos-aneis-16792"
   },
   {
    "id": "f401937543",
@@ -4581,6 +4569,43 @@
    "size": 1500,
    "source": "Uhuu",
    "link": "https://uhuu.com/evento/sp/sao-paulo/geoff-tate-turne-2027-16387"
+  },
+  {
+   "id": "un_show_gravacao-de-dvd-alexandre-pires_",
+   "name": "Gravação de DVD Alexandre Pires",
+   "venue": "Espaço Unimed",
+   "lat": -23.5281,
+   "lng": -46.668,
+   "size": 8000,
+   "start": 1801098000000,
+   "end": 1801108800000,
+   "source": "Espaço Unimed",
+   "link": "https://www.espacounimed.com.br/show/gravacao-de-dvd-alexandre-pires/"
+  },
+  {
+   "id": "fe_pt_evento-spe_feira-abimad-2027_2027-01-28",
+   "name": "ABIMAD’43",
+   "venue": "São Paulo Expo",
+   "lat": -23.6449,
+   "lng": -46.6292,
+   "size": 20000,
+   "start": 1801141200000,
+   "end": 1801173600000,
+   "source": "São Paulo Expo",
+   "link": "https://www.saopauloexpo.com.br/pt/evento-spe/feira-abimad-2027/"
+  },
+  {
+   "id": "fe_eventos_44o-ciosp-congresso-internacional-de-odontologia-de-sao-paulo2027-01-28",
+   "name": "44° CIOSP – CONGRESSO INTERNACIONAL DE ODONTOLOGIA DE SÃO PAULO",
+   "venue": "Expo Center Norte",
+   "lat": -23.5103,
+   "lng": -46.6121,
+   "size": 15000,
+   "start": 1801141200000,
+   "end": 1801173600000,
+   "source": "Expo Center Norte",
+   "link": "https://www.expocenternorte.com.br/eventos/44o-ciosp-congresso-internacional-de-odontologia-de-sao-paulo",
+   "approx": true
   }
  ]
 }
