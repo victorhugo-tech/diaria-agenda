@@ -1,37 +1,25 @@
 {
- "at": 1798488001018,
+ "at": 1798515726673,
  "status": {
-  "Google Eventos": "18 eventos",
   "Tokio Marine Hall": "14 eventos",
-  "Distrito Anhembi": "falhou (403); mantidos 10 da última vez",
-  "JazzB": "8 eventos",
   "Blue Note": "21 eventos",
+  "JazzB": "8 eventos",
+  "Distrito Anhembi": "falhou (403); mantidos 10 da última vez",
   "Espaço Unimed": "24 eventos",
-  "Mapa Cultural do Ceará": "91 eventos",
   "Sala São Paulo": "40 eventos",
+  "Mapa Cultural do Ceará": "93 eventos",
   "Nubank Parque": "5 eventos",
   "Expo Center Norte": "38 eventos",
-  "São Paulo Expo": "4 eventos",
-  "Futebol": "92 eventos",
-  "Terra SP": "4 eventos",
-  "Audio": "5 eventos",
   "Suhai Music Hall": "11 eventos",
+  "São Paulo Expo": "4 eventos",
   "Casa Natura Musical": "14 eventos",
-  "Uhuu": "443 eventos"
+  "Terra SP": "4 eventos",
+  "Futebol": "92 eventos",
+  "Audio": "5 eventos",
+  "Google Eventos": "42 eventos",
+  "Uhuu": "442 eventos"
  },
  "events": [
-  {
-   "id": "mcmapacultural.secult.ce.gov.br109342026-12-28",
-   "name": "Encontro dos músicos de Fortaleza",
-   "venue": "Quintal prime",
-   "lat": -3.8268646654647034,
-   "lng": -38.55967126546602,
-   "start": 1798495200000,
-   "end": 1798511400000,
-   "size": 500,
-   "source": "Mapa Cultural do Ceará",
-   "link": "https://mapacultural.secult.ce.gov.br/evento/12925/"
-  },
   {
    "id": "srDegusta_o_de_vinhos_na_Base_SteakhousePullman_S_o_Paulo_Guarulhos_Airport1798581600000",
    "name": "Degustação de vinhos na Base Steakhouse",
@@ -153,8 +141,8 @@
    "link": "https://audiosp.com.br/1475-reveillon-agrada-gregos"
   },
   {
-   "id": "srR_veillon_Eu_Tu_Eles_2027_-_Eu_Tu_Eles_Bar_PaulistaEu_tu_eles1798761600000",
-   "name": "Réveillon Eu Tu Eles 2027 - Eu Tu Eles Bar Paulista",
+   "id": "srR_veillon_Eu_Tu_ElesEu_tu_eles1798761600000",
+   "name": "Réveillon Eu Tu Eles",
    "venue": "Eu, tu, eles",
    "lat": -23.566665999999998,
    "lng": -46.6517248,
@@ -163,6 +151,18 @@
    "size": 600,
    "source": "Google Eventos",
    "link": "https://www.sympla.com.br/evento/reveillon-eu-tu-eles-2027-eu-tu-eles-bar-paulista/3601599"
+  },
+  {
+   "id": "srR_veillon_Pantai_IIICrema_Club1798765200000",
+   "name": "Réveillon Pantai III",
+   "venue": "Crema Club",
+   "lat": -23.564350899999997,
+   "lng": -46.6941634,
+   "start": 1798765200000,
+   "end": 1798786800000,
+   "size": 600,
+   "source": "Google Eventos",
+   "link": "https://www.instagram.com/reel/Dgs2z3CovRp/"
   },
   {
    "id": "mcmapacultural.secult.ce.gov.br208532027-01-02",
@@ -211,6 +211,18 @@
    "size": 500,
    "source": "Mapa Cultural do Ceará",
    "link": "https://mapacultural.secult.ce.gov.br/evento/23247/"
+  },
+  {
+   "id": "srFesta_do_Branco_Mister_Bandas_Old_Money_FirebirdMister_Rock_Bar_in_Sampa1798927200000",
+   "name": "Festa do Branco Mister Bandas: Old Money & Firebird",
+   "venue": "Mister Rock Bar in Sampa",
+   "lat": -23.5283123,
+   "lng": -46.507876599999996,
+   "start": 1798927200000,
+   "end": 1798936200000,
+   "size": 600,
+   "source": "Google Eventos",
+   "link": "https://www.sympla.com.br/evento/festa-do-branco-mister-02-01-sabado-bandas-old-money-firebird/3678831"
   },
   {
    "id": "srTalk_Talk_Language_ExchangeGroove_Bar1798927200000",
@@ -858,6 +870,18 @@
    "link": "https://bluenotesp.com/shows/elvis-is-alive/"
   },
   {
+   "id": "srCandlelight_Babies_Sons_cl_ssicos_para_mentes_curiosasGrand_Mercure_S_o_Paulo_Ibirapuera1799501400000",
+   "name": "Candlelight Babies: Sons clássicos para mentes curiosas",
+   "venue": "Grand Mercure São Paulo Ibirapuera",
+   "lat": -23.592680599999998,
+   "lng": -46.6492917,
+   "start": 1799501400000,
+   "end": 1799510400000,
+   "size": 600,
+   "source": "Google Eventos",
+   "link": "https://feverup.com/m/712109?utm_source=google&utm_medium=live_events-&utm_campaign=712109_gru&channel_id=FVR_MKT&session_id=610359612&date=2027-01-09&bf=itemised"
+  },
+  {
    "id": "srCandlelight_Babies_Sons_cl_ssicosGrand_Mercure_S_o_Paulo_Ibirapuera1799507700000",
    "name": "Candlelight Babies: Sons clássicos",
    "venue": "Grand Mercure São Paulo Ibirapuera",
@@ -893,8 +917,8 @@
    "link": "https://uhuu.com/evento/pe/recife/bluey-ao-vivo-diversao-em-familia-17103"
   },
   {
-   "id": "srCandlelight_Vivaldi_As_Quatro_Esta_esMosteiro_de_S_o_Bento1799517600000",
-   "name": "Candlelight: Vivaldi, As Quatro Estações",
+   "id": "srCandlelight_Mozart_Beethoven_S_o_PauloMosteiro_de_S_o_Bento1799517600000",
+   "name": "Candlelight: Mozart & Beethoven | São Paulo",
    "venue": "Mosteiro de São Bento",
    "lat": -23.543548599999998,
    "lng": -46.6339987,
@@ -1005,6 +1029,18 @@
    "size": 500,
    "source": "Mapa Cultural do Ceará",
    "link": "https://mapacultural.secult.ce.gov.br/evento/23259/"
+  },
+  {
+   "id": "srCandlelight_Vivaldi_As_Quatro_Esta_esMosteiro_de_S_o_Bento1799524800000",
+   "name": "Candlelight: Vivaldi, As Quatro Estações",
+   "venue": "Mosteiro de São Bento",
+   "lat": -23.543548599999998,
+   "lng": -46.6339987,
+   "start": 1799524800000,
+   "end": 1799533800000,
+   "size": 600,
+   "source": "Google Eventos",
+   "link": "https://saopaulosecreto.com/candlelight-vivaldi/"
   },
   {
    "id": "uh_evento_sp_sao-paulo_o-neguinho-da-beija-flor-musical-171611799526600000",
@@ -1302,18 +1338,6 @@
    "link": "https://uhuu.com/evento/sp/sao-paulo/red-signal-live-experience-17101"
   },
   {
-   "id": "mcmapacultural.secult.ce.gov.br208712027-01-10",
-   "name": "Feira Fuxico no Dragão",
-   "venue": "Arena Dragão do Mar",
-   "lat": -3.72281585137137,
-   "lng": -38.520040512085,
-   "start": 1799607600000,
-   "end": 1799622000000,
-   "size": 500,
-   "source": "Mapa Cultural do Ceará",
-   "link": "https://mapacultural.secult.ce.gov.br/evento/23263/"
-  },
-  {
    "id": "mcmapacultural.secult.ce.gov.br208722027-01-10",
    "name": "Feira Mais Vinil",
    "venue": "Arena Dragão do Mar",
@@ -1324,6 +1348,18 @@
    "size": 500,
    "source": "Mapa Cultural do Ceará",
    "link": "https://mapacultural.secult.ce.gov.br/evento/23264/"
+  },
+  {
+   "id": "mcmapacultural.secult.ce.gov.br208712027-01-10",
+   "name": "Feira Fuxico no Dragão",
+   "venue": "Arena Dragão do Mar",
+   "lat": -3.72281585137137,
+   "lng": -38.520040512085,
+   "start": 1799607600000,
+   "end": 1799622000000,
+   "size": 500,
+   "source": "Mapa Cultural do Ceará",
+   "link": "https://mapacultural.secult.ce.gov.br/evento/23263/"
   },
   {
    "id": "f401936716",
@@ -2293,17 +2329,6 @@
    "source": "Futebol"
   },
   {
-   "id": "f401936676",
-   "name": "Novorizontino x Red Bull Bragantino",
-   "venue": "Estádio Doutor Jorge Ismael de Biasi",
-   "lat": -21.4668,
-   "lng": -49.232,
-   "start": 1800129600000,
-   "end": 1800136800000,
-   "size": 15000,
-   "source": "Futebol"
-  },
-  {
    "id": "f401940504",
    "name": "Brasil de Pelotas x São José-RS",
    "venue": "Estádio Bento Freitas",
@@ -2342,6 +2367,17 @@
    "venue": "Estádio 19 de Outubro",
    "lat": -28.393,
    "lng": -53.9189,
+   "start": 1800129600000,
+   "end": 1800136800000,
+   "size": 15000,
+   "source": "Futebol"
+  },
+  {
+   "id": "f401936676",
+   "name": "Novorizontino x Red Bull Bragantino",
+   "venue": "Estádio Doutor Jorge Ismael de Biasi",
+   "lat": -21.4668,
+   "lng": -49.232,
    "start": 1800129600000,
    "end": 1800136800000,
    "size": 15000,
@@ -2822,17 +2858,6 @@
    "link": "https://distritoanhembi.com.br/events/ensaios-tecnicos-carnaval-2027-3/"
   },
   {
-   "id": "f401935825",
-   "name": "Cruzeiro x Atlético-MG",
-   "venue": "Mineirão",
-   "lat": -19.866,
-   "lng": -43.9711,
-   "start": 1800219600000,
-   "end": 1800226800000,
-   "size": 61000,
-   "source": "Futebol"
-  },
-  {
    "id": "f401937547",
    "name": "Portuguesa-RJ x Flamengo",
    "venue": "Arena da Amazônia - Vivaldo Lima",
@@ -2841,6 +2866,17 @@
    "start": 1800219600000,
    "end": 1800226800000,
    "size": 40549,
+   "source": "Futebol"
+  },
+  {
+   "id": "f401935825",
+   "name": "Cruzeiro x Atlético-MG",
+   "venue": "Mineirão",
+   "lat": -19.866,
+   "lng": -43.9711,
+   "start": 1800219600000,
+   "end": 1800226800000,
+   "size": 61000,
    "source": "Futebol"
   },
   {
@@ -3058,6 +3094,17 @@
    "link": "https://uhuu.com/evento/rj/rio-de-janeiro/yan-fabinho-e-nego-damoe-17313"
   },
   {
+   "id": "f401937523",
+   "name": "Portuguesa-RJ x Nova Iguaçu",
+   "venue": "Estádio Luso-Brasileiro",
+   "lat": -22.8017,
+   "lng": -43.2082,
+   "start": 1800475200000,
+   "end": 1800482400000,
+   "size": 3718,
+   "source": "Futebol"
+  },
+  {
    "id": "f401940739",
    "name": "Grêmio x Internacional",
    "venue": "Arena do Grêmio",
@@ -3088,17 +3135,6 @@
    "start": 1800475200000,
    "end": 1800482400000,
    "size": 15000,
-   "source": "Futebol"
-  },
-  {
-   "id": "f401937523",
-   "name": "Portuguesa-RJ x Nova Iguaçu",
-   "venue": "Estádio Luso-Brasileiro",
-   "lat": -22.8017,
-   "lng": -43.2082,
-   "start": 1800475200000,
-   "end": 1800482400000,
-   "size": 3718,
    "source": "Futebol"
   },
   {
@@ -3182,22 +3218,22 @@
    "link": "https://mapacultural.secult.ce.gov.br/evento/23281/"
   },
   {
-   "id": "f401935820",
-   "name": "Atlético-MG x América Mineiro",
-   "venue": "Arena MRV",
-   "lat": -19.93,
-   "lng": -44.0139,
+   "id": "f401936683",
+   "name": "EC Noroeste x Primavera SP",
+   "venue": "Estádio Alfredo de Castilho",
+   "lat": -22.3244,
+   "lng": -49.0978,
    "start": 1800486000000,
    "end": 1800493200000,
    "size": 15000,
    "source": "Futebol"
   },
   {
-   "id": "f401936683",
-   "name": "EC Noroeste x Primavera SP",
-   "venue": "Estádio Alfredo de Castilho",
-   "lat": -22.3244,
-   "lng": -49.0978,
+   "id": "f401935820",
+   "name": "Atlético-MG x América Mineiro",
+   "venue": "Arena MRV",
+   "lat": -19.93,
+   "lng": -44.0139,
    "start": 1800486000000,
    "end": 1800493200000,
    "size": 15000,
@@ -3722,18 +3758,6 @@
    "source": "Futebol"
   },
   {
-   "id": "mcmapacultural.secult.ce.gov.br208982027-01-23",
-   "name": "Espetáculo \"Mistérios de Fim-Fim\"",
-   "venue": "Teatro",
-   "lat": -3.7214824,
-   "lng": -38.5201971,
-   "start": 1800734400000,
-   "end": 1800736500000,
-   "size": 500,
-   "source": "Mapa Cultural do Ceará",
-   "link": "https://mapacultural.secult.ce.gov.br/evento/23290/"
-  },
-  {
    "id": "mcmapacultural.secult.ce.gov.br208322027-01-23",
    "name": "(Convocatória) - Espetáculo Ora Bolas! A saga mirabolante dos besouros rola-bosta",
    "venue": "Teatro",
@@ -3744,6 +3768,18 @@
    "size": 500,
    "source": "Mapa Cultural do Ceará",
    "link": "https://mapacultural.secult.ce.gov.br/evento/23206/"
+  },
+  {
+   "id": "mcmapacultural.secult.ce.gov.br208982027-01-23",
+   "name": "Espetáculo \"Mistérios de Fim-Fim\"",
+   "venue": "Teatro",
+   "lat": -3.7214824,
+   "lng": -38.5201971,
+   "start": 1800734400000,
+   "end": 1800736500000,
+   "size": 500,
+   "source": "Mapa Cultural do Ceará",
+   "link": "https://mapacultural.secult.ce.gov.br/evento/23290/"
   },
   {
    "id": "mcmapacultural.secult.ce.gov.br208232027-01-23",
@@ -4244,18 +4280,6 @@
    "link": "https://casanaturamusical.com.br/eventos/ritaleena-2/"
   },
   {
-   "id": "srNoite_Latina_em_S_o_Paulo_MAMBO_PINK_SalsaUni_o_Fraterna1800835200000",
-   "name": "Noite Latina em São Paulo MAMBO PINK – Salsa",
-   "venue": "União Fraterna",
-   "lat": -23.5237,
-   "lng": -46.6862,
-   "start": 1800835200000,
-   "end": 1800844200000,
-   "size": 600,
-   "source": "Google Eventos",
-   "link": "https://www.sympla.com.br/evento/noite-latina-em-sao-paulo-mambo-pink/3605652"
-  },
-  {
    "id": "f401937542",
    "name": "Volta Redonda x Americano Campos",
    "venue": "Estádio Municipal General Sylvio Raulino de Oliveira",
@@ -4606,6 +4630,150 @@
    "source": "Expo Center Norte",
    "link": "https://www.expocenternorte.com.br/eventos/44o-ciosp-congresso-internacional-de-odontologia-de-sao-paulo",
    "approx": true
+  },
+  {
+   "id": "uh_evento_rj_rio-de-janeiro_leilao-rio-marcha-picada-com-show-do-natanzinho-lima-172401801170000000",
+   "name": "Leilão Rio Marcha Picada com show do Natanzinho Lima",
+   "venue": "Espaço Hall",
+   "lat": -22.9608957,
+   "lng": -43.3565433,
+   "start": 1801170000000,
+   "end": 1801179000000,
+   "size": 1500,
+   "source": "Uhuu",
+   "link": "https://uhuu.com/evento/rj/rio-de-janeiro/leilao-rio-marcha-picada-com-show-do-natanzinho-lima-17240"
+  },
+  {
+   "id": "mcmapacultural.secult.ce.gov.br198012027-01-28",
+   "name": "Espetáculo \"Ana e Tadeu\"",
+   "venue": "Teatro B. de Paiva",
+   "lat": -3.72180946832379,
+   "lng": -38.5211133956909,
+   "start": 1801173600000,
+   "end": 1801177200000,
+   "size": 500,
+   "source": "Mapa Cultural do Ceará",
+   "link": "https://mapacultural.secult.ce.gov.br/evento/22083/"
+  },
+  {
+   "id": "uh_evento_sp_sao-paulo_thiago-ventura-temporada-2027-172601801173600000",
+   "name": "Thiago Ventura - Temporada 2027",
+   "venue": "Teatro Sabesp Frei Caneca",
+   "lat": -23.5541006,
+   "lng": -46.6526293,
+   "start": 1801173600000,
+   "end": 1801182600000,
+   "size": 1500,
+   "source": "Uhuu",
+   "link": "https://uhuu.com/evento/sp/sao-paulo/thiago-ventura-temporada-2027-17260"
+  },
+  {
+   "id": "mcmapacultural.secult.ce.gov.br209102027-01-28",
+   "name": "Dança - Espetáculo \"Desgovernada\"",
+   "venue": "Teatro",
+   "lat": -3.7214824,
+   "lng": -38.5201971,
+   "start": 1801175400000,
+   "end": 1801176300000,
+   "size": 500,
+   "source": "Mapa Cultural do Ceará",
+   "link": "https://mapacultural.secult.ce.gov.br/evento/23302/"
+  },
+  {
+   "id": "mcmapacultural.secult.ce.gov.br209112027-01-28",
+   "name": "Quinta com Dança - Espetáculo \"Fortaleza 2040\"",
+   "venue": "Teatro",
+   "lat": -3.7214824,
+   "lng": -38.5201971,
+   "start": 1801176600000,
+   "end": 1801179000000,
+   "size": 500,
+   "source": "Mapa Cultural do Ceará",
+   "link": "https://mapacultural.secult.ce.gov.br/evento/23303/"
+  },
+  {
+   "id": "uh_evento_rn_natal_marina-elali-e-o-maestro-eduardo-lages-172041801177200000",
+   "name": "Marina Elali e o Maestro Eduardo Lages",
+   "venue": "Teatro Riachuelo Natal",
+   "lat": -5.8110635,
+   "lng": -35.2071003,
+   "start": 1801177200000,
+   "end": 1801186200000,
+   "size": 1500,
+   "source": "Uhuu",
+   "link": "https://uhuu.com/evento/rn/natal/marina-elali-e-o-maestro-eduardo-lages-17204"
+  },
+  {
+   "id": "uh_evento_rj_rio-de-janeiro_creedence-forever-170211801177200000",
+   "name": "Creedence Forever",
+   "venue": "Teatro Claro MAIS RJ",
+   "lat": -22.9663958,
+   "lng": -43.1875042,
+   "start": 1801177200000,
+   "end": 1801186200000,
+   "size": 1500,
+   "source": "Uhuu",
+   "link": "https://uhuu.com/evento/rj/rio-de-janeiro/creedence-forever-17021"
+  },
+  {
+   "id": "uh_evento_sp_sao-paulo_o-neguinho-da-beija-flor-musical-171611801179000000",
+   "name": "O Neguinho da Beija-Flor Musical - 07 a 31 de Janeiro",
+   "venue": "Teatro Claro MAIS SP",
+   "lat": -23.5955638,
+   "lng": -46.6868701,
+   "start": 1801179000000,
+   "end": 1801188000000,
+   "size": 1500,
+   "source": "Uhuu",
+   "link": "https://uhuu.com/evento/sp/sao-paulo/o-neguinho-da-beija-flor-musical-17161"
+  },
+  {
+   "id": "uh_evento_sp_sao-paulo_leandro-leitte-hetero-afeminado-165371801180800000",
+   "name": "Leandro Leitte - Hétero Afeminado",
+   "venue": "Teatro Sabesp Frei Caneca",
+   "lat": -23.5541006,
+   "lng": -46.6526293,
+   "start": 1801180800000,
+   "end": 1801189800000,
+   "size": 1500,
+   "source": "Uhuu",
+   "link": "https://uhuu.com/evento/sp/sao-paulo/leandro-leitte-hetero-afeminado-16537"
+  },
+  {
+   "id": "uh_evento_sp_sao-paulo_um44k-turne-saudade-172451801180800000",
+   "name": "Um44k - Turnê Saudade",
+   "venue": "Teatro Bradesco",
+   "lat": -23.52628,
+   "lng": -46.681084,
+   "start": 1801180800000,
+   "end": 1801189800000,
+   "size": 1500,
+   "source": "Uhuu",
+   "link": "https://uhuu.com/evento/sp/sao-paulo/um44k-turne-saudade-17245"
+  },
+  {
+   "id": "sp_eventos_majis_2027-01-29",
+   "name": "Majis",
+   "venue": "Casa Natura Musical",
+   "lat": -23.568,
+   "lng": -46.6908,
+   "size": 700,
+   "start": 1801180800000,
+   "end": 1801189800000,
+   "source": "Casa Natura Musical",
+   "link": "https://casanaturamusical.com.br/eventos/majis/"
+  },
+  {
+   "id": "uh_evento_sp_sao-paulo_thiago-ventura-temporada-2027-172601801183500000",
+   "name": "Thiago Ventura - Temporada 2027",
+   "venue": "Teatro Sabesp Frei Caneca",
+   "lat": -23.5541006,
+   "lng": -46.6526293,
+   "start": 1801183500000,
+   "end": 1801192500000,
+   "size": 1500,
+   "source": "Uhuu",
+   "link": "https://uhuu.com/evento/sp/sao-paulo/thiago-ventura-temporada-2027-17260"
   }
  ]
 }
