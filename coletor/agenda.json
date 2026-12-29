@@ -1,22 +1,22 @@
 {
- "at": 1798515726673,
+ "at": 1798564532452,
  "status": {
+  "Google Eventos": "20 eventos",
   "Tokio Marine Hall": "14 eventos",
   "Blue Note": "21 eventos",
   "JazzB": "8 eventos",
   "Distrito Anhembi": "falhou (403); mantidos 10 da última vez",
-  "Espaço Unimed": "24 eventos",
   "Sala São Paulo": "40 eventos",
+  "Espaço Unimed": "24 eventos",
   "Mapa Cultural do Ceará": "93 eventos",
-  "Nubank Parque": "5 eventos",
   "Expo Center Norte": "38 eventos",
-  "Suhai Music Hall": "11 eventos",
+  "Nubank Parque": "5 eventos",
   "São Paulo Expo": "4 eventos",
-  "Casa Natura Musical": "14 eventos",
+  "Suhai Music Hall": "11 eventos",
   "Terra SP": "4 eventos",
   "Futebol": "92 eventos",
   "Audio": "5 eventos",
-  "Google Eventos": "42 eventos",
+  "Casa Natura Musical": "14 eventos",
   "Uhuu": "442 eventos"
  },
  "events": [
@@ -963,6 +963,17 @@
    "source": "Futebol"
   },
   {
+   "id": "f401936678",
+   "name": "Ferroviária x Portuguesa",
+   "venue": "Estádio Municipal Olivério Bazzani Filho",
+   "lat": -21.7744,
+   "lng": -48.1699,
+   "start": 1799524800000,
+   "end": 1799532000000,
+   "size": 15000,
+   "source": "Futebol"
+  },
+  {
    "id": "f401940781",
    "name": "Grêmio x Ypiranga",
    "venue": "Arena do Grêmio",
@@ -990,17 +1001,6 @@
    "venue": "Vermelhão da Serra",
    "lat": -28.2825,
    "lng": -52.3764,
-   "start": 1799524800000,
-   "end": 1799532000000,
-   "size": 15000,
-   "source": "Futebol"
-  },
-  {
-   "id": "f401936678",
-   "name": "Ferroviária x Portuguesa",
-   "venue": "Estádio Municipal Olivério Bazzani Filho",
-   "lat": -21.7744,
-   "lng": -48.1699,
    "start": 1799524800000,
    "end": 1799532000000,
    "size": 15000,
@@ -2329,6 +2329,17 @@
    "source": "Futebol"
   },
   {
+   "id": "f401936676",
+   "name": "Novorizontino x Red Bull Bragantino",
+   "venue": "Estádio Doutor Jorge Ismael de Biasi",
+   "lat": -21.4668,
+   "lng": -49.232,
+   "start": 1800129600000,
+   "end": 1800136800000,
+   "size": 15000,
+   "source": "Futebol"
+  },
+  {
    "id": "f401940504",
    "name": "Brasil de Pelotas x São José-RS",
    "venue": "Estádio Bento Freitas",
@@ -2367,17 +2378,6 @@
    "venue": "Estádio 19 de Outubro",
    "lat": -28.393,
    "lng": -53.9189,
-   "start": 1800129600000,
-   "end": 1800136800000,
-   "size": 15000,
-   "source": "Futebol"
-  },
-  {
-   "id": "f401936676",
-   "name": "Novorizontino x Red Bull Bragantino",
-   "venue": "Estádio Doutor Jorge Ismael de Biasi",
-   "lat": -21.4668,
-   "lng": -49.232,
    "start": 1800129600000,
    "end": 1800136800000,
    "size": 15000,
@@ -3094,17 +3094,6 @@
    "link": "https://uhuu.com/evento/rj/rio-de-janeiro/yan-fabinho-e-nego-damoe-17313"
   },
   {
-   "id": "f401937523",
-   "name": "Portuguesa-RJ x Nova Iguaçu",
-   "venue": "Estádio Luso-Brasileiro",
-   "lat": -22.8017,
-   "lng": -43.2082,
-   "start": 1800475200000,
-   "end": 1800482400000,
-   "size": 3718,
-   "source": "Futebol"
-  },
-  {
    "id": "f401940739",
    "name": "Grêmio x Internacional",
    "venue": "Arena do Grêmio",
@@ -3135,6 +3124,17 @@
    "start": 1800475200000,
    "end": 1800482400000,
    "size": 15000,
+   "source": "Futebol"
+  },
+  {
+   "id": "f401937523",
+   "name": "Portuguesa-RJ x Nova Iguaçu",
+   "venue": "Estádio Luso-Brasileiro",
+   "lat": -22.8017,
+   "lng": -43.2082,
+   "start": 1800475200000,
+   "end": 1800482400000,
+   "size": 3718,
    "source": "Futebol"
   },
   {
@@ -4774,6 +4774,31 @@
    "size": 1500,
    "source": "Uhuu",
    "link": "https://uhuu.com/evento/sp/sao-paulo/thiago-ventura-temporada-2027-17260"
+  },
+  {
+   "id": "fe_pt_evento-spe_feira-abimad-2027_2027-01-29",
+   "name": "ABIMAD’43",
+   "venue": "São Paulo Expo",
+   "lat": -23.6449,
+   "lng": -46.6292,
+   "size": 20000,
+   "start": 1801227600000,
+   "end": 1801252800000,
+   "source": "São Paulo Expo",
+   "link": "https://www.saopauloexpo.com.br/pt/evento-spe/feira-abimad-2027/"
+  },
+  {
+   "id": "fe_eventos_44o-ciosp-congresso-internacional-de-odontologia-de-sao-paulo2027-01-29",
+   "name": "44° CIOSP – CONGRESSO INTERNACIONAL DE ODONTOLOGIA DE SÃO PAULO",
+   "venue": "Expo Center Norte",
+   "lat": -23.5103,
+   "lng": -46.6121,
+   "size": 15000,
+   "start": 1801227600000,
+   "end": 1801260000000,
+   "source": "Expo Center Norte",
+   "link": "https://www.expocenternorte.com.br/eventos/44o-ciosp-congresso-internacional-de-odontologia-de-sao-paulo",
+   "approx": true
   }
  ]
 }
