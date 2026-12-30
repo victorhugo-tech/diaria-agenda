@@ -1,48 +1,36 @@
 {
- "at": 1798595526790,
+ "at": 1798649958014,
  "status": {
-  "Uhuu": "falhou (405); mantidos 135 da última vez",
+  "Google Eventos": "19 eventos",
   "Tokio Marine Hall": "14 eventos",
   "Blue Note": "21 eventos",
-  "Distrito Anhembi": "falhou (403); mantidos 10 da última vez",
   "JazzB": "8 eventos",
+  "Distrito Anhembi": "falhou (403); mantidos 10 da última vez",
   "Espaço Unimed": "24 eventos",
-  "Mapa Cultural do Ceará": "97 eventos",
+  "Mapa Cultural do Ceará": "115 eventos",
   "Sala São Paulo": "40 eventos",
-  "Expo Center Norte": "38 eventos",
   "Nubank Parque": "5 eventos",
-  "Futebol": "falhou (futebol); mantidos 92 da última vez",
+  "Expo Center Norte": "38 eventos",
   "Suhai Music Hall": "11 eventos",
   "São Paulo Expo": "4 eventos",
-  "Terra SP": "4 eventos",
-  "Google Eventos": "39 eventos",
+  "Terra SP": "5 eventos",
   "Audio": "5 eventos",
-  "Casa Natura Musical": "14 eventos"
+  "Futebol": "93 eventos",
+  "Casa Natura Musical": "14 eventos",
+  "Uhuu": "444 eventos"
  },
  "events": [
   {
-   "id": "uh_evento_rs_porto-alegre_corrida-das-blogueiras-170701798583400000",
-   "name": "Corrida das Blogueiras",
-   "venue": "Teatro do Bourbon Country",
-   "lat": -30.0212278,
-   "lng": -51.1630881,
-   "start": 1798583400000,
-   "end": 1798592400000,
-   "size": 1500,
-   "source": "Uhuu",
-   "link": "https://uhuu.com/evento/rs/porto-alegre/corrida-das-blogueiras-17070"
-  },
-  {
-   "id": "uh_evento_rj_sao-joao-de-meriti_sorriso-maroto-pre-reveillon-166381798592400000",
-   "name": "Sorriso Maroto - Pré Reveillon",
-   "venue": "Via Music Hall",
-   "lat": -22.7984202,
-   "lng": -43.3554484,
-   "start": 1798592400000,
-   "end": 1798601400000,
-   "size": 1500,
-   "source": "Uhuu",
-   "link": "https://uhuu.com/evento/rj/sao-joao-de-meriti/sorriso-maroto-pre-reveillon-16638"
+   "id": "mcmapacultural.secult.ce.gov.br210052026-12-30",
+   "name": "Réveillon de Fortaleza 2027 - Polo Aterro da Praia de Iracema",
+   "venue": "Aterrinho da Praia de Iracema - Posto 04",
+   "lat": -3.720304659213268,
+   "lng": -38.509637815877795,
+   "start": 1798664400000,
+   "end": 1798669800000,
+   "size": 500,
+   "source": "Mapa Cultural do Ceará",
+   "link": "https://mapacultural.secult.ce.gov.br/evento/23394/"
   },
   {
    "id": "mcmapacultural.secult.ce.gov.br197452026-12-30",
@@ -57,6 +45,30 @@
    "link": "https://mapacultural.secult.ce.gov.br/evento/22028/"
   },
   {
+   "id": "mcmapacultural.secult.ce.gov.br210152026-12-30",
+   "name": "Caruru de Oyá - O Último do Ano",
+   "venue": "Restaurante e Ponto de Cultura Ajeum de Oyá",
+   "lat": -3.7377646,
+   "lng": -38.5362122,
+   "start": 1798668000000,
+   "end": 1798673400000,
+   "size": 500,
+   "source": "Mapa Cultural do Ceará",
+   "link": "https://mapacultural.secult.ce.gov.br/evento/23404/"
+  },
+  {
+   "id": "mcmapacultural.secult.ce.gov.br209962026-12-30",
+   "name": "Boteco do Imprensa - Shows de Fim de Ano",
+   "venue": "Boteco do Imprensa",
+   "lat": -3.7466572,
+   "lng": -38.5011209,
+   "start": 1798675200000,
+   "end": 1798680600000,
+   "size": 500,
+   "source": "Mapa Cultural do Ceará",
+   "link": "https://mapacultural.secult.ce.gov.br/evento/23385/"
+  },
+  {
    "id": "sp_eventos_30-12-sorriso-maroto-e-na-hora_h_2026-12-31",
    "name": "Sorriso Maroto & Na Hora H",
    "venue": "Terra SP",
@@ -69,6 +81,30 @@
    "link": "https://terrasp.com/eventos/30-12-sorriso-maroto-e-na-hora_h/"
   },
   {
+   "id": "mcmapacultural.secult.ce.gov.br210062026-12-31",
+   "name": "Réveillon de Fortaleza 2027 - Polo Aterro da Praia de Iracema",
+   "venue": "Aterrinho da Praia de Iracema - Posto 04",
+   "lat": -3.720304659213268,
+   "lng": -38.509637815877795,
+   "start": 1798749900000,
+   "end": 1798786800000,
+   "size": 500,
+   "source": "Mapa Cultural do Ceará",
+   "link": "https://mapacultural.secult.ce.gov.br/evento/23395/"
+  },
+  {
+   "id": "mcmapacultural.secult.ce.gov.br210072026-12-31",
+   "name": "10º Réveillon Turatti - Varjota",
+   "venue": "Turatti",
+   "lat": -3.7316578,
+   "lng": -38.4895105,
+   "start": 1798754400000,
+   "end": 1798786800000,
+   "size": 500,
+   "source": "Mapa Cultural do Ceará",
+   "link": "https://mapacultural.secult.ce.gov.br/evento/23396/"
+  },
+  {
    "id": "srMultilingo_NightBaixo_Pinheiros_Bar1798756200000",
    "name": "Multilingo Night",
    "venue": "Baixo Pinheiros Bar",
@@ -79,6 +115,42 @@
    "size": 600,
    "source": "Google Eventos",
    "link": "https://www.instagram.com/p/DUN1nmXjjHy/"
+  },
+  {
+   "id": "mcmapacultural.secult.ce.gov.br210082026-12-31",
+   "name": "13º Réveillon Floresta 2027",
+   "venue": "Floresta Hall",
+   "lat": -3.7319157,
+   "lng": -38.5116098,
+   "start": 1798758000000,
+   "end": 1798786800000,
+   "size": 500,
+   "source": "Mapa Cultural do Ceará",
+   "link": "https://mapacultural.secult.ce.gov.br/evento/23397/"
+  },
+  {
+   "id": "mcmapacultural.secult.ce.gov.br210102026-12-31",
+   "name": "3ª Edição Réveillon Pub 5 Elementos 2027",
+   "venue": "5 elementos",
+   "lat": -3.7315762,
+   "lng": -38.4896025,
+   "start": 1798758000000,
+   "end": 1798786800000,
+   "size": 500,
+   "source": "Mapa Cultural do Ceará",
+   "link": "https://mapacultural.secult.ce.gov.br/evento/23399/"
+  },
+  {
+   "id": "mcmapacultural.secult.ce.gov.br210092026-12-31",
+   "name": "Réveillon do Sussa 2027",
+   "venue": "Mestre Sussa",
+   "lat": -3.7257927,
+   "lng": -38.4917104,
+   "start": 1798758000000,
+   "end": 1798786800000,
+   "size": 500,
+   "source": "Mapa Cultural do Ceará",
+   "link": "https://mapacultural.secult.ce.gov.br/evento/23398/"
   },
   {
    "id": "bn_shows_reveillon-2027_1798758000000",
@@ -117,6 +189,18 @@
    "link": "https://www.roleagora.com.br/event/jackie-carlini-bourbon-street-music-club-jazz-moema-sao-paulo-sp-dez-2026"
   },
   {
+   "id": "mcmapacultural.secult.ce.gov.br210122026-12-31",
+   "name": "Réveillon Pé na Areia 2K27",
+   "venue": "Barraca Santa Praia",
+   "lat": -3.7352925,
+   "lng": -38.4552245,
+   "start": 1798761600000,
+   "end": 1798786800000,
+   "size": 500,
+   "source": "Mapa Cultural do Ceará",
+   "link": "https://mapacultural.secult.ce.gov.br/evento/23401/"
+  },
+  {
    "id": "sp_1475-reveillon-agrada-gregos2027-01-01",
    "name": "Réveillon Agrada Gregos",
    "venue": "Audio",
@@ -151,6 +235,18 @@
    "size": 600,
    "source": "Google Eventos",
    "link": "https://www.instagram.com/reel/Dg2oRA8x_pO/"
+  },
+  {
+   "id": "mcmapacultural.secult.ce.gov.br209972027-01-01",
+   "name": "Boteco do Imprensa - Shows de Fim de Ano",
+   "venue": "Boteco do Imprensa",
+   "lat": -3.7466572,
+   "lng": -38.5011209,
+   "start": 1798848000000,
+   "end": 1798853400000,
+   "size": 500,
+   "source": "Mapa Cultural do Ceará",
+   "link": "https://mapacultural.secult.ce.gov.br/evento/23386/"
   },
   {
    "id": "mcmapacultural.secult.ce.gov.br208532027-01-02",
@@ -237,6 +333,18 @@
    "link": "https://mapacultural.secult.ce.gov.br/evento/23248/"
   },
   {
+   "id": "mcmapacultural.secult.ce.gov.br209982027-01-02",
+   "name": "Boteco do Imprensa - Shows de Fim de Ano",
+   "venue": "Boteco do Imprensa",
+   "lat": -3.7466572,
+   "lng": -38.5011209,
+   "start": 1798934400000,
+   "end": 1798939800000,
+   "size": 500,
+   "source": "Mapa Cultural do Ceará",
+   "link": "https://mapacultural.secult.ce.gov.br/evento/23387/"
+  },
+  {
    "id": "jb1798934400000",
    "name": "Tributo a Billie Holiday - INDIANA NOMMA JAZZ QUARTETO",
    "venue": "JazzB",
@@ -283,6 +391,18 @@
    "size": 500,
    "source": "Mapa Cultural do Ceará",
    "link": "https://mapacultural.secult.ce.gov.br/evento/23251/"
+  },
+  {
+   "id": "mcmapacultural.secult.ce.gov.br209992027-01-03",
+   "name": "Boteco do Imprensa - Shows de Fim de Ano",
+   "venue": "Boteco do Imprensa",
+   "lat": -3.7466572,
+   "lng": -38.5011209,
+   "start": 1799020800000,
+   "end": 1799026200000,
+   "size": 500,
+   "source": "Mapa Cultural do Ceará",
+   "link": "https://mapacultural.secult.ce.gov.br/evento/23388/"
   },
   {
    "id": "mcmapacultural.secult.ce.gov.br109342027-01-04",
@@ -411,6 +531,17 @@
    "source": "Futebol"
   },
   {
+   "id": "f401935845",
+   "name": "Betim FC x Uberlândia",
+   "venue": "Arena Urbsan",
+   "lat": -19.9486,
+   "lng": -44.2367,
+   "start": 1799274600000,
+   "end": 1799281800000,
+   "size": 15000,
+   "source": "Futebol"
+  },
+  {
    "id": "f401941899",
    "name": "Castanhal U20 x SÃO JOSÉ AP",
    "venue": "Estádio Modelão",
@@ -482,17 +613,6 @@
    "venue": "Estádio Salvador Venâncio da Costa",
    "lat": -20.3163,
    "lng": -40.3083,
-   "start": 1799274600000,
-   "end": 1799281800000,
-   "size": 15000,
-   "source": "Futebol"
-  },
-  {
-   "id": "f401935845",
-   "name": "Betim FC x Uberlândia",
-   "venue": "Arena Urbsan",
-   "lat": -19.9486,
-   "lng": -44.2367,
    "start": 1799274600000,
    "end": 1799281800000,
    "size": 15000,
@@ -726,6 +846,18 @@
    "link": "https://mapacultural.secult.ce.gov.br/evento/22080/"
   },
   {
+   "id": "mcmapacultural.secult.ce.gov.br210002027-01-08",
+   "name": "CINESTESIA - Temporada no Teatro José de Alencar",
+   "venue": "Theatro José de Alencar - TJA",
+   "lat": -3.72750515295423,
+   "lng": -38.5316491127014,
+   "start": 1799445600000,
+   "end": 1799451000000,
+   "size": 500,
+   "source": "Mapa Cultural do Ceará",
+   "link": "https://mapacultural.secult.ce.gov.br/evento/23389/"
+  },
+  {
    "id": "uh_evento_sp_sao-paulo_reder-circus-abracadabra-com-dede-santana-diego-hypolito-172941799446500000",
    "name": "REDER CIRCUS - Abracadabra com Dedé Santana & Diego Hypolito - 07 a 17 de Janeiro",
    "venue": "Radial Leste",
@@ -881,6 +1013,18 @@
    "source": "Google Eventos"
   },
   {
+   "id": "jb1799510400000",
+   "name": "PARA TODAS AS IDADES CARTOON IN JAZZ",
+   "venue": "JazzB",
+   "lat": -23.5448,
+   "lng": -46.6448,
+   "size": 200,
+   "start": 1799510400000,
+   "end": 1799519400000,
+   "source": "JazzB",
+   "link": "https://www.jazzb.com.br/shows"
+  },
+  {
    "id": "mcmapacultural.secult.ce.gov.br208652027-01-09",
    "name": "Momentos Cósmicos",
    "venue": "Planetário Rubens de Azevedo",
@@ -951,17 +1095,6 @@
    "source": "Futebol"
   },
   {
-   "id": "f401936678",
-   "name": "Ferroviária x Portuguesa",
-   "venue": "Estádio Municipal Olivério Bazzani Filho",
-   "lat": -21.7744,
-   "lng": -48.1699,
-   "start": 1799524800000,
-   "end": 1799532000000,
-   "size": 15000,
-   "source": "Futebol"
-  },
-  {
    "id": "f401940781",
    "name": "Grêmio x Ypiranga",
    "venue": "Arena do Grêmio",
@@ -989,6 +1122,17 @@
    "venue": "Vermelhão da Serra",
    "lat": -28.2825,
    "lng": -52.3764,
+   "start": 1799524800000,
+   "end": 1799532000000,
+   "size": 15000,
+   "source": "Futebol"
+  },
+  {
+   "id": "f401936678",
+   "name": "Ferroviária x Portuguesa",
+   "venue": "Estádio Municipal Olivério Bazzani Filho",
+   "lat": -21.7744,
+   "lng": -48.1699,
    "start": 1799524800000,
    "end": 1799532000000,
    "size": 15000,
@@ -1148,6 +1292,18 @@
    "link": "https://mapacultural.secult.ce.gov.br/evento/23261/"
   },
   {
+   "id": "mcmapacultural.secult.ce.gov.br210042027-01-09",
+   "name": "Pré-Carnaval do Floresta",
+   "venue": "Floresta Hall",
+   "lat": -3.7319157,
+   "lng": -38.5116098,
+   "start": 1799533800000,
+   "end": 1799539200000,
+   "size": 500,
+   "source": "Mapa Cultural do Ceará",
+   "link": "https://mapacultural.secult.ce.gov.br/evento/23393/"
+  },
+  {
    "id": "srPub_Crawl_Meet_New_Friends_ExploreSaudoso_Bar_da_Vila_Madalena1799533800000",
    "name": "Pub Crawl | Meet New Friends & Explore",
    "venue": "Saudoso Bar da Vila Madalena",
@@ -1220,7 +1376,7 @@
   },
   {
    "id": "jb1799539200000",
-   "name": "SOUL JAZZ Marcos Hasselmann e Joseval Paes Band",
+   "name": "SOUL JAZZ Marcos Hasselmann apresenta Tropical Soul",
    "venue": "JazzB",
    "lat": -23.5448,
    "lng": -46.6448,
@@ -1314,16 +1470,15 @@
    "link": "https://uhuu.com/evento/sp/sao-paulo/red-signal-live-experience-17101"
   },
   {
-   "id": "mcmapacultural.secult.ce.gov.br208722027-01-10",
-   "name": "Feira Mais Vinil",
-   "venue": "Arena Dragão do Mar",
-   "lat": -3.72281585137137,
-   "lng": -38.520040512085,
+   "id": "f401936670",
+   "name": "Santos x Guarani",
+   "venue": "Estádio Municipal Dr. Mário Martins Pereira",
+   "lat": -23.1886,
+   "lng": -45.8698,
    "start": 1799607600000,
-   "end": 1799622000000,
-   "size": 500,
-   "source": "Mapa Cultural do Ceará",
-   "link": "https://mapacultural.secult.ce.gov.br/evento/23264/"
+   "end": 1799614800000,
+   "size": 15000,
+   "source": "Futebol"
   },
   {
    "id": "mcmapacultural.secult.ce.gov.br208712027-01-10",
@@ -1336,6 +1491,18 @@
    "size": 500,
    "source": "Mapa Cultural do Ceará",
    "link": "https://mapacultural.secult.ce.gov.br/evento/23263/"
+  },
+  {
+   "id": "mcmapacultural.secult.ce.gov.br208722027-01-10",
+   "name": "Feira Mais Vinil",
+   "venue": "Arena Dragão do Mar",
+   "lat": -3.72281585137137,
+   "lng": -38.520040512085,
+   "start": 1799607600000,
+   "end": 1799622000000,
+   "size": 500,
+   "source": "Mapa Cultural do Ceará",
+   "link": "https://mapacultural.secult.ce.gov.br/evento/23264/"
   },
   {
    "id": "f401936716",
@@ -1700,17 +1867,6 @@
    "source": "Futebol"
   },
   {
-   "id": "f401936693",
-   "name": "Palmeiras x Santos",
-   "venue": "Nubank Parque (Allianz Parque)",
-   "lat": -23.5275,
-   "lng": -46.6785,
-   "start": 1799879400000,
-   "end": 1799886600000,
-   "size": 43000,
-   "source": "Futebol"
-  },
-  {
    "id": "f401935834",
    "name": "Betim FC x América Mineiro",
    "venue": "Arena Urbsan",
@@ -1741,6 +1897,17 @@
    "start": 1799879400000,
    "end": 1799886600000,
    "size": 15000,
+   "source": "Futebol"
+  },
+  {
+   "id": "f401936693",
+   "name": "Palmeiras x Santos",
+   "venue": "Nubank Parque (Allianz Parque)",
+   "lat": -23.5275,
+   "lng": -46.6785,
+   "start": 1799879400000,
+   "end": 1799886600000,
+   "size": 43000,
    "source": "Futebol"
   },
   {
@@ -2571,6 +2738,18 @@
    "link": "https://uhuu.com/evento/sp/sao-paulo/o-neguinho-da-beija-flor-musical-17161"
   },
   {
+   "id": "mcmapacultural.secult.ce.gov.br210022027-01-16",
+   "name": "Sábado Romântico - Badalo Show",
+   "venue": "Badalo Show",
+   "lat": -3.7616549,
+   "lng": -38.5708495,
+   "start": 1800144000000,
+   "end": 1800149400000,
+   "size": 500,
+   "source": "Mapa Cultural do Ceará",
+   "link": "https://mapacultural.secult.ce.gov.br/evento/23391/"
+  },
+  {
    "id": "sp_fugees_2027-01-17",
    "name": "FUGEES",
    "venue": "Nubank Parque (Allianz Parque)",
@@ -2701,6 +2880,18 @@
    "size": 500,
    "source": "Mapa Cultural do Ceará",
    "link": "https://mapacultural.secult.ce.gov.br/evento/23193/"
+  },
+  {
+   "id": "mcmapacultural.secult.ce.gov.br210112027-01-17",
+   "name": "Lá no Jardim - Pré-Carnaval",
+   "venue": "Arrumação Bar",
+   "lat": -3.7214874,
+   "lng": -38.5122487,
+   "start": 1800208800000,
+   "end": 1800214200000,
+   "size": 500,
+   "source": "Mapa Cultural do Ceará",
+   "link": "https://mapacultural.secult.ce.gov.br/evento/23400/"
   },
   {
    "id": "uh_evento_sp_sao-paulo_reder-circus-abracadabra-com-dede-santana-diego-hypolito-172941800208800000",
@@ -2961,6 +3152,30 @@
    "size": 1500,
    "source": "Uhuu",
    "link": "https://uhuu.com/evento/sp/sao-paulo/o-neguinho-da-beija-flor-musical-17161"
+  },
+  {
+   "id": "mcmapacultural.secult.ce.gov.br210132027-01-17",
+   "name": "Terceiro Pré-Batuque 2027",
+   "venue": "Praça do IPREDE",
+   "lat": -3.7952054,
+   "lng": -38.4833374,
+   "start": 1800230400000,
+   "end": 1800235800000,
+   "size": 500,
+   "source": "Mapa Cultural do Ceará",
+   "link": "https://mapacultural.secult.ce.gov.br/evento/23402/"
+  },
+  {
+   "id": "mcmapacultural.secult.ce.gov.br210032027-01-17",
+   "name": "Bloquinho de Verão - Segundo Verão",
+   "venue": "Colosso Lake Lounge",
+   "lat": -3.7806323,
+   "lng": -38.4738855,
+   "start": 1800230400000,
+   "end": 1800235800000,
+   "size": 500,
+   "source": "Mapa Cultural do Ceará",
+   "link": "https://mapacultural.secult.ce.gov.br/evento/23392/"
   },
   {
    "id": "mcmapacultural.secult.ce.gov.br109342027-01-18",
@@ -3501,18 +3716,6 @@
    "link": "https://uhuu.com/evento/sp/sao-paulo/iron-maiden-symphonic-16862"
   },
   {
-   "id": "uh_evento_rj_sao-joao-de-meriti_yan-e-ta-na-mente-172981800666000000",
-   "name": "Yan e Tá na Mente",
-   "venue": "Via Music Hall",
-   "lat": -22.7984202,
-   "lng": -43.3554484,
-   "start": 1800666000000,
-   "end": 1800675000000,
-   "size": 1500,
-   "source": "Uhuu",
-   "link": "https://uhuu.com/evento/rj/sao-joao-de-meriti/yan-e-ta-na-mente-17298"
-  },
-  {
    "id": "uh_evento_rj_rio-de-janeiro_orochi-dj-xande-e-bernini-172971800666000000",
    "name": "Orochi, Dj Xande e Bernini",
    "venue": "Espaço Hall",
@@ -3523,6 +3726,18 @@
    "size": 1500,
    "source": "Uhuu",
    "link": "https://uhuu.com/evento/rj/rio-de-janeiro/orochi-dj-xande-e-bernini-17297"
+  },
+  {
+   "id": "uh_evento_rj_sao-joao-de-meriti_yan-e-ta-na-mente-172981800666000000",
+   "name": "Yan e Tá na Mente",
+   "venue": "Via Music Hall",
+   "lat": -22.7984202,
+   "lng": -43.3554484,
+   "start": 1800666000000,
+   "end": 1800675000000,
+   "size": 1500,
+   "source": "Uhuu",
+   "link": "https://uhuu.com/evento/rj/sao-joao-de-meriti/yan-e-ta-na-mente-17298"
   },
   {
    "id": "sp_eventos_explode-coracao-2_2027-01-23",
@@ -3561,6 +3776,18 @@
    "link": "https://mapacultural.secult.ce.gov.br/evento/23288/"
   },
   {
+   "id": "mcmapacultural.secult.ce.gov.br209862027-01-23",
+   "name": "Oficina: Flâmulas Navegantes",
+   "venue": "Sala Multiuso (andar -1 do Anexo)",
+   "lat": -3.727434,
+   "lng": -38.5046083,
+   "start": 1800727200000,
+   "end": 1800738000000,
+   "size": 500,
+   "source": "Mapa Cultural do Ceará",
+   "link": "https://mapacultural.secult.ce.gov.br/evento/23376/"
+  },
+  {
    "id": "mcmapacultural.secult.ce.gov.br208952027-01-23",
    "name": "Momento da Arqueoastronomia",
    "venue": "Planetário Rubens de Azevedo",
@@ -3583,18 +3810,6 @@
    "size": 500,
    "source": "Mapa Cultural do Ceará",
    "link": "https://mapacultural.secult.ce.gov.br/evento/23375/"
-  },
-  {
-   "id": "mcmapacultural.secult.ce.gov.br209862027-01-23",
-   "name": "Oficina: Flâmulas Navegantes",
-   "venue": "Sala Multiuso (andar -1 do Anexo)",
-   "lat": -3.727434,
-   "lng": -38.5046083,
-   "start": 1800727200000,
-   "end": 1800738000000,
-   "size": 500,
-   "source": "Mapa Cultural do Ceará",
-   "link": "https://mapacultural.secult.ce.gov.br/evento/23376/"
   },
   {
    "id": "uh_evento_sp_sao-paulo_grupo-triii-show-dia-de-festa-168431800729000000",
@@ -3982,18 +4197,6 @@
    "size": 1500,
    "source": "Uhuu",
    "link": "https://uhuu.com/evento/sp/sao-paulo/circo-spacial-spark-16511"
-  },
-  {
-   "id": "jb1800810000000",
-   "name": "MÚSICA BRAISILEIRA PASSARIM - JOBIM100",
-   "venue": "JazzB",
-   "lat": -23.5448,
-   "lng": -46.6448,
-   "size": 200,
-   "start": 1800810000000,
-   "end": 1800819000000,
-   "source": "JazzB",
-   "link": "https://www.jazzb.com.br/shows"
   },
   {
    "id": "uh_evento_rj_rio-de-janeiro_bento-e-toto-especial-de-carnaval-172141800813600000",
@@ -4777,6 +4980,18 @@
    "approx": true
   },
   {
+   "id": "uh_evento_rs_xangri-la_planeta-atlantida-2027-170251801249200000",
+   "name": "Planeta Atlântida 2027 - 29 a 30 de Janeiro",
+   "venue": "SABA - Sede Campestre",
+   "lat": -29.7716987,
+   "lng": -50.0399628,
+   "start": 1801249200000,
+   "end": 1801258200000,
+   "size": 1500,
+   "source": "Uhuu",
+   "link": "https://uhuu.com/evento/rs/xangri-la/planeta-atlantida-2027-17025"
+  },
+  {
    "id": "mcmapacultural.secult.ce.gov.br209342027-01-29",
    "name": "Cidadania - SESC | Espetáculo Circo Alegria",
    "venue": "Rua (itinerante)",
@@ -4799,6 +5014,30 @@
    "size": 500,
    "source": "Mapa Cultural do Ceará",
    "link": "https://mapacultural.secult.ce.gov.br/evento/23305/"
+  },
+  {
+   "id": "uh_evento_sp_sao-paulo_forever-young-168831801260000000",
+   "name": "Forever Young",
+   "venue": "Teatro Sabesp Frei Caneca",
+   "lat": -23.5541006,
+   "lng": -46.6526293,
+   "start": 1801260000000,
+   "end": 1801269000000,
+   "size": 1500,
+   "source": "Uhuu",
+   "link": "https://uhuu.com/evento/sp/sao-paulo/forever-young-16883"
+  },
+  {
+   "id": "uh_evento_ce_fortaleza_tiago-santineli-fe-amolada-faca-cega-171171801260000000",
+   "name": "Tiago Santineli - Fé Amolada, Faca Cega",
+   "venue": "Teatro Claro MAIS Fortaleza",
+   "lat": -3.7940987,
+   "lng": -38.4795714,
+   "start": 1801260000000,
+   "end": 1801269000000,
+   "size": 1500,
+   "source": "Uhuu",
+   "link": "https://uhuu.com/evento/ce/fortaleza/tiago-santineli-fe-amolada-faca-cega-17117"
   },
   {
    "id": "srArt_Wine_Pullman_IbirapueraPullman_Sao_Paulo_Ibirapuera1801260000000",
@@ -4849,6 +5088,102 @@
    "link": "https://mapacultural.secult.ce.gov.br/evento/23307/"
   },
   {
+   "id": "uh_evento_rj_rio-de-janeiro_baixa-sociedade-a-comedia-de-juca-de-oliveira-172351801263600000",
+   "name": "Baixa Sociedade - A Comédia de Juca de Oliveira - 08 a 31 de Janeiro",
+   "venue": "Teatro Claro MAIS RJ",
+   "lat": -22.9663958,
+   "lng": -43.1875042,
+   "start": 1801263600000,
+   "end": 1801272600000,
+   "size": 1500,
+   "source": "Uhuu",
+   "link": "https://uhuu.com/evento/rj/rio-de-janeiro/baixa-sociedade-a-comedia-de-juca-de-oliveira-17235"
+  },
+  {
+   "id": "uh_evento_sp_sao-paulo_pedro-cardoso-em-os-ignorantes-166881801263600000",
+   "name": "Pedro Cardoso em: Os Ignorantes - 15 a 16 de Janeiro",
+   "venue": "Teatro Bradesco",
+   "lat": -23.52628,
+   "lng": -46.681084,
+   "start": 1801263600000,
+   "end": 1801272600000,
+   "size": 1500,
+   "source": "Uhuu",
+   "link": "https://uhuu.com/evento/sp/sao-paulo/pedro-cardoso-em-os-ignorantes-16688"
+  },
+  {
+   "id": "uh_evento_rn_natal_diogo-almeida-volta-as-aulas-2027-natal-rn-172081801263600000",
+   "name": "Diogo Almeida | Volta às Aulas 2027 | Natal, RN",
+   "venue": "Teatro Riachuelo Natal",
+   "lat": -5.8110635,
+   "lng": -35.2071003,
+   "start": 1801263600000,
+   "end": 1801272600000,
+   "size": 1500,
+   "source": "Uhuu",
+   "link": "https://uhuu.com/evento/rn/natal/diogo-almeida-volta-as-aulas-2027-natal-rn-17208"
+  },
+  {
+   "id": "uh_evento_pe_recife_marina-elali-e-o-maestro-eduardo-lages-172061801263600000",
+   "name": "Marina Elali e o Maestro Eduardo Lages",
+   "venue": "Teatro RioMar Recife",
+   "lat": -8.0859254,
+   "lng": -34.894872,
+   "start": 1801263600000,
+   "end": 1801272600000,
+   "size": 1500,
+   "source": "Uhuu",
+   "link": "https://uhuu.com/evento/pe/recife/marina-elali-e-o-maestro-eduardo-lages-17206"
+  },
+  {
+   "id": "uh_evento_rj_rio-de-janeiro_flavio-andrade-como-sobreviver-a-propria-familia-171331801263600000",
+   "name": "Flavio Andrade - como sobreviver a própria família",
+   "venue": "Teatro Bangu Shopping",
+   "lat": -22.8787796,
+   "lng": -43.4658301,
+   "start": 1801263600000,
+   "end": 1801272600000,
+   "size": 1500,
+   "source": "Uhuu",
+   "link": "https://uhuu.com/evento/rj/rio-de-janeiro/flavio-andrade-como-sobreviver-a-propria-familia-17133"
+  },
+  {
+   "id": "uh_evento_sp_sao-paulo_o-neguinho-da-beija-flor-musical-171611801265400000",
+   "name": "O Neguinho da Beija-Flor Musical - 07 a 31 de Janeiro",
+   "venue": "Teatro Claro MAIS SP",
+   "lat": -23.5955638,
+   "lng": -46.6868701,
+   "start": 1801265400000,
+   "end": 1801274400000,
+   "size": 1500,
+   "source": "Uhuu",
+   "link": "https://uhuu.com/evento/sp/sao-paulo/o-neguinho-da-beija-flor-musical-17161"
+  },
+  {
+   "id": "uh_evento_rj_sao-joao-de-meriti_ana-carolina-170631801267200000",
+   "name": "Ana Carolina",
+   "venue": "Via Music Hall",
+   "lat": -22.7984202,
+   "lng": -43.3554484,
+   "start": 1801267200000,
+   "end": 1801276200000,
+   "size": 1500,
+   "source": "Uhuu",
+   "link": "https://uhuu.com/evento/rj/sao-joao-de-meriti/ana-carolina-17063"
+  },
+  {
+   "id": "uh_evento_sp_sao-paulo_idolos-orquestrados-classicos-da-mpb-173431801267200000",
+   "name": "Ídolos Orquestrados - Clássicos da MPB",
+   "venue": "Teatro Bradesco",
+   "lat": -23.52628,
+   "lng": -46.681084,
+   "start": 1801267200000,
+   "end": 1801276200000,
+   "size": 1500,
+   "source": "Uhuu",
+   "link": "https://uhuu.com/evento/sp/sao-paulo/idolos-orquestrados-classicos-da-mpb-17343"
+  },
+  {
    "id": "un_show_simone-mendes-2_",
    "name": "Simone Mendes Intimidade",
    "venue": "Espaço Unimed",
@@ -4859,6 +5194,55 @@
    "end": 1801281600000,
    "source": "Espaço Unimed",
    "link": "https://www.espacounimed.com.br/show/simone-mendes-2/"
+  },
+  {
+   "id": "uh_evento_rj_rio-de-janeiro_fervo-da-lud-171431801270800000",
+   "name": "Fervo da Lud",
+   "venue": "Espaço Hall",
+   "lat": -22.9608957,
+   "lng": -43.3565433,
+   "start": 1801270800000,
+   "end": 1801279800000,
+   "size": 1500,
+   "source": "Uhuu",
+   "link": "https://uhuu.com/evento/rj/rio-de-janeiro/fervo-da-lud-17143"
+  },
+  {
+   "id": "sp_eventos_29-01-israel-rodolffo_2027-01-30",
+   "name": "Israel & Rodolffo",
+   "venue": "Terra SP",
+   "lat": -23.6719,
+   "lng": -46.696,
+   "size": 6000,
+   "start": 1801270800000,
+   "end": 1801288800000,
+   "source": "Terra SP",
+   "link": "https://terrasp.com/eventos/29-01-israel-rodolffo/"
+  },
+  {
+   "id": "uh_evento_sp_sao-paulo_rodrigo-marques-173481801272600000",
+   "name": "Rodrigo Marques",
+   "venue": "Teatro Sabesp Frei Caneca",
+   "lat": -23.5541006,
+   "lng": -46.6526293,
+   "start": 1801272600000,
+   "end": 1801281600000,
+   "size": 1500,
+   "source": "Uhuu",
+   "link": "https://uhuu.com/evento/sp/sao-paulo/rodrigo-marques-17348"
+  },
+  {
+   "id": "fe_eventos_44o-ciosp-congresso-internacional-de-odontologia-de-sao-paulo2027-01-30",
+   "name": "44° CIOSP – CONGRESSO INTERNACIONAL DE ODONTOLOGIA DE SÃO PAULO",
+   "venue": "Expo Center Norte",
+   "lat": -23.5103,
+   "lng": -46.6121,
+   "size": 15000,
+   "start": 1801314000000,
+   "end": 1801346400000,
+   "source": "Expo Center Norte",
+   "link": "https://www.expocenternorte.com.br/eventos/44o-ciosp-congresso-internacional-de-odontologia-de-sao-paulo",
+   "approx": true
   }
  ]
 }
