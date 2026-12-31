@@ -1,37 +1,25 @@
 {
- "at": 1798681360661,
+ "at": 1798737037930,
  "status": {
+  "Google Eventos": "23 eventos",
   "Tokio Marine Hall": "14 eventos",
   "Blue Note": "21 eventos",
-  "Distrito Anhembi": "falhou (403); mantidos 10 da última vez",
   "JazzB": "8 eventos",
+  "Distrito Anhembi": "falhou (403); mantidos 10 da última vez",
   "Espaço Unimed": "24 eventos",
-  "Mapa Cultural do Ceará": "119 eventos",
   "Sala São Paulo": "40 eventos",
+  "Mapa Cultural do Ceará": "119 eventos",
   "Expo Center Norte": "38 eventos",
   "Nubank Parque": "5 eventos",
+  "Futebol": "97 eventos",
   "Suhai Music Hall": "11 eventos",
   "São Paulo Expo": "4 eventos",
   "Terra SP": "5 eventos",
   "Audio": "5 eventos",
-  "Google Eventos": "42 eventos",
-  "Futebol": "97 eventos",
   "Casa Natura Musical": "14 eventos",
   "Uhuu": "444 eventos"
  },
  "events": [
-  {
-   "id": "sp_eventos_30-12-sorriso-maroto-e-na-hora_h_2026-12-31",
-   "name": "Sorriso Maroto & Na Hora H",
-   "venue": "Terra SP",
-   "lat": -23.6719,
-   "lng": -46.696,
-   "size": 6000,
-   "start": 1798675200000,
-   "end": 1798693200000,
-   "source": "Terra SP",
-   "link": "https://terrasp.com/eventos/30-12-sorriso-maroto-e-na-hora_h/"
-  },
   {
    "id": "mcmapacultural.secult.ce.gov.br210062026-12-31",
    "name": "Réveillon de Fortaleza 2027 - Polo Aterro da Praia de Iracema",
@@ -1071,17 +1059,6 @@
    "source": "Futebol"
   },
   {
-   "id": "f401936678",
-   "name": "Ferroviária x Portuguesa",
-   "venue": "Estádio Municipal Olivério Bazzani Filho",
-   "lat": -21.7744,
-   "lng": -48.1699,
-   "start": 1799524800000,
-   "end": 1799532000000,
-   "size": 15000,
-   "source": "Futebol"
-  },
-  {
    "id": "f401940781",
    "name": "Grêmio x Ypiranga",
    "venue": "Arena do Grêmio",
@@ -1109,6 +1086,17 @@
    "venue": "Vermelhão da Serra",
    "lat": -28.2825,
    "lng": -52.3764,
+   "start": 1799524800000,
+   "end": 1799532000000,
+   "size": 15000,
+   "source": "Futebol"
+  },
+  {
+   "id": "f401936678",
+   "name": "Ferroviária x Portuguesa",
+   "venue": "Estádio Municipal Olivério Bazzani Filho",
+   "lat": -21.7744,
+   "lng": -48.1699,
    "start": 1799524800000,
    "end": 1799532000000,
    "size": 15000,
@@ -1855,17 +1843,6 @@
    "source": "Futebol"
   },
   {
-   "id": "f401936693",
-   "name": "Palmeiras x Santos",
-   "venue": "Nubank Parque (Allianz Parque)",
-   "lat": -23.5275,
-   "lng": -46.6785,
-   "start": 1799879400000,
-   "end": 1799886600000,
-   "size": 43000,
-   "source": "Futebol"
-  },
-  {
    "id": "f401935834",
    "name": "Betim FC x América Mineiro",
    "venue": "Arena Urbsan",
@@ -1896,6 +1873,17 @@
    "start": 1799879400000,
    "end": 1799886600000,
    "size": 15000,
+   "source": "Futebol"
+  },
+  {
+   "id": "f401936693",
+   "name": "Palmeiras x Santos",
+   "venue": "Nubank Parque (Allianz Parque)",
+   "lat": -23.5275,
+   "lng": -46.6785,
+   "start": 1799879400000,
+   "end": 1799886600000,
+   "size": 43000,
    "source": "Futebol"
   },
   {
@@ -2448,6 +2436,17 @@
    "source": "Futebol"
   },
   {
+   "id": "f401936676",
+   "name": "Novorizontino x Red Bull Bragantino",
+   "venue": "Estádio Doutor Jorge Ismael de Biasi",
+   "lat": -21.4668,
+   "lng": -49.232,
+   "start": 1800129600000,
+   "end": 1800136800000,
+   "size": 15000,
+   "source": "Futebol"
+  },
+  {
    "id": "f401940504",
    "name": "Brasil de Pelotas x São José-RS",
    "venue": "Estádio Bento Freitas",
@@ -2486,17 +2485,6 @@
    "venue": "Estádio 19 de Outubro",
    "lat": -28.393,
    "lng": -53.9189,
-   "start": 1800129600000,
-   "end": 1800136800000,
-   "size": 15000,
-   "source": "Futebol"
-  },
-  {
-   "id": "f401936676",
-   "name": "Novorizontino x Red Bull Bragantino",
-   "venue": "Estádio Doutor Jorge Ismael de Biasi",
-   "lat": -21.4668,
-   "lng": -49.232,
    "start": 1800129600000,
    "end": 1800136800000,
    "size": 15000,
@@ -2586,6 +2574,17 @@
    "link": "https://uhuu.com/evento/sp/sao-paulo/reder-circus-abracadabra-com-dede-santana-diego-hypolito-17294"
   },
   {
+   "id": "f401936697",
+   "name": "Capivariano x São Bernardo",
+   "venue": "Arena Capivari",
+   "lat": -22.9939,
+   "lng": -47.5144,
+   "start": 1800135000000,
+   "end": 1800142200000,
+   "size": 15000,
+   "source": "Futebol"
+  },
+  {
    "id": "f401937529",
    "name": "Americano Campos x Sampaio Correa RJ",
    "venue": "Estádio Cláudio Moacyr de Azevedo",
@@ -2602,17 +2601,6 @@
    "venue": "Estádio Aniceto Moscoso",
    "lat": -22.8697,
    "lng": -43.3372,
-   "start": 1800135000000,
-   "end": 1800142200000,
-   "size": 15000,
-   "source": "Futebol"
-  },
-  {
-   "id": "f401936697",
-   "name": "Capivariano x São Bernardo",
-   "venue": "Arena Capivari",
-   "lat": -22.9939,
-   "lng": -47.5144,
    "start": 1800135000000,
    "end": 1800142200000,
    "size": 15000,
@@ -3001,17 +2989,6 @@
    "link": "https://distritoanhembi.com.br/events/ensaios-tecnicos-carnaval-2027-3/"
   },
   {
-   "id": "f401937547",
-   "name": "Portuguesa-RJ x Flamengo",
-   "venue": "Arena da Amazônia - Vivaldo Lima",
-   "lat": -3.0833,
-   "lng": -60.028,
-   "start": 1800219600000,
-   "end": 1800226800000,
-   "size": 40549,
-   "source": "Futebol"
-  },
-  {
    "id": "f401935825",
    "name": "Cruzeiro x Atlético-MG",
    "venue": "Mineirão",
@@ -3020,6 +2997,17 @@
    "start": 1800219600000,
    "end": 1800226800000,
    "size": 61000,
+   "source": "Futebol"
+  },
+  {
+   "id": "f401937547",
+   "name": "Portuguesa-RJ x Flamengo",
+   "venue": "Arena da Amazônia - Vivaldo Lima",
+   "lat": -3.0833,
+   "lng": -60.028,
+   "start": 1800219600000,
+   "end": 1800226800000,
+   "size": 40549,
    "source": "Futebol"
   },
   {
@@ -3385,22 +3373,22 @@
    "link": "https://mapacultural.secult.ce.gov.br/evento/23281/"
   },
   {
-   "id": "f401936683",
-   "name": "EC Noroeste x Primavera SP",
-   "venue": "Estádio Alfredo de Castilho",
-   "lat": -22.3244,
-   "lng": -49.0978,
+   "id": "f401935820",
+   "name": "Atlético-MG x América Mineiro",
+   "venue": "Arena MRV",
+   "lat": -19.93,
+   "lng": -44.0139,
    "start": 1800486000000,
    "end": 1800493200000,
    "size": 15000,
    "source": "Futebol"
   },
   {
-   "id": "f401935820",
-   "name": "Atlético-MG x América Mineiro",
-   "venue": "Arena MRV",
-   "lat": -19.93,
-   "lng": -44.0139,
+   "id": "f401936683",
+   "name": "EC Noroeste x Primavera SP",
+   "venue": "Estádio Alfredo de Castilho",
+   "lat": -22.3244,
+   "lng": -49.0978,
    "start": 1800486000000,
    "end": 1800493200000,
    "size": 15000,
@@ -4726,18 +4714,6 @@
    "link": "https://mapacultural.secult.ce.gov.br/evento/23301/"
   },
   {
-   "id": "uh_evento_rj_rio-de-janeiro_carol-delgado-172461801090800000",
-   "name": "Carol Delgado",
-   "venue": "Teatro Claro MAIS RJ",
-   "lat": -22.9663958,
-   "lng": -43.1875042,
-   "start": 1801090800000,
-   "end": 1801099800000,
-   "size": 1500,
-   "source": "Uhuu",
-   "link": "https://uhuu.com/evento/rj/rio-de-janeiro/carol-delgado-17246"
-  },
-  {
    "id": "uh_evento_sp_sao-paulo_uma-celebracao-a-belchior-171501801090800000",
    "name": "Uma Celebração A Belchior",
    "venue": "Teatro Claro MAIS SP",
@@ -4748,6 +4724,18 @@
    "size": 1500,
    "source": "Uhuu",
    "link": "https://uhuu.com/evento/sp/sao-paulo/uma-celebracao-a-belchior-17150"
+  },
+  {
+   "id": "uh_evento_rj_rio-de-janeiro_carol-delgado-172461801090800000",
+   "name": "Carol Delgado",
+   "venue": "Teatro Claro MAIS RJ",
+   "lat": -22.9663958,
+   "lng": -43.1875042,
+   "start": 1801090800000,
+   "end": 1801099800000,
+   "size": 1500,
+   "source": "Uhuu",
+   "link": "https://uhuu.com/evento/rj/rio-de-janeiro/carol-delgado-17246"
   },
   {
    "id": "uh_evento_sp_sao-paulo_geoff-tate-turne-2027-163871801094400000",
@@ -5423,22 +5411,22 @@
    "link": "https://uhuu.com/evento/ce/fortaleza/diogo-almeida-volta-as-aulas-2027-fortaleza-ce-17189"
   },
   {
-   "id": "f401937518",
-   "name": "Madureira x Sampaio Correa RJ",
-   "venue": "Estádio Aniceto Moscoso",
-   "lat": -22.8697,
-   "lng": -43.3372,
+   "id": "f401936691",
+   "name": "Primavera SP x Capivariano",
+   "venue": "Estádio Ítalo Mário Limongi",
+   "lat": -23.0889,
+   "lng": -47.2046,
    "start": 1801344600000,
    "end": 1801351800000,
    "size": 15000,
    "source": "Futebol"
   },
   {
-   "id": "f401936691",
-   "name": "Primavera SP x Capivariano",
-   "venue": "Estádio Ítalo Mário Limongi",
-   "lat": -23.0889,
-   "lng": -47.2046,
+   "id": "f401937518",
+   "name": "Madureira x Sampaio Correa RJ",
+   "venue": "Estádio Aniceto Moscoso",
+   "lat": -22.8697,
+   "lng": -43.3372,
    "start": 1801344600000,
    "end": 1801351800000,
    "size": 15000,
@@ -5565,16 +5553,16 @@
    "link": "https://uhuu.com/evento/sp/sao-paulo/o-neguinho-da-beija-flor-musical-17161"
   },
   {
-   "id": "uh_evento_rj_rio-de-janeiro_fabio-rabin-ta-maluco-173311801355400000",
-   "name": "Fábio Rabin - Tá Maluco? - 30 a 31 de Janeiro",
-   "venue": "Teatro Claro MAIS RJ",
-   "lat": -22.9663958,
-   "lng": -43.1875042,
-   "start": 1801355400000,
-   "end": 1801364400000,
-   "size": 1500,
-   "source": "Uhuu",
-   "link": "https://uhuu.com/evento/rj/rio-de-janeiro/fabio-rabin-ta-maluco-17331"
+   "id": "sp_eventos_30-01-vitinho-fabinho_2027-01-31",
+   "name": "Vitinho & Fabinho",
+   "venue": "Terra SP",
+   "lat": -23.6719,
+   "lng": -46.696,
+   "size": 6000,
+   "start": 1801353600000,
+   "end": 1801371600000,
+   "source": "Terra SP",
+   "link": "https://terrasp.com/eventos/30-01-vitinho-fabinho/"
   },
   {
    "id": "uh_evento_sp_sao-paulo_idolos-orquestrados-o-rei-do-pop-173491801355400000",
@@ -5587,6 +5575,18 @@
    "size": 1500,
    "source": "Uhuu",
    "link": "https://uhuu.com/evento/sp/sao-paulo/idolos-orquestrados-o-rei-do-pop-17349"
+  },
+  {
+   "id": "uh_evento_rj_rio-de-janeiro_fabio-rabin-ta-maluco-173311801355400000",
+   "name": "Fábio Rabin - Tá Maluco? - 30 a 31 de Janeiro",
+   "venue": "Teatro Claro MAIS RJ",
+   "lat": -22.9663958,
+   "lng": -43.1875042,
+   "start": 1801355400000,
+   "end": 1801364400000,
+   "size": 1500,
+   "source": "Uhuu",
+   "link": "https://uhuu.com/evento/rj/rio-de-janeiro/fabio-rabin-ta-maluco-17331"
   },
   {
    "id": "un_show_the-jacksons_",
@@ -5635,6 +5635,30 @@
    "end": 1801366200000,
    "source": "Casa Natura Musical",
    "link": "https://casanaturamusical.com.br/eventos/fundo-de-quintal-3/"
+  },
+  {
+   "id": "uh_evento_sp_sao-paulo_circo-spacial-spark-165111801404000000",
+   "name": "Circo Spacial - SPARK",
+   "venue": "Circo Spacial",
+   "lat": -23.6899985,
+   "lng": -46.7156159,
+   "start": 1801404000000,
+   "end": 1801413000000,
+   "size": 1500,
+   "source": "Uhuu",
+   "link": "https://uhuu.com/evento/sp/sao-paulo/circo-spacial-spark-16511"
+  },
+  {
+   "id": "uh_evento_sp_sao-paulo_3-palavrinhas-166741801414800000",
+   "name": "3 Palavrinhas",
+   "venue": "Teatro Bradesco",
+   "lat": -23.52628,
+   "lng": -46.681084,
+   "start": 1801414800000,
+   "end": 1801423800000,
+   "size": 1500,
+   "source": "Uhuu",
+   "link": "https://uhuu.com/evento/sp/sao-paulo/3-palavrinhas-16674"
   }
  ]
 }
