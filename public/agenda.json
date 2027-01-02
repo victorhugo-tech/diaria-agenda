@@ -1,22 +1,22 @@
 {
- "at": 1798855133916,
+ "at": 1798906590637,
  "status": {
+  "Google Eventos": "18 eventos",
   "Tokio Marine Hall": "14 eventos",
-  "JazzB": "8 eventos",
-  "Distrito Anhembi": "falhou (403); mantidos 10 da última vez",
+  "Suhai Music Hall": "falhou (página mudou); mantidos 2 da última vez",
   "Blue Note": "22 eventos",
-  "Sala São Paulo": "40 eventos",
-  "Nubank Parque": "5 eventos",
+  "Distrito Anhembi": "falhou (403); mantidos 10 da última vez",
+  "JazzB": "8 eventos",
   "Espaço Unimed": "24 eventos",
-  "Expo Center Norte": "38 eventos",
-  "Suhai Music Hall": "11 eventos",
   "Mapa Cultural do Ceará": "121 eventos",
+  "Sala São Paulo": "40 eventos",
+  "Expo Center Norte": "38 eventos",
+  "Nubank Parque": "5 eventos",
   "São Paulo Expo": "4 eventos",
-  "Futebol": "105 eventos",
-  "Audio": "5 eventos",
   "Terra SP": "6 eventos",
-  "Google Eventos": "41 eventos",
   "Casa Natura Musical": "14 eventos",
+  "Futebol": "105 eventos",
+  "Audio": "falhou (The operation was aborted due to timeout); mantidos 5 da última vez",
   "Uhuu": "444 eventos"
  },
  "events": [
@@ -303,6 +303,17 @@
    "source": "Futebol"
   },
   {
+   "id": "f401935845",
+   "name": "Betim FC x Uberlândia",
+   "venue": "Arena Urbsan",
+   "lat": -19.9486,
+   "lng": -44.2367,
+   "start": 1799274600000,
+   "end": 1799281800000,
+   "size": 15000,
+   "source": "Futebol"
+  },
+  {
    "id": "f401941899",
    "name": "Castanhal U20 x SÃO JOSÉ AP",
    "venue": "Estádio Modelão",
@@ -374,17 +385,6 @@
    "venue": "Estádio Salvador Venâncio da Costa",
    "lat": -20.3163,
    "lng": -40.3083,
-   "start": 1799274600000,
-   "end": 1799281800000,
-   "size": 15000,
-   "source": "Futebol"
-  },
-  {
-   "id": "f401935845",
-   "name": "Betim FC x Uberlândia",
-   "venue": "Arena Urbsan",
-   "lat": -19.9486,
-   "lng": -44.2367,
    "start": 1799274600000,
    "end": 1799281800000,
    "size": 15000,
@@ -833,17 +833,6 @@
    "link": "https://saopaulosecreto.com/candlelight-vivaldi/"
   },
   {
-   "id": "f401936667",
-   "name": "Corinthians x Novorizontino",
-   "venue": "Neo Química Arena",
-   "lat": -23.5453,
-   "lng": -46.4743,
-   "start": 1799521200000,
-   "end": 1799528400000,
-   "size": 61606,
-   "source": "Futebol"
-  },
-  {
    "id": "f401940779",
    "name": "Monsoon x Brasil de Pelotas",
    "venue": "Montanha dos Vinhedos",
@@ -852,6 +841,17 @@
    "start": 1799521200000,
    "end": 1799528400000,
    "size": 15000,
+   "source": "Futebol"
+  },
+  {
+   "id": "f401936667",
+   "name": "Corinthians x Novorizontino",
+   "venue": "Neo Química Arena",
+   "lat": -23.5453,
+   "lng": -46.4743,
+   "start": 1799521200000,
+   "end": 1799528400000,
+   "size": 61606,
    "source": "Futebol"
   },
   {
@@ -1244,22 +1244,22 @@
    "link": "https://uhuu.com/evento/sp/sao-paulo/red-signal-live-experience-17101"
   },
   {
-   "id": "f401940780",
-   "name": "Passo Fundo x Novo Hamburgo",
-   "venue": "Vermelhão da Serra",
-   "lat": -28.2825,
-   "lng": -52.3764,
+   "id": "f401936670",
+   "name": "Santos x Guarani",
+   "venue": "Estádio Municipal Dr. Mário Martins Pereira",
+   "lat": -23.1886,
+   "lng": -45.8698,
    "start": 1799607600000,
    "end": 1799614800000,
    "size": 15000,
    "source": "Futebol"
   },
   {
-   "id": "f401936670",
-   "name": "Santos x Guarani",
-   "venue": "Estádio Municipal Dr. Mário Martins Pereira",
-   "lat": -23.1886,
-   "lng": -45.8698,
+   "id": "f401940780",
+   "name": "Passo Fundo x Novo Hamburgo",
+   "venue": "Vermelhão da Serra",
+   "lat": -28.2825,
+   "lng": -52.3764,
    "start": 1799607600000,
    "end": 1799614800000,
    "size": 15000,
@@ -1768,17 +1768,6 @@
    "link": "https://bluenotesp.com/shows/grag-queen/"
   },
   {
-   "id": "f401936682",
-   "name": "Mirassol x Ferroviária",
-   "venue": "Maião",
-   "lat": -20.8221,
-   "lng": -49.5065,
-   "start": 1799964000000,
-   "end": 1799971200000,
-   "size": 15000,
-   "source": "Futebol"
-  },
-  {
    "id": "f401940742",
    "name": "Internacional x Monsoon",
    "venue": "Estádio José Pinheiro Borda",
@@ -1798,6 +1787,17 @@
    "start": 1799964000000,
    "end": 1799971200000,
    "size": 18413,
+   "source": "Futebol"
+  },
+  {
+   "id": "f401936682",
+   "name": "Mirassol x Ferroviária",
+   "venue": "Maião",
+   "lat": -20.8221,
+   "lng": -49.5065,
+   "start": 1799964000000,
+   "end": 1799971200000,
+   "size": 15000,
    "source": "Futebol"
   },
   {
@@ -2811,17 +2811,6 @@
    "link": "https://distritoanhembi.com.br/events/ensaios-tecnicos-carnaval-2027-3/"
   },
   {
-   "id": "f401937547",
-   "name": "Portuguesa-RJ x Flamengo",
-   "venue": "Arena da Amazônia - Vivaldo Lima",
-   "lat": -3.0833,
-   "lng": -60.028,
-   "start": 1800219600000,
-   "end": 1800226800000,
-   "size": 40549,
-   "source": "Futebol"
-  },
-  {
    "id": "f401935825",
    "name": "Cruzeiro x Atlético-MG",
    "venue": "Mineirão",
@@ -2841,6 +2830,17 @@
    "start": 1800219600000,
    "end": 1800226800000,
    "size": 50842,
+   "source": "Futebol"
+  },
+  {
+   "id": "f401937547",
+   "name": "Portuguesa-RJ x Flamengo",
+   "venue": "Arena da Amazônia - Vivaldo Lima",
+   "lat": -3.0833,
+   "lng": -60.028,
+   "start": 1800219600000,
+   "end": 1800226800000,
+   "size": 40549,
    "source": "Futebol"
   },
   {
@@ -3230,17 +3230,6 @@
    "link": "https://uhuu.com/evento/rs/porto-alegre/bianca-del-rio-it-gets-bitter-world-comedy-tour-16573"
   },
   {
-   "id": "f401940746",
-   "name": "Monsoon x Novo Hamburgo",
-   "venue": "Montanha dos Vinhedos",
-   "lat": -29.1537,
-   "lng": -51.5366,
-   "start": 1800568800000,
-   "end": 1800576000000,
-   "size": 15000,
-   "source": "Futebol"
-  },
-  {
    "id": "f401936699",
    "name": "Red Bull Bragantino x Portuguesa",
    "venue": "Estádio Cícero de Souza Marques",
@@ -3249,6 +3238,17 @@
    "start": 1800568800000,
    "end": 1800576000000,
    "size": 10000,
+   "source": "Futebol"
+  },
+  {
+   "id": "f401940746",
+   "name": "Monsoon x Novo Hamburgo",
+   "venue": "Montanha dos Vinhedos",
+   "lat": -29.1537,
+   "lng": -51.5366,
+   "start": 1800568800000,
+   "end": 1800576000000,
+   "size": 15000,
    "source": "Futebol"
   },
   {
@@ -3679,18 +3679,6 @@
    "link": "https://mapacultural.secult.ce.gov.br/evento/23289/"
   },
   {
-   "id": "uh_evento_sp_sao-paulo_circo-spacial-spark-165111800730800000",
-   "name": "Circo Spacial - SPARK",
-   "venue": "Circo Spacial",
-   "lat": -23.6899985,
-   "lng": -46.7156159,
-   "start": 1800730800000,
-   "end": 1800739800000,
-   "size": 1500,
-   "source": "Uhuu",
-   "link": "https://uhuu.com/evento/sp/sao-paulo/circo-spacial-spark-16511"
-  },
-  {
    "id": "uh_evento_rj_rio-de-janeiro_trilhas-epicas-de-game-of-thrones-e-senhor-dos-aneis-167921800730800000",
    "name": "Trilhas Épicas De Game Of Thrones E Senhor Dos Anéis",
    "venue": "Teatro Bangu Shopping",
@@ -3701,6 +3689,18 @@
    "size": 1500,
    "source": "Uhuu",
    "link": "https://uhuu.com/evento/rj/rio-de-janeiro/trilhas-epicas-de-game-of-thrones-e-senhor-dos-aneis-16792"
+  },
+  {
+   "id": "uh_evento_sp_sao-paulo_circo-spacial-spark-165111800730800000",
+   "name": "Circo Spacial - SPARK",
+   "venue": "Circo Spacial",
+   "lat": -23.6899985,
+   "lng": -46.7156159,
+   "start": 1800730800000,
+   "end": 1800739800000,
+   "size": 1500,
+   "source": "Uhuu",
+   "link": "https://uhuu.com/evento/sp/sao-paulo/circo-spacial-spark-16511"
   },
   {
    "id": "f401937543",
@@ -5268,22 +5268,22 @@
    "link": "https://uhuu.com/evento/ce/fortaleza/diogo-almeida-volta-as-aulas-2027-fortaleza-ce-17189"
   },
   {
-   "id": "f401937518",
-   "name": "Madureira x Sampaio Correa RJ",
-   "venue": "Estádio Aniceto Moscoso",
-   "lat": -22.8697,
-   "lng": -43.3372,
+   "id": "f401936691",
+   "name": "Primavera SP x Capivariano",
+   "venue": "Estádio Ítalo Mário Limongi",
+   "lat": -23.0889,
+   "lng": -47.2046,
    "start": 1801344600000,
    "end": 1801351800000,
    "size": 15000,
    "source": "Futebol"
   },
   {
-   "id": "f401936691",
-   "name": "Primavera SP x Capivariano",
-   "venue": "Estádio Ítalo Mário Limongi",
-   "lat": -23.0889,
-   "lng": -47.2046,
+   "id": "f401937518",
+   "name": "Madureira x Sampaio Correa RJ",
+   "venue": "Estádio Aniceto Moscoso",
+   "lat": -22.8697,
+   "lng": -43.3372,
    "start": 1801344600000,
    "end": 1801351800000,
    "size": 15000,
@@ -5422,18 +5422,6 @@
    "link": "https://terrasp.com/eventos/30-01-vitinho-fabinho/"
   },
   {
-   "id": "uh_evento_rj_rio-de-janeiro_fabio-rabin-ta-maluco-173311801355400000",
-   "name": "Fábio Rabin - Tá Maluco? - 30 a 31 de Janeiro",
-   "venue": "Teatro Claro MAIS RJ",
-   "lat": -22.9663958,
-   "lng": -43.1875042,
-   "start": 1801355400000,
-   "end": 1801364400000,
-   "size": 1500,
-   "source": "Uhuu",
-   "link": "https://uhuu.com/evento/rj/rio-de-janeiro/fabio-rabin-ta-maluco-17331"
-  },
-  {
    "id": "uh_evento_sp_sao-paulo_idolos-orquestrados-o-rei-do-pop-173491801355400000",
    "name": "Ídolos Orquestrados - O Rei do Pop",
    "venue": "Teatro Bradesco",
@@ -5444,6 +5432,18 @@
    "size": 1500,
    "source": "Uhuu",
    "link": "https://uhuu.com/evento/sp/sao-paulo/idolos-orquestrados-o-rei-do-pop-17349"
+  },
+  {
+   "id": "uh_evento_rj_rio-de-janeiro_fabio-rabin-ta-maluco-173311801355400000",
+   "name": "Fábio Rabin - Tá Maluco? - 30 a 31 de Janeiro",
+   "venue": "Teatro Claro MAIS RJ",
+   "lat": -22.9663958,
+   "lng": -43.1875042,
+   "start": 1801355400000,
+   "end": 1801364400000,
+   "size": 1500,
+   "source": "Uhuu",
+   "link": "https://uhuu.com/evento/rj/rio-de-janeiro/fabio-rabin-ta-maluco-17331"
   },
   {
    "id": "un_show_the-jacksons_",
@@ -5611,50 +5611,6 @@
    "link": "https://uhuu.com/evento/sp/sao-paulo/circo-spacial-spark-16511"
   },
   {
-   "id": "f401940738",
-   "name": "Brasil de Pelotas x Passo Fundo",
-   "venue": "Estádio Bento Freitas",
-   "lat": -31.771,
-   "lng": -52.3325,
-   "start": 1801425600000,
-   "end": 1801432800000,
-   "size": 15000,
-   "source": "Futebol"
-  },
-  {
-   "id": "f401940750",
-   "name": "Internacional x Caxias do Sul",
-   "venue": "Estádio José Pinheiro Borda",
-   "lat": -30.0655,
-   "lng": -51.2359,
-   "start": 1801425600000,
-   "end": 1801432800000,
-   "size": 50842,
-   "source": "Futebol"
-  },
-  {
-   "id": "f401940749",
-   "name": "Juventude x Grêmio",
-   "venue": "Estádio Alfredo Jaconi",
-   "lat": -29.1622,
-   "lng": -51.1764,
-   "start": 1801425600000,
-   "end": 1801432800000,
-   "size": 18413,
-   "source": "Futebol"
-  },
-  {
-   "id": "f401940515",
-   "name": "São Luiz-RS x Monsoon",
-   "venue": "Estádio 19 de Outubro",
-   "lat": -28.393,
-   "lng": -53.9189,
-   "start": 1801425600000,
-   "end": 1801432800000,
-   "size": 15000,
-   "source": "Futebol"
-  },
-  {
    "id": "f401936721",
    "name": "CA Juventus x Mirassol",
    "venue": "Estádio Conde Rodolfo Crespi",
@@ -5712,6 +5668,50 @@
    "end": 1801443600000,
    "source": "Suhai Music Hall",
    "link": "https://suhaimusichall.com.br/evento/summer-reggae/"
+  },
+  {
+   "id": "f401940738",
+   "name": "Brasil de Pelotas x Passo Fundo",
+   "venue": "Estádio Bento Freitas",
+   "lat": -31.771,
+   "lng": -52.3325,
+   "start": 1801429200000,
+   "end": 1801436400000,
+   "size": 15000,
+   "source": "Futebol"
+  },
+  {
+   "id": "f401940750",
+   "name": "Internacional x Caxias do Sul",
+   "venue": "Estádio José Pinheiro Borda",
+   "lat": -30.0655,
+   "lng": -51.2359,
+   "start": 1801429200000,
+   "end": 1801436400000,
+   "size": 50842,
+   "source": "Futebol"
+  },
+  {
+   "id": "f401940749",
+   "name": "Juventude x Grêmio",
+   "venue": "Estádio Alfredo Jaconi",
+   "lat": -29.1622,
+   "lng": -51.1764,
+   "start": 1801429200000,
+   "end": 1801436400000,
+   "size": 18413,
+   "source": "Futebol"
+  },
+  {
+   "id": "f401940515",
+   "name": "São Luiz-RS x Monsoon",
+   "venue": "Estádio 19 de Outubro",
+   "lat": -28.393,
+   "lng": -53.9189,
+   "start": 1801429200000,
+   "end": 1801436400000,
+   "size": 15000,
+   "source": "Futebol"
   },
   {
    "id": "mcmapacultural.secult.ce.gov.br198022027-01-31",
